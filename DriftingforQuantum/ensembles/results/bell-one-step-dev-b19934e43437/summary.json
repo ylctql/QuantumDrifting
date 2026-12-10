@@ -1,0 +1,166 @@
+{
+  "first": {
+    "drift": {
+      "by_init": {
+        "random": {
+          "low": 0.10824061141813303,
+          "high": 0.10912239108908102,
+          "high_wins": 4,
+          "class_budget": 12,
+          "avg_delta": -0.0008817796709479826
+        },
+        "structured": {
+          "low": 0.13763205989206256,
+          "high": 0.13288419973710391,
+          "high_wins": 6,
+          "class_budget": 3072,
+          "avg_delta": 0.004747860154958657
+        }
+      },
+      "risks": {
+        "fixed_low": 0.1229363356550978,
+        "fixed_high": 0.12100329541309246,
+        "historical": 0.12056240557761846,
+        "class_only": 0.12056240557761846,
+        "oracle": 0.11953969028542608
+      },
+      "gap": 0.0010227152921923888,
+      "gap_interval": [
+        0.0009538590739251627,
+        0.0010915715104596174
+      ],
+      "split_gap": 0.0010227152921924165,
+      "historical_gap": 0.0010227152921923888,
+      "class_correct": 10,
+      "simultaneous_t": 2.956044962235816,
+      "practical_high": 10,
+      "practical_low": 6
+    },
+    "mmd": {
+      "by_init": {
+        "random": {
+          "low": 0.10858116509182247,
+          "high": 0.10914520908799714,
+          "high_wins": 4,
+          "class_budget": 12,
+          "avg_delta": -0.0005640439961746643
+        },
+        "structured": {
+          "low": 0.13882317390964746,
+          "high": 0.13297376509773007,
+          "high_wins": 6,
+          "class_budget": 3072,
+          "avg_delta": 0.0058494088119173965
+        }
+      },
+      "risks": {
+        "fixed_low": 0.12370216950073498,
+        "fixed_high": 0.12105948709286361,
+        "historical": 0.12077746509477627,
+        "class_only": 0.12077746509477627,
+        "oracle": 0.1196871388345302
+      },
+      "gap": 0.0010903262602460773,
+      "gap_interval": [
+        0.001023111516591528,
+        0.0011575410039006656
+      ],
+      "split_gap": 0.001090326260246112,
+      "historical_gap": 0.0010903262602460773,
+      "class_correct": 10,
+      "simultaneous_t": 2.956044962235816,
+      "practical_high": 10,
+      "practical_low": 6
+    }
+  },
+  "four": {
+    "drift": {
+      "by_init": {
+        "random": {
+          "low": 0.11793378735230489,
+          "high": 0.11555360761035607,
+          "high_wins": 6,
+          "class_budget": 3072,
+          "avg_delta": 0.002380179741948824
+        },
+        "structured": {
+          "low": 0.16285765468108734,
+          "high": 0.15964070605611294,
+          "high_wins": 7,
+          "class_budget": 3072,
+          "avg_delta": 0.003216948624974365
+        }
+      },
+      "risks": {
+        "fixed_low": 0.14039572101669612,
+        "fixed_high": 0.13759715683323454,
+        "historical": 0.13878724670420892,
+        "class_only": 0.1375971568332345,
+        "oracle": 0.13720918617880845
+      },
+      "gap": 0.0003879706544260564,
+      "gap_interval": [
+        0.0002963623958399615,
+        0.00047957891301215517
+      ],
+      "split_gap": 0.00038797065442608414,
+      "historical_gap": 0.0015780605254004654,
+      "class_correct": 13,
+      "simultaneous_t": 2.9586834841903276,
+      "practical_high": 11,
+      "practical_low": 2
+    },
+    "mmd": {
+      "by_init": {
+        "random": {
+          "low": 0.11719443576799751,
+          "high": 0.11553589240012221,
+          "high_wins": 6,
+          "class_budget": 3072,
+          "avg_delta": 0.0016585433678753007
+        },
+        "structured": {
+          "low": 0.16386634174579845,
+          "high": 0.15971859533387045,
+          "high_wins": 8,
+          "class_budget": 3072,
+          "avg_delta": 0.004147746411927982
+        }
+      },
+      "risks": {
+        "fixed_low": 0.140530388756898,
+        "fixed_high": 0.13762724386699635,
+        "historical": 0.13845651555093397,
+        "class_only": 0.13762724386699632,
+        "oracle": 0.1372893221073868
+      },
+      "gap": 0.0003379217596095052,
+      "gap_interval": [
+        0.00025761271482021414,
+        0.00043876598656586414
+      ],
+      "split_gap": 0.0003379217596095191,
+      "historical_gap": 0.0011671934435471543,
+      "class_correct": 14,
+      "simultaneous_t": 2.9586834841903276,
+      "practical_high": 12,
+      "practical_low": 2
+    }
+  },
+  "primary_expected_calls": {
+    "12": {
+      "target": 146.11461596765332,
+      "model": 208.54872097206555,
+      "inverse": 354.6633369397189
+    },
+    "3072": {
+      "target": 37405.34168771925,
+      "model": 53388.47256884878,
+      "inverse": 90793.81425656803
+    }
+  },
+  "audit_max": {
+    "max_parameter_error": 0.0,
+    "readout_error": 1.1102230246251565e-16
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "mode": "screen",
+  "archive": "D:\\\u8bfe\u7a0b\\\u535a\u4e8c\u4e0a\\\u91cf\u5b50\u4eba\u5de5\u667a\u80fd\\NotDecided\\quantum_drifting\\ensembles\\results\\scale-scale-0161eb4230",
+  "seeds": [
+    3701,
+    3702,
+    3703,
+    3704,
+    3705,
+    3706
+  ],
+  "arms": {
+    "laplace_mid": [
+      "laplace",
+      0.05
+    ],
+    "laplace_wide": [
+      "laplace",
+      0.2
+    ],
+    "squared_mid": [
+      "squared",
+      0.05
+    ]
+  },
+  "primary_arm": "laplace_mid",
+  "secondary_bandwidth": "laplace_wide",
+  "matched_shape_control": "squared_mid",
+  "primary_step": 1200,
+  "checkpoints": [
+    400,
+    1200
+  ],
+  "lr": 0.001,
+  "batch": 32,
+  "geodesic_step": 0.2,
+  "feature_weight": 0.15,
+  "haar_fraction": 0.08,
+  "common_haar_anchors": 32,
+  "training_states": 96,
+  "eval_states": 256,
+  "tasks": {
+    "xxz": [
+      8192,
+      "less_local"
+    ],
+    "phase_y": [
+      2048,
+      "broader"
+    ]
+  }
+}

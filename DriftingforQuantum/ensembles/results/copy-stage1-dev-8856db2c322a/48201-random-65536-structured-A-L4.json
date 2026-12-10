@@ -1,0 +1,99 @@
+{
+  "steps": 366,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.19660029462397155,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.17596506399736944,
+      "target": 1522,
+      "model": 1289,
+      "inverse": 2236
+    },
+    "32": {
+      "rmse": 0.12941751106937374,
+      "target": 6011,
+      "model": 5247,
+      "inverse": 9042
+    },
+    "128": {
+      "rmse": 0.1368331439983013,
+      "target": 23424,
+      "model": 21342,
+      "inverse": 36323
+    }
+  },
+  "end": {
+    "rmse": 0.12739044468300512,
+    "target": 65536,
+    "model": 62342,
+    "inverse": 104729
+  },
+  "model_bill": {
+    "inverse": 104729,
+    "model": 62342
+  },
+  "candidate_bill": {
+    "pos_proposals": 35136,
+    "pos_accepted": 1328,
+    "pos_empty": 1870,
+    "neg_proposals": 35136,
+    "neg_accepted": 5386,
+    "neg_empty": 411
+  },
+  "last_condition": 15,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.0056091080286484254,
+    "se_gain": 0.002050895861526485,
+    "paired_gains": [
+      0.00037804827515466877,
+      0.0062881703428601665,
+      0.010363880023832983,
+      0.005406333472745883
+    ],
+    "distance": 0.0,
+    "scale": 0.125,
+    "within_distance_tolerance": false,
+    "training_first_step": {
+      "target": 228,
+      "model": 144,
+      "inverse": 265
+    }
+  },
+  "target_bill": {
+    "kernel": 54961,
+    "unmatched": 23149,
+    "shift+": 4293,
+    "shift-": 6282
+  },
+  "event_bytes": 214988,
+  "circuit_bill": {
+    "standard_circuits": 167071,
+    "standard_logical_cz": 334142,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48201,
+    "access": "random",
+    "budget": 65536,
+    "init": "structured",
+    "arm": "A",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 1.8587934999995923,
+  "peak_mib": 614.1796875
+}

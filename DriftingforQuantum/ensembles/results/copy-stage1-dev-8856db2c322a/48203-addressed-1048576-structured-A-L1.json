@@ -1,0 +1,99 @@
+{
+  "steps": 854,
+  "stop": "model",
+  "snapshots": {
+    "0": {
+      "rmse": 0.25278021629554037,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.23812865719892268,
+      "target": 1171,
+      "model": 1204,
+      "inverse": 2375
+    },
+    "32": {
+      "rmse": 0.1854053067436357,
+      "target": 4621,
+      "model": 4920,
+      "inverse": 9541
+    },
+    "128": {
+      "rmse": 0.19701214677970477,
+      "target": 18575,
+      "model": 20255,
+      "inverse": 38830
+    }
+  },
+  "end": {
+    "rmse": 0.21746142767102294,
+    "target": 123957,
+    "model": 138187,
+    "inverse": 262144
+  },
+  "model_bill": {
+    "inverse": 262144,
+    "model": 138187
+  },
+  "candidate_bill": {
+    "pos_proposals": 81984,
+    "pos_accepted": 34579,
+    "pos_empty": 7,
+    "neg_proposals": 81984,
+    "neg_accepted": 40058,
+    "neg_empty": 1
+  },
+  "last_condition": 22,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.0010811824373780782,
+    "se_gain": 0.003908571264365779,
+    "paired_gains": [
+      -0.00634137146463204,
+      0.002789443051674223,
+      -0.0034435445731938463,
+      0.011320202735663976
+    ],
+    "distance": 0.020674982444495987,
+    "scale": 0.13062172913537726,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 149,
+      "model": 160,
+      "inverse": 309
+    }
+  },
+  "target_bill": {
+    "kernel": 54789,
+    "unmatched": 0,
+    "shift+": 34589,
+    "shift-": 34579
+  },
+  "event_bytes": 592481,
+  "circuit_bill": {
+    "standard_circuits": 400331,
+    "standard_logical_cz": 800662,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48203,
+    "access": "addressed",
+    "budget": 1048576,
+    "init": "structured",
+    "arm": "A",
+    "profile": "L1"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 1.0
+  },
+  "wall": 2.475047999999333,
+  "peak_mib": 662.16015625
+}

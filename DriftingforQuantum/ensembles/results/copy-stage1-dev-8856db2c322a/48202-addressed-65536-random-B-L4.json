@@ -1,0 +1,99 @@
+{
+  "steps": 567,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.2540513027905331,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.23425439541949164,
+      "target": 1035,
+      "model": 2866,
+      "inverse": 3901
+    },
+    "32": {
+      "rmse": 0.22381979000933652,
+      "target": 3848,
+      "model": 7596,
+      "inverse": 11444
+    },
+    "128": {
+      "rmse": 0.2282710566788196,
+      "target": 15016,
+      "model": 24256,
+      "inverse": 39272
+    }
+  },
+  "end": {
+    "rmse": 0.2235862860721453,
+    "target": 65536,
+    "model": 100830,
+    "inverse": 166366
+  },
+  "model_bill": {
+    "inverse": 166366,
+    "model": 100830
+  },
+  "candidate_bill": {
+    "pos_proposals": 54432,
+    "pos_accepted": 1909,
+    "pos_empty": 2959,
+    "neg_proposals": 54432,
+    "neg_accepted": 8962,
+    "neg_empty": 562
+  },
+  "last_condition": 3,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.008656128980990586,
+    "se_gain": 0.0038923870570855626,
+    "paired_gains": [
+      0.0017691657608235878,
+      0.010384741548285448,
+      0.0035513772680388356,
+      0.018919231346814475
+    ],
+    "distance": 0.022099785317032692,
+    "scale": 0.10117640908123819,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 129,
+      "model": 526,
+      "inverse": 655
+    }
+  },
+  "target_bill": {
+    "kernel": 61718,
+    "unmatched": 0,
+    "shift+": 1909,
+    "shift-": 1909
+  },
+  "event_bytes": 269693,
+  "circuit_bill": {
+    "standard_circuits": 267196,
+    "standard_logical_cz": 534392,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48202,
+    "access": "addressed",
+    "budget": 65536,
+    "init": "random",
+    "arm": "B",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 1.6215091000003667,
+  "peak_mib": 649.40625
+}

@@ -1,0 +1,43 @@
+{
+  "card": "NATIVE-002",
+  "split": "dev",
+  "entry": "experiments/collision_preflight.py",
+  "inputs": [
+    "experiments/register_step.py",
+    "experiments/collision_sampling.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 20,
+  "settings": {
+    "outputs": 512,
+    "stream_copy_cap": 37500,
+    "bandwidth": 2,
+    "step": 0.02
+  },
+  "bounds": {
+    "accounting_error": [
+      0,
+      0
+    ]
+  },
+  "cells": [
+    {"id":"dev-201","seed":201},
+    {"id":"dev-202","seed":202},
+    {"id":"dev-203","seed":203},
+    {"id":"dev-204","seed":204},
+    {"id":"dev-205","seed":205},
+    {"id":"dev-206","seed":206},
+    {"id":"dev-207","seed":207},
+    {"id":"dev-208","seed":208},
+    {"id":"dev-209","seed":209},
+    {"id":"dev-210","seed":210},
+    {"id":"dev-211","seed":211},
+    {"id":"dev-212","seed":212},
+    {"id":"dev-213","seed":213},
+    {"id":"dev-214","seed":214},
+    {"id":"dev-215","seed":215},
+    {"id":"dev-216","seed":216}
+  ]
+}

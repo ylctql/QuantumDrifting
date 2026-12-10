@@ -1,0 +1,99 @@
+{
+  "steps": 906,
+  "stop": "model",
+  "snapshots": {
+    "0": {
+      "rmse": 0.25278021629554037,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.19484941661144184,
+      "target": 1439,
+      "model": 1257,
+      "inverse": 2195
+    },
+    "32": {
+      "rmse": 0.2176809608414738,
+      "target": 5940,
+      "model": 5207,
+      "inverse": 9002
+    },
+    "128": {
+      "rmse": 0.21279002365042196,
+      "target": 24052,
+      "model": 21813,
+      "inverse": 36812
+    }
+  },
+  "end": {
+    "rmse": 0.20336384350083103,
+    "target": 163234,
+    "model": 157326,
+    "inverse": 262144
+  },
+  "model_bill": {
+    "inverse": 262144,
+    "model": 157326
+  },
+  "candidate_bill": {
+    "pos_proposals": 86976,
+    "pos_accepted": 3228,
+    "pos_empty": 4616,
+    "neg_proposals": 86976,
+    "neg_accepted": 13719,
+    "neg_empty": 917
+  },
+  "last_condition": 6,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.000612730488885535,
+    "se_gain": 0.0039216487952772406,
+    "paired_gains": [
+      -0.007298234472612963,
+      0.002624131694906162,
+      -0.0035269313208548536,
+      0.010651956054103795
+    ],
+    "distance": 0.017474118845919356,
+    "scale": 0.17744734655711097,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 173,
+      "model": 133,
+      "inverse": 247
+    }
+  },
+  "target_bill": {
+    "kernel": 136389,
+    "unmatched": 58416,
+    "shift+": 11678,
+    "shift-": 15167
+  },
+  "event_bytes": 531371,
+  "circuit_bill": {
+    "standard_circuits": 419470,
+    "standard_logical_cz": 838940,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48203,
+    "access": "random",
+    "budget": 1048576,
+    "init": "structured",
+    "arm": "A",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 2.62715500000013,
+  "peak_mib": 666.0703125
+}

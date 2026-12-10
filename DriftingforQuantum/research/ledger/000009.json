@@ -1,0 +1,19 @@
+{
+  "focus": "在有限测量的 Bell 系综生成中，能否在看见新源结果前，预测增加每步测量会改善还是恶化预先指定的物理读出？",
+  "card": "research/cards/BELL-003.md",
+  "status": "ready",
+  "summary": "BELL-003 正式入口已准备。384 份旧输入已校验，16 份抽样重放与原决策一致，2 份完整计时、报告生成和断点续跑通过。正式归因未启动。",
+  "next": "从项目根运行 python -B -X utf8 -u ensembles/bell_attribution.py run，或复制运行笔记中的绝对路径命令；先核对全部 384 份重放，再归因、出图和复核。签名 bell-attribution-dev-21250865dceb。",
+  "evidence": [
+    "research/cards/BELL-003.md",
+    "research/notes/BELL-003-run.md",
+    "ensembles/bell_attribution.py",
+    "ensembles/results/bell-attribution-dev-21250865dceb/preparation.json"
+  ],
+  "base": 8,
+  "action": "checkpoint",
+  "why": "本机估时约 2 小时 19 分钟，三项新增量子调用均为 0。按用户要求给出一行 PowerShell，由用户启动长作业。",
+  "revision": 9,
+  "card_sha256": "07d1ee07df138292a1edafbdb3f88554bb3969469fbc4cea759a485816472cf8",
+  "date": "2026-12-07"
+}

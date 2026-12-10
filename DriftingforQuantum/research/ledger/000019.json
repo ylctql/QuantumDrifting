@@ -1,0 +1,19 @@
+{
+  "focus": "在有关联的横场 Ising 链上学习两种磁化分支的占比时，何时须改进重叠特征，何时须改变生成概率？",
+  "card": "research/cards/ISING-002.md",
+  "status": "ready",
+  "summary": "已完成 ISING-001 的双支空间上限复算，偏重源原版漂移 12/12 超界，MMD 6/12，直接学权重 0/12。已锁定 ISING-002 的独立源与判据，测时估算含进程启动约 20 秒；正式数据尚未运行。",
+  "next": "从项目根目录运行 python -B -X utf8 ensembles/ising_span_screen.py --run，对照预配准漂移、同核 MMD、冻结初态及 8:8 起步轨迹，按工作卡逐格判断是否进入更新消融。",
+  "evidence": [
+    "research/notes/ISING-002-plan.md",
+    "ensembles/ising_span_screen.py",
+    "ensembles/results/ising-span-707fc956bec6/retrospective.json",
+    "ensembles/results/ising-span-707fc956bec6/timing.json"
+  ],
+  "base": 18,
+  "action": "open",
+  "why": "新问题延续有序自旋源主线，使用可严格计算的物理上限区分分支错配与训练引入的空间外成分。",
+  "revision": 19,
+  "card_sha256": "bf7e2b028ecfca26b2434da94cd936ede7c393d810827a5414bc25fc336779d3",
+  "date": "2026-12-07"
+}

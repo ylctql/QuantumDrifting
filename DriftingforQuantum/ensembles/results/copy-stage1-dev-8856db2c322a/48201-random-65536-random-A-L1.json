@@ -1,0 +1,99 @@
+{
+  "steps": 300,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.1821529162997914,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.139785049311208,
+      "target": 1829,
+      "model": 1993,
+      "inverse": 3166
+    },
+    "32": {
+      "rmse": 0.15219312349065292,
+      "target": 7127,
+      "model": 6081,
+      "inverse": 10744
+    },
+    "128": {
+      "rmse": 0.13628311770092372,
+      "target": 27931,
+      "model": 21513,
+      "inverse": 40078
+    }
+  },
+  "end": {
+    "rmse": 0.13408050661068913,
+    "target": 65536,
+    "model": 49476,
+    "inverse": 92932
+  },
+  "model_bill": {
+    "inverse": 92932,
+    "model": 49476
+  },
+  "candidate_bill": {
+    "pos_proposals": 28800,
+    "pos_accepted": 12042,
+    "pos_empty": 3,
+    "neg_proposals": 28800,
+    "neg_accepted": 14460,
+    "neg_empty": 0
+  },
+  "last_condition": 17,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.007963863337163556,
+    "se_gain": 0.0038111881467722502,
+    "paired_gains": [
+      -0.0026509898676662924,
+      0.015133249088886164,
+      0.00822183812811253,
+      0.011151355999321821
+    ],
+    "distance": 0.015626908060440713,
+    "scale": 0.125,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 232,
+      "model": 271,
+      "inverse": 418
+    }
+  },
+  "target_bill": {
+    "kernel": 23583,
+    "unmatched": 22080,
+    "shift+": 17286,
+    "shift-": 24667
+  },
+  "event_bytes": 248717,
+  "circuit_bill": {
+    "standard_circuits": 142408,
+    "standard_logical_cz": 284816,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48201,
+    "access": "random",
+    "budget": 65536,
+    "init": "random",
+    "arm": "A",
+    "profile": "L1"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 1.0
+  },
+  "wall": 1.82261760000074,
+  "peak_mib": 655.79296875
+}

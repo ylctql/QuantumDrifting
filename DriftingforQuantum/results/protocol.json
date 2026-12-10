@@ -1,0 +1,70 @@
+{
+  "primary": "true TV at 81920 training shots",
+  "steps": 80,
+  "shots_per_step": 1024,
+  "train_set_size": 4096,
+  "real_batch": 256,
+  "model_batch": 256,
+  "tuning": {
+    "n": 6,
+    "seeds": [
+      101,
+      102,
+      103
+    ],
+    "rates": [
+      0.035,
+      0.09
+    ],
+    "scales": [
+      0,
+      1
+    ],
+    "selection": "lowest mean final TV separately by task and method; transfer unchanged to n=8"
+  },
+  "paired_test_seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516
+  ],
+  "probability_access": "sampling and scoring only, except oracle",
+  "tasks": [
+    "modes",
+    "parity"
+  ],
+  "methods": [
+    "drift",
+    "mmd",
+    "sinkhorn",
+    "ratio"
+  ],
+  "sizes": [
+    6,
+    8
+  ],
+  "checkpoints": [
+    0,
+    5,
+    10,
+    20,
+    40,
+    60,
+    80
+  ],
+  "criteria": "For at least one task at both sizes: >=20% lower mean final TV than both primary baselines, paired 95% bootstrap intervals for both raw improvements exclude zero; on the other task at both sizes no more than .03 higher mean TV than the better baseline.",
+  "controls": "same hyperparameters: exact expectations and full empirical data vs finite shots; parity-aware geometry for every method at 8 qubits; first 8 paired test seeds in controls",
+  "resources": "Shift shots = (1024-256)/(4*n) per shifted circuit. Training samples are classical; validation/tuning and oracle resources reported separately."
+}

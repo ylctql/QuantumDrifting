@@ -1,0 +1,73 @@
+{
+  "card": "NATIVE-003",
+  "split": "dev",
+  "entry": "experiments/collision_training.py",
+  "inputs": [
+    "experiments/collision_sampling.py",
+    "research/collision_study.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 180,
+  "settings": {
+    "bandwidth": 2,
+    "serial_angle": 0.125,
+    "single_angle": 0.7853981633974483,
+    "calibration_offset": 0.5235987755982988,
+    "initial_offset_range": [
+      0.38,
+      0.65
+    ],
+    "steps": 192,
+    "shots": 512,
+    "learning_rate": 0.4,
+    "score_every": 8,
+    "score_triples_per_axis": 8192,
+    "axes": [
+      0.11,
+      0.6335987755982988
+    ],
+    "target_budgets": [
+      50000,
+      100000,
+      200000
+    ],
+    "primary_budget": 200000,
+    "rmse_threshold": 0.075,
+    "paired_bootstraps": 6000,
+    "report_seed": 72981
+  },
+  "bounds": {
+    "accounting_error": [
+      0,
+      0
+    ]
+  },
+  "cells": [
+    {"id":"source-4101","seed":4101},
+    {"id":"source-4102","seed":4102},
+    {"id":"source-4103","seed":4103},
+    {"id":"source-4104","seed":4104},
+    {"id":"source-4105","seed":4105},
+    {"id":"source-4106","seed":4106},
+    {"id":"source-4107","seed":4107},
+    {"id":"source-4108","seed":4108},
+    {"id":"source-4109","seed":4109},
+    {"id":"source-4110","seed":4110},
+    {"id":"source-4111","seed":4111},
+    {"id":"source-4112","seed":4112},
+    {"id":"source-4113","seed":4113},
+    {"id":"source-4114","seed":4114},
+    {"id":"source-4115","seed":4115},
+    {"id":"source-4116","seed":4116},
+    {"id":"source-4117","seed":4117},
+    {"id":"source-4118","seed":4118},
+    {"id":"source-4119","seed":4119},
+    {"id":"source-4120","seed":4120},
+    {"id":"source-4121","seed":4121},
+    {"id":"source-4122","seed":4122},
+    {"id":"source-4123","seed":4123},
+    {"id":"source-4124","seed":4124}
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "task": "phase_y",
+  "seed": 5702,
+  "runs": {
+    "guard": {
+      "curve": {
+        "400": {
+          "energy": 0.11423906039811516,
+          "outside_code": 0.16364870820016192,
+          "positive_phase_fraction": 0.42578125,
+          "branch_imbalance": 0.07421875,
+          "mean_abs_logical_y": 0.7187085681675237
+        },
+        "1200": {
+          "energy": 0.11579595067688797,
+          "outside_code": 0.22789626595363252,
+          "positive_phase_fraction": 0.43359375,
+          "branch_imbalance": 0.06640625,
+          "mean_abs_logical_y": 0.7176296309723489
+        }
+      },
+      "counts": {
+        "keep": 1200,
+        "positive_d2": 1200
+      },
+      "seconds": 23.794435499999963
+    },
+    "ar": {
+      "curve": {
+        "400": {
+          "energy": 0.11423906039811516,
+          "outside_code": 0.16364870820016192,
+          "positive_phase_fraction": 0.42578125,
+          "branch_imbalance": 0.07421875,
+          "mean_abs_logical_y": 0.7187085681675237
+        },
+        "1200": {
+          "energy": 0.11579595067688797,
+          "outside_code": 0.22789626595363252,
+          "positive_phase_fraction": 0.43359375,
+          "branch_imbalance": 0.06640625,
+          "mean_abs_logical_y": 0.7176296309723489
+        }
+      },
+      "counts": {},
+      "seconds": 14.506792599999926
+    }
+  },
+  "null": {
+    "keep": 32,
+    "positive_d2": 15
+  },
+  "measured_trap": {
+    "ar": {
+      "energy": 0.11076947077858268,
+      "abs_y": 0.7848784327507019,
+      "imbalance": 0.0,
+      "first_hit": 9,
+      "first": {
+        "action": "keep",
+        "ar_rms": 0.1673232465982437,
+        "rms": 0.1673232465982437,
+        "d2": 0.4876854131404813,
+        "floor": 0.3491723833368274
+      },
+      "counts": {
+        "keep": 64
+      },
+      "outside_code": 0.1994827687740326
+    },
+    "scale_only": {
+      "energy": 0.11468839223358696,
+      "abs_y": 0.7940065264701843,
+      "imbalance": 0.0,
+      "first_hit": 8,
+      "first": {
+        "action": "scale",
+        "ar_rms": 0.1673232465982437,
+        "rms": 0.3491723835468292,
+        "d2": 0.4876854131404813,
+        "floor": 0.3491723833368274
+      },
+      "counts": {
+        "scale": 1,
+        "keep": 63
+      },
+      "outside_code": 0.19155427813529968
+    },
+    "guard": {
+      "energy": 0.11468839223358696,
+      "abs_y": 0.7940065264701843,
+      "imbalance": 0.0,
+      "first_hit": 8,
+      "first": {
+        "action": "scale",
+        "ar_rms": 0.1673232465982437,
+        "rms": 0.3491723835468292,
+        "d2": 0.4876854131404813,
+        "floor": 0.3491723833368274
+      },
+      "counts": {
+        "scale": 1,
+        "keep": 63
+      },
+      "outside_code": 0.19155427813529968
+    }
+  },
+  "seconds": 41.53848149999999,
+  "peak_mib": 606.6796875
+}

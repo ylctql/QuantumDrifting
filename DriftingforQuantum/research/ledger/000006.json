@@ -1,0 +1,18 @@
+{
+  "focus": "在有限测量的 Bell 系综生成中，能否在看见新源结果前，预测增加每步测量会改善还是恶化预先指定的物理读出？",
+  "card": "research/cards/BELL-002.md",
+  "status": "running",
+  "summary": "64 个设置均已完成。主日程漂移的最佳初值规则 MSE 为 0.120562，逐源最优 0.119540，额外空间 0.001023；同时蒙特卡洛界 [0.000954, 0.001092] 通过实用门槛。",
+  "next": "按付费协议运行 python -B -X utf8 ensembles/bell_one_step_probe.py，文件位于主签名目录下的 probe 签名子目录。收齐 16 份收据后独立评分，核对覆盖、净收益及三项计费。",
+  "evidence": [
+    "research/cards/BELL-002.md",
+    "ensembles/results/bell-one-step-dev-b19934e43437/summary.json",
+    "research/notes/BELL-002-probe-protocol.md"
+  ],
+  "base": 5,
+  "action": "checkpoint",
+  "why": "只知道真值时的改善不能决定启用新源。先在相同开发源检验带成本和弃权的判号。",
+  "revision": 6,
+  "card_sha256": "4e1517dbcd1fa6be5a47a4589052ae8eb5ba9bff41f47d88ea8dfdc25b6d7f25",
+  "date": "2026-12-07"
+}

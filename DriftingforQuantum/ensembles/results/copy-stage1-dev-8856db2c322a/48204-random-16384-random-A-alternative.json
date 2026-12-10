@@ -1,0 +1,93 @@
+{
+  "steps": 39,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.22165277426305097,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.20868941840557031,
+      "target": 3204,
+      "model": 911,
+      "inverse": 2274
+    },
+    "32": {
+      "rmse": 0.19034544799038186,
+      "target": 12976,
+      "model": 3966,
+      "inverse": 9588
+    }
+  },
+  "end": {
+    "rmse": 0.18937839343078186,
+    "target": 16384,
+    "model": 4932,
+    "inverse": 12060
+  },
+  "model_bill": {
+    "inverse": 12060,
+    "model": 4932
+  },
+  "candidate_bill": {
+    "pos_proposals": 5408,
+    "pos_accepted": 954,
+    "pos_empty": 0,
+    "neg_proposals": 2452,
+    "neg_accepted": 936,
+    "neg_empty": 0
+  },
+  "last_condition": 13,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.0019631929599159548,
+    "se_gain": 0.0017247254044891482,
+    "paired_gains": [
+      0.0033852881831243353,
+      0.006179208525098373,
+      -0.0009050759988028234,
+      -0.0008066488697560659
+    ],
+    "distance": 0.025917078108029637,
+    "scale": 0.4525115063848395,
+    "within_distance_tolerance": false,
+    "training_first_step": {
+      "target": 305,
+      "model": 98,
+      "inverse": 268
+    }
+  },
+  "target_bill": {
+    "kernel": 7947,
+    "unmatched": 9256,
+    "shift+": 2745,
+    "shift-": 5692
+  },
+  "event_bytes": 70322,
+  "circuit_bill": {
+    "standard_circuits": 16992,
+    "standard_logical_cz": 33984,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48204,
+    "access": "random",
+    "budget": 16384,
+    "init": "random",
+    "arm": "A",
+    "profile": "alternative"
+  },
+  "config": {
+    "batch": 3,
+    "lr": 0.006,
+    "rule": "fixed_accept",
+    "lambda": 2.0
+  },
+  "wall": 0.26647809999940364,
+  "peak_mib": 671.50390625
+}

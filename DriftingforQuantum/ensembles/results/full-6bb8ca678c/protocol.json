@@ -1,0 +1,57 @@
+{
+  "mode": "full",
+  "config": {
+    "sizes": [
+      4,
+      6
+    ],
+    "tasks": [
+      "ising",
+      "xxz",
+      "phase_x",
+      "phase_y"
+    ],
+    "tune": [
+      301,
+      302
+    ],
+    "seeds": [
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708
+    ],
+    "checkpoints": [
+      400,
+      1200
+    ],
+    "train": 96,
+    "val": 48,
+    "test": 256,
+    "batch": 32
+  },
+  "rates": [
+    0.001,
+    0.004
+  ],
+  "kernel_gamma": 4.0,
+  "kernel_weight": 0.15,
+  "exploration": 0.08,
+  "copies_per_state": "32 * Hilbert dimension",
+  "selection": "mean validation chordal energy at 32 NFE for diffusion, 1 for others",
+  "inference_steps": [
+    1,
+    4,
+    12,
+    32
+  ],
+  "quality_tolerance": 0.01,
+  "hash": "6bb8ca678c",
+  "python": "3.13.6",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6"
+}

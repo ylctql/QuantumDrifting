@@ -1,0 +1,46 @@
+{
+  "primary": "Unlabelled optimal matching W2 (per-observable RMS) of 128 exact feature outputs versus target, at 81920 training shots",
+  "signal": "drift is Algorithm 2 and appendix A.6, diagonal excluded, normalized three-temperature fields, frozen target for every latent",
+  "tasks": [
+    "clusters",
+    "curve"
+  ],
+  "sizes": [
+    6,
+    8
+  ],
+  "training_latent": "fresh continuous latents each update; 2048 clean, unpaired teacher observations per training dataset",
+  "evaluation": "fixed independently drawn 128 latents for model and teacher, labels hidden from optimal assignment; separate training latents and dataset; also marginal bitstring TV",
+  "tuning": {
+    "seeds": [
+      301,
+      302,
+      303,
+      304
+    ],
+    "by": "each size,task,method",
+    "grid": "2 kernel settings x 2 learning rates, cosine decay to 10%, final W2"
+  },
+  "test_seeds": [
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210,
+    1211,
+    1212,
+    1213,
+    1214,
+    1215,
+    1216
+  ],
+  "shots": "16 latents x (32 base shots + 2 shifts x 8 parameters x 2 shots) = 1024/step, 80 steps",
+  "controls": "first 8 paired seeds: exact readout/gradients, 4x shots at same steps, same shots spread over 8 latents. Direction alignment with exact fields/gradients on same batches at steps 0,39,79.",
+  "secondary": "single-readout output law using 32 shots per latent vs clean data; bitstring TV; checkpoints at 10/20/40/60; no secondary metric used for model selection",
+  "decision": "Continue scaling if at least one task has >=20% lower mean final W2 than each of three baselines at both sizes and each paired pointwise 95% bootstrap interval excludes 0, and on the other task at both sizes mean W2 is within .03 of best baseline or better. Else examine noise or task-specific effects, no automatic hardware escalation."
+}

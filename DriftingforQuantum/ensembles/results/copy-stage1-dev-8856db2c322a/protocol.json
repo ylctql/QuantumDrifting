@@ -1,0 +1,75 @@
+{
+  "seeds": [
+    48201,
+    48202,
+    48203,
+    48204,
+    48205,
+    48206,
+    48207,
+    48208
+  ],
+  "inits": [
+    "random",
+    "structured"
+  ],
+  "budgets": [
+    16384,
+    65536,
+    1048576
+  ],
+  "modes": [
+    "addressed",
+    "random"
+  ],
+  "pairs": 12,
+  "model_cap": 262144,
+  "steps": 1536,
+  "arms": {
+    "A": [
+      "L1",
+      "L4",
+      "alternative"
+    ],
+    "B": [
+      "L1",
+      "L4",
+      "alternative"
+    ],
+    "C": [
+      "L1",
+      "L4",
+      "alternative"
+    ],
+    "label": [
+      "L1"
+    ],
+    "moment": [
+      "L1"
+    ]
+  },
+  "profiles": {
+    "L1": {
+      "lambda_": 1.0,
+      "batch": 12,
+      "lr": 0.012,
+      "rule": "ratio"
+    },
+    "L4": {
+      "lambda_": 4.0,
+      "batch": 12,
+      "lr": 0.012,
+      "rule": "ratio"
+    },
+    "alternative": {
+      "lambda_": 2.0,
+      "batch": 8,
+      "lr": 0.006,
+      "rule": "ratio"
+    }
+  },
+  "scoring": "four VALID words, eight unseen dev conditions",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]"
+}

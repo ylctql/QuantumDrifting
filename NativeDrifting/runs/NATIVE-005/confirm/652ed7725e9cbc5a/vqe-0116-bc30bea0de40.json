@@ -1,0 +1,386 @@
+{
+  "body": {
+    "cell": {
+      "id": "vqe-0116",
+      "seed": 65400115,
+      "stage": "confirm",
+      "task": "vqe"
+    },
+    "observation": {
+      "audit": {
+        "direct": {
+          "P": {
+            "anchors": 14753,
+            "candidates": 92874,
+            "copies": 200532,
+            "rejected": 78121,
+            "screen_inverses": 185779,
+            "tests": 185779
+          },
+          "Q": {
+            "anchors": 15067,
+            "candidates": 68126,
+            "copies": 151874,
+            "rejected": 53059,
+            "screen_inverses": 136807,
+            "tests": 136807
+          },
+          "partial_swaps": 0,
+          "phase_forward": 0,
+          "phase_inverse": 0,
+          "readout_inverses": 29820,
+          "system_preps": 0,
+          "training_readouts": 29820
+        },
+        "serial": {
+          "P": {
+            "anchors": 14760,
+            "candidates": 93509,
+            "copies": 201249,
+            "rejected": 78749,
+            "screen_inverses": 186489,
+            "tests": 186489
+          },
+          "Q": {
+            "anchors": 14760,
+            "candidates": 66024,
+            "copies": 146923,
+            "rejected": 51264,
+            "screen_inverses": 132163,
+            "tests": 132163
+          },
+          "partial_swaps": 29520,
+          "phase_forward": 29520,
+          "phase_inverse": 29520,
+          "readout_inverses": 7380,
+          "system_preps": 7380,
+          "training_readouts": 7380
+        },
+        "single": {
+          "P": {
+            "anchors": 14796,
+            "candidates": 93309,
+            "copies": 200556,
+            "rejected": 78513,
+            "screen_inverses": 185760,
+            "tests": 185760
+          },
+          "Q": {
+            "anchors": 14844,
+            "candidates": 66931,
+            "copies": 149201,
+            "rejected": 52087,
+            "screen_inverses": 134357,
+            "tests": 134357
+          },
+          "partial_swaps": 29640,
+          "phase_forward": 29640,
+          "phase_inverse": 29640,
+          "readout_inverses": 29640,
+          "system_preps": 29640,
+          "training_readouts": 29640
+        }
+      },
+      "curves": {
+        "direct": [
+          {
+            "budget": 50000,
+            "heisenberg_energy_w1_per_site": 0.4848239986168989,
+            "ot": 0.8282681558772169,
+            "step": 60,
+            "tfim_energy_w1_per_site": 0.31796460824767886,
+            "train": {
+              "P": {
+                "anchors": 3538,
+                "candidates": 23067,
+                "copies": 49849,
+                "rejected": 19529,
+                "screen_inverses": 46311,
+                "tests": 46311
+              },
+              "Q": {
+                "anchors": 3482,
+                "candidates": 15636,
+                "copies": 34799,
+                "rejected": 12154,
+                "screen_inverses": 31317,
+                "tests": 31317
+              },
+              "partial_swaps": 0,
+              "phase_forward": 0,
+              "phase_inverse": 0,
+              "readout_inverses": 7020,
+              "system_preps": 0,
+              "training_readouts": 7020
+            }
+          },
+          {
+            "budget": 100000,
+            "heisenberg_energy_w1_per_site": 0.45462023070523844,
+            "ot": 0.8127256547224578,
+            "step": 125,
+            "tfim_energy_w1_per_site": 0.33458165909583465,
+            "train": {
+              "P": {
+                "anchors": 7210,
+                "candidates": 46213,
+                "copies": 99576,
+                "rejected": 39003,
+                "screen_inverses": 92366,
+                "tests": 92366
+              },
+              "Q": {
+                "anchors": 7310,
+                "candidates": 33041,
+                "copies": 73497,
+                "rejected": 25731,
+                "screen_inverses": 66187,
+                "tests": 66187
+              },
+              "partial_swaps": 0,
+              "phase_forward": 0,
+              "phase_inverse": 0,
+              "readout_inverses": 14520,
+              "system_preps": 0,
+              "training_readouts": 14520
+            }
+          },
+          {
+            "budget": 200000,
+            "heisenberg_energy_w1_per_site": 0.3889069409604337,
+            "ot": 0.7769535468993723,
+            "step": 220,
+            "tfim_energy_w1_per_site": 0.3072843680491709,
+            "train": {
+              "P": {
+                "anchors": 14728,
+                "candidates": 92624,
+                "copies": 199988,
+                "rejected": 77896,
+                "screen_inverses": 185260,
+                "tests": 185260
+              },
+              "Q": {
+                "anchors": 15032,
+                "candidates": 67937,
+                "copies": 151409,
+                "rejected": 52905,
+                "screen_inverses": 136377,
+                "tests": 136377
+              },
+              "partial_swaps": 0,
+              "phase_forward": 0,
+              "phase_inverse": 0,
+              "readout_inverses": 29760,
+              "system_preps": 0,
+              "training_readouts": 29760
+            }
+          }
+        ],
+        "serial": [
+          {
+            "budget": 50000,
+            "heisenberg_energy_w1_per_site": 0.5626102494623874,
+            "ot": 0.8234273756205753,
+            "step": 15,
+            "tfim_energy_w1_per_site": 0.19130228488949222,
+            "train": {
+              "P": {
+                "anchors": 3600,
+                "candidates": 23070,
+                "copies": 49402,
+                "rejected": 19470,
+                "screen_inverses": 45802,
+                "tests": 45802
+              },
+              "Q": {
+                "anchors": 3600,
+                "candidates": 16210,
+                "copies": 35893,
+                "rejected": 12610,
+                "screen_inverses": 32293,
+                "tests": 32293
+              },
+              "partial_swaps": 7200,
+              "phase_forward": 7200,
+              "phase_inverse": 7200,
+              "readout_inverses": 1800,
+              "system_preps": 1800,
+              "training_readouts": 1800
+            }
+          },
+          {
+            "budget": 100000,
+            "heisenberg_energy_w1_per_site": 0.5101096816593622,
+            "ot": 0.8460908614508242,
+            "step": 31,
+            "tfim_energy_w1_per_site": 0.24557600532234122,
+            "train": {
+              "P": {
+                "anchors": 7320,
+                "candidates": 46428,
+                "copies": 99637,
+                "rejected": 39108,
+                "screen_inverses": 92317,
+                "tests": 92317
+              },
+              "Q": {
+                "anchors": 7320,
+                "candidates": 32542,
+                "copies": 72259,
+                "rejected": 25222,
+                "screen_inverses": 64939,
+                "tests": 64939
+              },
+              "partial_swaps": 14640,
+              "phase_forward": 14640,
+              "phase_inverse": 14640,
+              "readout_inverses": 3660,
+              "system_preps": 3660,
+              "training_readouts": 3660
+            }
+          },
+          {
+            "budget": 200000,
+            "heisenberg_energy_w1_per_site": 0.40168279912178967,
+            "ot": 0.8249859814772655,
+            "step": 53,
+            "tfim_energy_w1_per_site": 0.3855620209219781,
+            "train": {
+              "P": {
+                "anchors": 14640,
+                "candidates": 92709,
+                "copies": 199515,
+                "rejected": 78069,
+                "screen_inverses": 184875,
+                "tests": 184875
+              },
+              "Q": {
+                "anchors": 14640,
+                "candidates": 65555,
+                "copies": 145890,
+                "rejected": 50915,
+                "screen_inverses": 131250,
+                "tests": 131250
+              },
+              "partial_swaps": 29280,
+              "phase_forward": 29280,
+              "phase_inverse": 29280,
+              "readout_inverses": 7320,
+              "system_preps": 7320,
+              "training_readouts": 7320
+            }
+          }
+        ],
+        "single": [
+          {
+            "budget": 50000,
+            "heisenberg_energy_w1_per_site": 0.3752299794939504,
+            "ot": 0.8471617153283241,
+            "step": 65,
+            "tfim_energy_w1_per_site": 0.23421443589309918,
+            "train": {
+              "P": {
+                "anchors": 3588,
+                "candidates": 23230,
+                "copies": 49854,
+                "rejected": 19642,
+                "screen_inverses": 46266,
+                "tests": 46266
+              },
+              "Q": {
+                "anchors": 3732,
+                "candidates": 16850,
+                "copies": 37725,
+                "rejected": 13118,
+                "screen_inverses": 33993,
+                "tests": 33993
+              },
+              "partial_swaps": 7320,
+              "phase_forward": 7320,
+              "phase_inverse": 7320,
+              "readout_inverses": 7320,
+              "system_preps": 7320,
+              "training_readouts": 7320
+            }
+          },
+          {
+            "budget": 100000,
+            "heisenberg_energy_w1_per_site": 0.4516200354736391,
+            "ot": 0.8426782480102338,
+            "step": 127,
+            "tfim_energy_w1_per_site": 0.17582894894764842,
+            "train": {
+              "P": {
+                "anchors": 7232,
+                "candidates": 46360,
+                "copies": 99661,
+                "rejected": 39128,
+                "screen_inverses": 92429,
+                "tests": 92429
+              },
+              "Q": {
+                "anchors": 7408,
+                "candidates": 33394,
+                "copies": 74552,
+                "rejected": 25986,
+                "screen_inverses": 67144,
+                "tests": 67144
+              },
+              "partial_swaps": 14640,
+              "phase_forward": 14640,
+              "phase_inverse": 14640,
+              "readout_inverses": 14640,
+              "system_preps": 14640,
+              "training_readouts": 14640
+            }
+          },
+          {
+            "budget": 200000,
+            "heisenberg_energy_w1_per_site": 0.4219228889981736,
+            "ot": 0.8586890023574707,
+            "step": 223,
+            "tfim_energy_w1_per_site": 0.37014363820755936,
+            "train": {
+              "P": {
+                "anchors": 14762,
+                "candidates": 93047,
+                "copies": 199946,
+                "rejected": 78285,
+                "screen_inverses": 185184,
+                "tests": 185184
+              },
+              "Q": {
+                "anchors": 14818,
+                "candidates": 66801,
+                "copies": 148924,
+                "rejected": 51983,
+                "screen_inverses": 134106,
+                "tests": 134106
+              },
+              "partial_swaps": 29580,
+              "phase_forward": 29580,
+              "phase_inverse": 29580,
+              "readout_inverses": 29580,
+              "system_preps": 29580,
+              "training_readouts": 29580
+            }
+          }
+        ]
+      },
+      "initial": {
+        "heisenberg_energy_w1_per_site": 0.5340098720861868,
+        "ot": 0.8666474945102358,
+        "tfim_energy_w1_per_site": 0.33609683585581623
+      },
+      "metrics": {
+        "accounting_error": 0
+      },
+      "offline_12_state_ot": 0.362353112018311,
+      "real_to_real_ot": 0.14301349043939146
+    },
+    "signature": "bc30bea0de4097c8e5f893cde613ea09e5ad013aec797ad4a1d80b06910cd079"
+  },
+  "seconds": 2.049542499999916,
+  "sha256": "0f53a2ddf85a8feacde75f77f2e1472445a760aa0400777bec082012191cbd1b"
+}

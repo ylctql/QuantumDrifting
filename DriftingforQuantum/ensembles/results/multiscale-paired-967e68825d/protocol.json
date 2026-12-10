@@ -1,0 +1,43 @@
+{
+  "mode": "paired",
+  "seeds": [
+    3701,
+    3702,
+    3703,
+    3704,
+    3705,
+    3706,
+    3707,
+    3708
+  ],
+  "tasks": {
+    "xxz": [
+      8192,
+      "less_local"
+    ],
+    "phase_y": [
+      2048,
+      "broader"
+    ]
+  },
+  "checkpoints": [
+    400,
+    1200
+  ],
+  "primary_step": 1200,
+  "primary_comparison": "multi_minus_ar",
+  "multipliers": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "rms_floor": 0.05,
+  "exploration": 0.08,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch": 32,
+  "training_states": 96,
+  "evaluation_states": 256,
+  "workers": 3,
+  "archive": "D:\\\u8bfe\u7a0b\\\u535a\u4e8c\u4e0a\\\u91cf\u5b50\u4eba\u5de5\u667a\u80fd\\NotDecided\\quantum_drifting\\ensembles\\results\\scale-scale-0161eb4230"
+}

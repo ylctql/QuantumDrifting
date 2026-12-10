@@ -1,0 +1,137 @@
+{
+  "archive": {
+    "protocol.json": "3962490660d084beb60a5bcdcf3525f709451d8855c85e18da9108a90918503d",
+    "per_instance.csv": "0431dd7668fac234b8cfee7d2ac8f2a6cf0b3cc0b80ee5852e44abda321e3f1a",
+    "4q-ising-26401\\shots.npz": "7f17a406d425114b5feaa5565cacb96ba1edfc4297ef8c75843a152b4985896a",
+    "6q-xxz-26401\\shots.npz": "1dd4b55c5f50098b8d6ac18b46582222ee02c991994b34c13d338fb4c3f95771",
+    "8q-brick-26401\\shots.npz": "68f08b25c0ab6bc0f5992d9ab95311c93c48a3f8420b0dbed56ab7da746d5eee",
+    "10q-ising-26401\\shots.npz": "7fdec894ea5c964ca0140623f5aefeb371609b398e8004ad42c2ac90b600e671"
+  },
+  "arms": [
+    "ar_rec",
+    "ar_true",
+    "fidelity_rec",
+    "fidelity_true",
+    "mmd_rec",
+    "mmd_true",
+    "born"
+  ],
+  "group_jobs": {
+    "audit": [
+      [
+        4,
+        "ising",
+        26401
+      ],
+      [
+        6,
+        "xxz",
+        26401
+      ],
+      [
+        8,
+        "brick",
+        26401
+      ],
+      [
+        10,
+        "ising",
+        26401
+      ]
+    ],
+    "dev": [
+      [
+        4,
+        "ising",
+        26401
+      ],
+      [
+        6,
+        "xxz",
+        26401
+      ],
+      [
+        8,
+        "brick",
+        26401
+      ],
+      [
+        10,
+        "ising",
+        26401
+      ]
+    ],
+    "blind": [
+      [
+        4,
+        "ising",
+        28007
+      ],
+      [
+        6,
+        "xxz",
+        28007
+      ],
+      [
+        8,
+        "brick",
+        28007
+      ],
+      [
+        10,
+        "xy",
+        28007
+      ]
+    ],
+    "confirm": [
+      [
+        4,
+        "ising",
+        28007
+      ],
+      [
+        6,
+        "xxz",
+        28007
+      ],
+      [
+        8,
+        "brick",
+        28007
+      ],
+      [
+        10,
+        "xy",
+        28007
+      ]
+    ]
+  },
+  "primary": "selected AR reconstructed minus validation-best practical comparator at pi/8, 1024 shots",
+  "mechanism": "fixed six layers, .003, final checkpoint; (ARrec-ARtrue)-(pairedRec-pairedTrue)",
+  "rates": [
+    0.003
+  ],
+  "depths": [
+    2,
+    6
+  ],
+  "checkpoints": [
+    4,
+    8
+  ],
+  "hypothesis": "Six-layer package: raw Born wins at zero, reconstructed AR wins at pi/8 and pi/4; XY exploratory transfer",
+  "features": [
+    "angle_feature",
+    "angle2",
+    "size",
+    "duration",
+    "single",
+    "estimated_entropy",
+    "log_budget"
+  ],
+  "selection": "fit configuration: mean validation entropy W1, equal contexts; practical comparator: lowest validation W1 at pi/8 among these configurations",
+  "estimands": "primary half-cut Renyi2; adjacent cut W1, Pauli second moments, unbiased projective energy secondary",
+  "decision": "primary superiority only if upper paired seed bootstrap 95% limit is below zero; other contrasts exploratory. Do not infer full-state superiority from entropy alone.",
+  "updates": "same 16 encoded histories per update. AR and MMD resample an independent 16 targets from the same finite records, supervised and Born objectives use the paired 16. No additional preparations.",
+  "resource": "training from identical random local Pauli records, ideal validation auxiliary, ideal targets diagnostic only"
+}

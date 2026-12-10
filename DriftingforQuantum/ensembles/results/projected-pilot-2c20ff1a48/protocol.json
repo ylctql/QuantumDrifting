@@ -1,0 +1,80 @@
+{
+  "training_settings": [
+    "XXY",
+    "XYX",
+    "XZY",
+    "XZZ",
+    "YXX",
+    "YXY",
+    "YXZ",
+    "YYZ",
+    "YZY",
+    "YZZ",
+    "ZXX",
+    "ZYX",
+    "ZYZ",
+    "ZZY"
+  ],
+  "validation_settings": [
+    "XZX",
+    "ZXZ",
+    "YYX",
+    "ZYY"
+  ],
+  "held_settings": [
+    "XXX",
+    "ZZZ",
+    "YYY",
+    "XYZ",
+    "YZX",
+    "ZXY",
+    "XXZ",
+    "ZZX",
+    "XYY"
+  ],
+  "development": [
+    [
+      "dev",
+      23001,
+      256
+    ]
+  ],
+  "test": [
+    [
+      "test",
+      23002,
+      256
+    ],
+    [
+      "test",
+      23003,
+      1024
+    ]
+  ],
+  "arms": [
+    "ar",
+    "first_noise",
+    "guard",
+    "moment",
+    "diffusion"
+  ],
+  "rates": [
+    0.003,
+    0.012
+  ],
+  "train_checkpoints": [
+    24,
+    64
+  ],
+  "selection": "mean validation circuit RMSE",
+  "circuits_per_split": [
+    12,
+    4,
+    8
+  ],
+  "worker_count": 3,
+  "source_qubits": 6,
+  "generator_qubits": 3,
+  "primary_budget": 1024,
+  "quality_margin_in_signal_units": 0.1
+}

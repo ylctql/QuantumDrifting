@@ -1,0 +1,19 @@
+{
+  "focus": "在有限测量的 Bell 系综生成中，能否在看见新源结果前，预测增加每步测量会改善还是恶化预先指定的物理读出？",
+  "card": "research/cards/BELL-002.md",
+  "status": "stopped",
+  "summary": "仅 48201–48208，完整 924 参数 Adam 一步。主日程漂移最佳初值规则 MSE 0.120562，逐源真值最优 0.119540，差 0.001023；四日程差 0.000388。付费后仅改善 0.000078，57/384 次推荐，仅 4 次改变初值选档。",
+  "next": "暂不启用新源，本卡结案。若以后重开，先在已有付费计数上拆分输入误差和重采样误差，核查大效应漏估；有改善覆盖的开发证据后再开确认卡。",
+  "evidence": [
+    "research/notes/BELL-002-results.md",
+    "ensembles/results/bell-one-step-dev-b19934e43437/paired.csv",
+    "research/notes/BELL-002-probe-protocol.md",
+    "ensembles/results/bell-one-step-dev-b19934e43437/probe-2b74accd3a5c/summary.json"
+  ],
+  "base": 6,
+  "action": "close",
+  "why": "探测占高低档资源增量的最坏比例为目标 7.10%、模型 4.36%、逆线路 4.28%，均过成本关；推荐覆盖 14.8% 低于预定 50%，平均收益的八源描述性区间跨零。",
+  "revision": 7,
+  "card_sha256": "4e1517dbcd1fa6be5a47a4589052ae8eb5ba9bff41f47d88ea8dfdc25b6d7f25",
+  "date": "2026-12-07"
+}

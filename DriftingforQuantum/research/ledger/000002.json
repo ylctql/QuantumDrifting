@@ -1,0 +1,19 @@
+{
+  "focus": "在有限测量的 Bell 系综生成中，能否在看见新源结果前，预测增加每步测量会改善还是恶化预先指定的物理读出？",
+  "card": "research/cards/BELL-001.md",
+  "status": "ready",
+  "summary": "已完成一区路线评估。8 个 Bell 开发源的 832 步漂移终点，按初值选高低档达到 0.16046，五档逐实例事后最优为 0.15836。单门 ZXZ 结构化初值的单步 MSE 可改善幅度上界均低于 2.85×10⁻⁶。未使用新源或启动训练。",
+  "next": "按研究笔记锁定完整 Adam 单步的 ZXZ 实用误差界、三个资源上限和开发源配对规则。结案设计卡后先在既有 8 源核算即使知道真值可获益多少、付费后剩多少，再决定是否启用新源。",
+  "evidence": [
+    "research/notes/BELL-001-prediction.md",
+    "research/notes/BELL-001-dev-audit.csv",
+    "ensembles/bell_readout_theory.md",
+    "ensembles/results/bell-shots-dev-ae33b518fc48/curves.csv"
+  ],
+  "base": 1,
+  "action": "checkpoint",
+  "why": "旧终点的复杂选档空间很小。保留图态作理论锚点、监测链作独立比较；集中评估完整网络一步预算响应能否以有限探测预测。",
+  "revision": 2,
+  "card_sha256": "65a383c383572f18381009b77a254cbd551365338a67a6ac87670d128fe45a8e",
+  "date": "2026-12-07"
+}

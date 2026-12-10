@@ -1,0 +1,99 @@
+{
+  "steps": 141,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.2749618964508559,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.23301934674897423,
+      "target": 988,
+      "model": 1230,
+      "inverse": 2218
+    },
+    "32": {
+      "rmse": 0.25988514727141976,
+      "target": 3846,
+      "model": 5160,
+      "inverse": 9006
+    },
+    "128": {
+      "rmse": 0.2309030205373793,
+      "target": 14902,
+      "model": 22160,
+      "inverse": 37062
+    }
+  },
+  "end": {
+    "rmse": 0.23642603899403794,
+    "target": 16384,
+    "model": 24294,
+    "inverse": 40678
+  },
+  "model_bill": {
+    "inverse": 40678,
+    "model": 24294
+  },
+  "candidate_bill": {
+    "pos_proposals": 13536,
+    "pos_accepted": 530,
+    "pos_empty": 705,
+    "neg_proposals": 13536,
+    "neg_accepted": 2105,
+    "neg_empty": 145
+  },
+  "last_condition": 15,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": -0.006446687885233032,
+    "se_gain": 0.002391740917900138,
+    "paired_gains": [
+      -0.012475409735787257,
+      -0.00637231992839532,
+      -0.0007707230132006915,
+      -0.00616829886354886
+    ],
+    "distance": 0.0191397550785807,
+    "scale": 0.25,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 121,
+      "model": 131,
+      "inverse": 252
+    }
+  },
+  "target_bill": {
+    "kernel": 15324,
+    "unmatched": 0,
+    "shift+": 530,
+    "shift-": 530
+  },
+  "event_bytes": 68893,
+  "circuit_bill": {
+    "standard_circuits": 64972,
+    "standard_logical_cz": 129944,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48206,
+    "access": "addressed",
+    "budget": 16384,
+    "init": "structured",
+    "arm": "B",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 0.45826709999982995,
+  "peak_mib": 673.83203125
+}

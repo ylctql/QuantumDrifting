@@ -1,0 +1,99 @@
+{
+  "steps": 141,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.1821529162997914,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.14938023649527338,
+      "target": 997,
+      "model": 3271,
+      "inverse": 4268
+    },
+    "32": {
+      "rmse": 0.13673640529661638,
+      "target": 3804,
+      "model": 7683,
+      "inverse": 11487
+    },
+    "128": {
+      "rmse": 0.12693650441404733,
+      "target": 14814,
+      "model": 24452,
+      "inverse": 39266
+    }
+  },
+  "end": {
+    "rmse": 0.12258030830257766,
+    "target": 16384,
+    "model": 26624,
+    "inverse": 43008
+  },
+  "model_bill": {
+    "inverse": 43008,
+    "model": 26624
+  },
+  "candidate_bill": {
+    "pos_proposals": 13536,
+    "pos_accepted": 495,
+    "pos_empty": 731,
+    "neg_proposals": 13536,
+    "neg_accepted": 2504,
+    "neg_empty": 140
+  },
+  "last_condition": 14,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.004442378996827499,
+    "se_gain": 0.0035062083998569607,
+    "paired_gains": [
+      -0.0048366069415032575,
+      0.006937862567315323,
+      0.011845800508502119,
+      0.003822459852995813
+    ],
+    "distance": 0.027073216425157136,
+    "scale": 0.25,
+    "within_distance_tolerance": false,
+    "training_first_step": {
+      "target": 138,
+      "model": 538,
+      "inverse": 676
+    }
+  },
+  "target_bill": {
+    "kernel": 15394,
+    "unmatched": 0,
+    "shift+": 495,
+    "shift-": 495
+  },
+  "event_bytes": 68457,
+  "circuit_bill": {
+    "standard_circuits": 69632,
+    "standard_logical_cz": 139264,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48201,
+    "access": "addressed",
+    "budget": 16384,
+    "init": "random",
+    "arm": "B",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 0.7673321000002034,
+  "peak_mib": 613.0078125
+}

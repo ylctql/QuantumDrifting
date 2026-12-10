@@ -1,0 +1,49 @@
+{
+  "source": "timed full length stratified pilot with parallel workers",
+  "workers": 6,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "physical_cores": 8,
+  "logical_cores": 16,
+  "host_ram_gib": 31.118999481201172,
+  "pilot_trials": 72,
+  "jobs_completed": 72,
+  "pilot_compute_wall_s": 1.0742827000003672,
+  "setup_s": 3.93358679999983,
+  "effective_trials_per_s": 67.02146464796965,
+  "full_training_wall_s": 36.162067800010846,
+  "remaining_training_wall_s": 35.08778510001048,
+  "forecast_range_s": [
+    27.121550850008134,
+    54.24310170001627
+  ],
+  "full_worker_cpu_hours": 0.05078125,
+  "sampled_peak_working_set_gib": 1.4393196105957031,
+  "projected_db_mib": 4.3359375,
+  "tuning_trials": 1296,
+  "test_trials": 864,
+  "full_training_shots": 176947200,
+  "remaining_training_shots": 171048960,
+  "continuous_eval_shots": 82575360.0,
+  "breakdown": {
+    "rare": {
+      "count": 32,
+      "mean_worker_wall_s": 0.09766981562498245,
+      "mean_worker_cpu_s": 0.09814453125
+    },
+    "gaussian": {
+      "count": 16,
+      "mean_worker_wall_s": 0.10034056874985708,
+      "mean_worker_cpu_s": 0.0986328125
+    },
+    "discrete": {
+      "count": 16,
+      "mean_worker_wall_s": 0.030088687500040123,
+      "mean_worker_cpu_s": 0.029296875
+    },
+    "digits": {
+      "count": 8,
+      "mean_worker_wall_s": 0.11215497499972571,
+      "mean_worker_cpu_s": 0.11328125
+    }
+  }
+}

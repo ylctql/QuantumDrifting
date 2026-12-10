@@ -1,0 +1,85 @@
+<div id="bloch-projection-explainer">
+  <style>
+    #bloch-projection-explainer { display: grid; gap: calc(var(--font-size-base)*.5); }
+    #bloch-projection-explainer .sphere { display:block; max-width:100%; margin:auto; }
+    #bloch-projection-explainer .sphere text { fill:var(--foreground); }
+    #bloch-projection-explainer .sphere .guide { stroke:var(--border); fill:none; }
+    #bloch-projection-explainer .sphere .ray { stroke:var(--muted-foreground); }
+    #bloch-projection-explainer .sphere .anchor { fill:var(--background); stroke:var(--foreground); stroke-width:1.5; }
+    #bloch-projection-explainer .key { display:flex; flex-wrap:wrap; gap:.4em 1em; justify-content:center; }
+    #bloch-projection-explainer .key span { display:inline-flex; align-items:center; gap:.35em; }
+    #bloch-projection-explainer .key i { display:inline-block; width:1.4em; border-top:3px solid var(--viz-series-1); }
+    #bloch-projection-explainer .key .h { border-top:3px dashed var(--viz-series-2); }
+    #bloch-projection-explainer .key .q { width:8px; height:8px; border:0; border-radius:50%; background:var(--foreground); }
+  </style>
+  <h3>Bloch 球的 x–z 截面</h3>
+  <div class="viz-controls">
+    <label class="form-label" for="bp-angle">查询态与 +z 轴的夹角　<output class="tabular-nums" id="bp-value">60°</output>
+      <input class="form-range" id="bp-angle" type="range" min="0" max="90" value="60" step="1">
+    </label>
+  </div>
+  <svg class="sphere" width="306" height="270" viewBox="0 0 306 270" role="img" aria-label="查询态位于圆周，局部平均态之差在该点投影到切线得到漂移。">
+    <defs>
+      <marker id="bp-tip-h" viewBox="0 0 9 8" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 4 L1 7" fill="none" stroke="var(--viz-series-2)" stroke-width="1.6"/></marker>
+      <marker id="bp-tip-v" viewBox="0 0 9 8" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="var(--viz-series-1)"/></marker>
+    </defs>
+    <circle class="guide" cx="153" cy="155" r="80" stroke-width="1.5"/>
+    <line class="guide" x1="73" x2="233" y1="155" y2="155"/>
+    <line class="guide" x1="153" x2="153" y1="75" y2="235"/>
+    <line id="bp-radius" class="ray" x1="153" y1="155"/>
+    <line id="bp-tangent" class="ray" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle class="anchor" cx="153" cy="75" r="4"/><circle class="anchor" cx="153" cy="235" r="4"/>
+    <rect class="anchor" x="69" y="151" width="8" height="8"/><rect class="anchor" x="229" y="151" width="8" height="8"/>
+    <g class="text-small">
+      <text x="142" y="70" text-anchor="end">|0⟩</text><text x="153" y="255" text-anchor="middle">|1⟩</text>
+      <text x="60" y="159" text-anchor="end">|−⟩</text><text x="245" y="159">|+⟩</text>
+    </g>
+    <line id="bp-perp" class="guide" stroke-dasharray="3 3"/>
+    <line id="bp-v" stroke="var(--viz-series-1)" stroke-width="3" marker-end="url(#bp-tip-v)"/>
+    <line id="bp-h" stroke="var(--viz-series-2)" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#bp-tip-h)"/>
+    <circle id="bp-query" r="4.6" fill="var(--foreground)"/>
+  </svg>
+  <div class="key">
+    <span><i class="q"></i>查询态 X</span><span><i class="h"></i>矩阵差 H 的方向</span><span><i></i>切向漂移 V</span>
+  </div>
+  <div class="text-small tabular-nums" id="bp-status" aria-live="polite" style="text-align:center"></div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("bloch-projection-explainer");
+  const find = id => root.querySelector("#bp-" + id);
+  const angle = find("angle");
+  function line(name, x1, y1, x2, y2) {
+    const el = find(name);
+    for (const [key, value] of Object.entries({x1, y1, x2, y2})) el.setAttribute(key, value);
+  }
+  function render() {
+    const a = Number(angle.value) * Math.PI / 180;
+    const x = Math.sin(a), z = Math.cos(a);
+    const bx = -2 * Math.tanh(x), bz = 2 * Math.tanh(z);
+    const radial = bx*x + bz*z;
+    const vx = bx-radial*x, vz = bz-radial*z;
+    const px = 153+80*x, py = 155-80*z;
+    const hx = px+37*bx, hy = py-37*bz, tx = px+37*vx, ty = py-37*vz;
+    find("query").setAttribute("cx", px); find("query").setAttribute("cy", py);
+    line("radius",153,155,px,py);
+    line("tangent",px-51*z,py-51*x,px+51*z,py+51*x);
+    line("h",px,py,hx,hy);
+    line("v",px,py,tx,ty);
+    line("perp",hx,hy,tx,ty);
+    const speed = Math.hypot(vx,vz);
+    find("v").setAttribute("visibility",speed<1e-10?"hidden":"visible");
+    find("value").textContent = angle.value+"°";
+    find("status").textContent = "λ = 2　·　局部差向量长度 "+Math.hypot(bx,bz).toFixed(2)+"　·　切向分量长度 "+speed.toFixed(2);
+  }
+  function restore(state) {
+    const a = state?.modelContent?.angle;
+    if (Number.isInteger(a) && a>=0 && a<=90) angle.value=a;
+    render();
+  }
+  angle.addEventListener("input",render);
+  angle.addEventListener("change",() => window.openai?.setWidgetState?.({modelContent:{angle:Number(angle.value)},privateContent:null})?.catch(() => {}));
+  window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.widgetState) restore(e.detail.globals.widgetState);});
+  restore(window.openai?.widgetState);
+})();
+</script>

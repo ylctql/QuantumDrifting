@@ -1,0 +1,78 @@
+{
+  "sizes": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "families": [
+    "ising",
+    "xxz",
+    "brick"
+  ],
+  "train_times": [
+    3,
+    6,
+    9
+  ],
+  "test_times": [
+    3,
+    6,
+    7,
+    9,
+    12
+  ],
+  "train_angles": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "test_angles": [
+    0,
+    0.25,
+    0.5,
+    1
+  ],
+  "angle_unit": "pi/4",
+  "seed_cells": [
+    [
+      4,
+      "ising",
+      26380
+    ],
+    [
+      6,
+      "xxz",
+      26381
+    ],
+    [
+      8,
+      "brick",
+      26382
+    ],
+    [
+      10,
+      "brick",
+      26383
+    ]
+  ],
+  "shots": [
+    256,
+    1024
+  ],
+  "depths": [
+    2,
+    6
+  ],
+  "steps": 16,
+  "learning_rate": 0.003,
+  "batch": 16,
+  "train_parameters": 1,
+  "test_parameters": 1,
+  "oracle_samples_per_context": 64,
+  "scoring_samples": 32,
+  "test_access": "independent shots only for direct estimator; exact trajectories only for oracle and scoring",
+  "primary": "half-chain Renyi-2 entropy W1; matched seeds; fixed final checkpoint",
+  "monitors": "round(n * depth / 6) cumulative events, cycle over sites, no postselection",
+  "gate_cost": "specified CX decomposition with native readout; excludes offline CPU-only fitting"
+}

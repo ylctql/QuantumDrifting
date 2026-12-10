@@ -1,0 +1,18 @@
+{
+  "focus": "在有关联的横场 Ising 链上学习两种磁化分支的占比时，何时须改进重叠特征，何时须改变生成概率？",
+  "card": "research/cards/ISING-001.md",
+  "status": "running",
+  "summary": "6、8 自旋的独立测时完成；推算训练、评分约 41.3 秒，加进程启动约 45 秒。正在运行 2 个校准和 14 个配对评分实例。",
+  "next": "核查 ensembles/results/ising-phase-7d8a465613f8 中 16 份配对收据、逐峰误差与均衡源；中断时在根目录重跑 python -B -X utf8 ensembles/ising_phase_screen.py。",
+  "evidence": [
+    "research/cards/ISING-001.md",
+    "ensembles/ising_phase_screen.py",
+    "ensembles/results/ising-phase-7d8a465613f8/timing.json"
+  ],
+  "base": 16,
+  "action": "checkpoint",
+  "why": "成本低于一分钟，按授权直接执行固定协议。",
+  "revision": 17,
+  "card_sha256": "89066fa241e821b1a83a28faee29b0ba2e053be33ea15e79de89086786e0050c",
+  "date": "2026-12-07"
+}

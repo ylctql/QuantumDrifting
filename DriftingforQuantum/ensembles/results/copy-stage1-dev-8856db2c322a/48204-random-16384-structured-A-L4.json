@@ -1,0 +1,93 @@
+{
+  "steps": 90,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.23497783185964666,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.13797558225609408,
+      "target": 1396,
+      "model": 1252,
+      "inverse": 2175
+    },
+    "32": {
+      "rmse": 0.16075986683051188,
+      "target": 5866,
+      "model": 5195,
+      "inverse": 8920
+    }
+  },
+  "end": {
+    "rmse": 0.1716385276807009,
+    "target": 16384,
+    "model": 15051,
+    "inverse": 25569
+  },
+  "model_bill": {
+    "inverse": 25569,
+    "model": 15051
+  },
+  "candidate_bill": {
+    "pos_proposals": 8640,
+    "pos_accepted": 347,
+    "pos_empty": 448,
+    "neg_proposals": 8640,
+    "neg_accepted": 1294,
+    "neg_empty": 110
+  },
+  "last_condition": 17,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.00478487492864009,
+    "se_gain": 0.002115227639835603,
+    "paired_gains": [
+      0.006323746704145261,
+      0.006932651446628357,
+      -0.0015257469184656869,
+      0.007408848482252428
+    ],
+    "distance": 0.01747184112287793,
+    "scale": 0.1599804638467614,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 217,
+      "model": 153,
+      "inverse": 270
+    }
+  },
+  "target_bill": {
+    "kernel": 13673,
+    "unmatched": 5866,
+    "shift+": 1173,
+    "shift-": 1538
+  },
+  "event_bytes": 54125,
+  "circuit_bill": {
+    "standard_circuits": 40620,
+    "standard_logical_cz": 81240,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48204,
+    "access": "random",
+    "budget": 16384,
+    "init": "structured",
+    "arm": "A",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 0.3079680000000735,
+  "peak_mib": 673.109375
+}

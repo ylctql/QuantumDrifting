@@ -1,0 +1,47 @@
+{
+  "mode": "confirm",
+  "seeds": [
+    5701,
+    5702,
+    5703,
+    5704,
+    5705,
+    5706,
+    5707,
+    5708,
+    5709,
+    5710,
+    5711,
+    5712
+  ],
+  "tasks": {
+    "xxz": [
+      8192,
+      "less_local"
+    ],
+    "phase_y": [
+      2048,
+      "broader"
+    ]
+  },
+  "checkpoints": [
+    400,
+    1200
+  ],
+  "primary_step": 1200,
+  "primary_comparison": "multi_minus_ar",
+  "multipliers": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "rms_floor": 0.05,
+  "exploration": 0.08,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch": 32,
+  "training_states": 96,
+  "evaluation_states": 256,
+  "workers": 3,
+  "archive": null
+}

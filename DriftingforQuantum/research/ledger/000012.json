@@ -1,0 +1,19 @@
+{
+  "focus": "在 Bell 系综训练中，为什么初始化改变了测量精度对留出四矩读出的作用？在相同训练状态和相同量子态位移下，这种差距能否保留？",
+  "card": "research/cards/BELL-004.md",
+  "status": "ready",
+  "summary": "BELL-004 已冻结早期 32 步和中期 416 步的原生与交叉等距比较，主终点回到 832 步扫描使用的留出四矩 RMSE。",
+  "next": "预检重放已有源的精确与 B12 历史，恢复并核验模型、Adam 和后续日程；随后只用生成态标定距离求根和耗时，再启动配对评分。",
+  "evidence": [
+    "research/cards/BELL-004.md",
+    "research/notes/BELL-004-design.md",
+    "ensembles/bell_motion_anchors.py",
+    "ensembles/results/bell-shots-dev-ae33b518fc48/report.md"
+  ],
+  "base": 11,
+  "action": "pivot",
+  "why": "已有终点的低到高预算收益在结构化与随机初值间相差约 0.0796 RMSE。原生双半径的交叉干预能区分整体位移长度与同距离残差。",
+  "revision": 12,
+  "card_sha256": "5421fca0fd7bb2c760433ea0887232303ecfb1957c18a4bf7bfe32c6e53155d5",
+  "date": "2026-12-07"
+}

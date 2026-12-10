@@ -1,0 +1,105 @@
+{
+  "steps": 384,
+  "stop": "steps",
+  "snapshots": {
+    "0": {
+      "rmse": 0.1821529162997914,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.13952453503805937,
+      "target": 1491,
+      "model": 1412,
+      "inverse": 2131
+    },
+    "32": {
+      "rmse": 0.14499841907042907,
+      "target": 4932,
+      "model": 4047,
+      "inverse": 6774
+    },
+    "128": {
+      "rmse": 0.1555790661806481,
+      "target": 18154,
+      "model": 14341,
+      "inverse": 25098
+    },
+    "384": {
+      "rmse": 0.14727318866021608,
+      "target": 54242,
+      "model": 41469,
+      "inverse": 73711
+    }
+  },
+  "end": {
+    "rmse": 0.14727318866021608,
+    "target": 54242,
+    "model": 41469,
+    "inverse": 73711
+  },
+  "model_bill": {
+    "inverse": 73711,
+    "model": 41469
+  },
+  "candidate_bill": {
+    "pos_proposals": 24576,
+    "pos_accepted": 4452,
+    "pos_empty": 621,
+    "neg_proposals": 24576,
+    "neg_accepted": 7188,
+    "neg_empty": 217
+  },
+  "last_condition": 12,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": -0.0022580606241381015,
+    "se_gain": 0.0058544484383283016,
+    "paired_gains": [
+      -0.013677445255392634,
+      0.005598086733089036,
+      0.009839203208742597,
+      -0.010792087182991406
+    ],
+    "distance": 0.03908684295842123,
+    "scale": 0.25,
+    "within_distance_tolerance": false,
+    "training_first_step": {
+      "target": 257,
+      "model": 239,
+      "inverse": 335
+    }
+  },
+  "target_bill": {
+    "kernel": 31126,
+    "unmatched": 22000,
+    "shift+": 9474,
+    "shift-": 13642
+  },
+  "event_bytes": 199324,
+  "circuit_bill": {
+    "standard_circuits": 115180,
+    "standard_logical_cz": 230360,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48201,
+    "access": "random",
+    "budget": 1048576,
+    "init": "random",
+    "arm": "B",
+    "profile": "alternative"
+  },
+  "config": {
+    "batch": 8,
+    "lr": 0.024,
+    "rule": "ratio",
+    "lambda": 2.0
+  },
+  "wall": 2.006640900000093,
+  "peak_mib": 656.87890625
+}

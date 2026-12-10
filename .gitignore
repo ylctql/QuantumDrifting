@@ -1,0 +1,38 @@
+# Python environments, interpreter caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary state created by the experiment runners
+*.tmp
+run.lock
+stop.request
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+**/research/handoff-*.json
+
+# Published native receipts, small offline inputs and their provenance are tracked.
+# The pinned third-party checkout is only needed to rebuild the VQE input bank.
+/NativeDrifting/runs/NATIVE-005/sources/vqe-upstream/
+/NativeDrifting/*-generator.npz
+
+# The top level of each of these legacy runs contains its protocol and result tables.
+# Per-instance training traces, sample banks and weights stay in the local runs.
+/DriftingforQuantum/ensembles/results/conditional-*/*/
+/DriftingforQuantum/ensembles/results/mechanism-*/*/
+/DriftingforQuantum/ensembles/results/tail-*/*/
+/DriftingforQuantum/ensembles/results/unravel-*/*/
+/DriftingforQuantum/ensembles/results/copy-stage1-*/*.gz

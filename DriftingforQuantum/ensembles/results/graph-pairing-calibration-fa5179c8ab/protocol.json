@@ -1,0 +1,55 @@
+{
+  "cases": {
+    "base": [
+      32,
+      0.25
+    ],
+    "small": [
+      16,
+      0.25
+    ],
+    "large": [
+      64,
+      0.25
+    ],
+    "skew50": [
+      32,
+      0.5
+    ],
+    "skew75": [
+      32,
+      0.75
+    ]
+  },
+  "seeds": [
+    7101
+  ],
+  "steps": {
+    "base": 160,
+    "small": 24,
+    "large": 24,
+    "skew50": 24,
+    "skew75": 24
+  },
+  "arms": [
+    "ar",
+    "guard_balanced",
+    "guard_iid",
+    "first_balanced",
+    "first_iid",
+    "first_noise",
+    "guard_noise"
+  ],
+  "epsilon": 0.5,
+  "temperatures": [
+    0.02,
+    0.05,
+    0.2
+  ],
+  "angle_step": 0.12,
+  "mode_fidelity": 0.8,
+  "workers": 3,
+  "shots": 0,
+  "primary": "base guard_balanced minus guard_iid, final number of modes; secondary TV",
+  "quantum_state": "5-qubit cycle graph basis, weighted full-batch drift, complex128"
+}

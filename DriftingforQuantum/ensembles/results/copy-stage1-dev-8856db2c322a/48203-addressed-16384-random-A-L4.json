@@ -1,0 +1,99 @@
+{
+  "steps": 141,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.2382731179500014,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.20653982544962898,
+      "target": 948,
+      "model": 2392,
+      "inverse": 3340
+    },
+    "32": {
+      "rmse": 0.2204894357672158,
+      "target": 3747,
+      "model": 7061,
+      "inverse": 10808
+    },
+    "128": {
+      "rmse": 0.2030659895739667,
+      "target": 14829,
+      "model": 23886,
+      "inverse": 38715
+    }
+  },
+  "end": {
+    "rmse": 0.19275307156054497,
+    "target": 16384,
+    "model": 26123,
+    "inverse": 42507
+  },
+  "model_bill": {
+    "inverse": 42507,
+    "model": 26123
+  },
+  "candidate_bill": {
+    "pos_proposals": 13536,
+    "pos_accepted": 530,
+    "pos_empty": 697,
+    "neg_proposals": 13536,
+    "neg_accepted": 2366,
+    "neg_empty": 124
+  },
+  "last_condition": 13,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": -0.002056281669878042,
+    "se_gain": 0.005161778851046052,
+    "paired_gains": [
+      -0.014264743306929922,
+      0.004004422970252275,
+      -0.006566972920599212,
+      0.008602166577764692
+    ],
+    "distance": 0.01747127209091395,
+    "scale": 0.125,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 108,
+      "model": 367,
+      "inverse": 475
+    }
+  },
+  "target_bill": {
+    "kernel": 15324,
+    "unmatched": 0,
+    "shift+": 530,
+    "shift-": 530
+  },
+  "event_bytes": 68959,
+  "circuit_bill": {
+    "standard_circuits": 68630,
+    "standard_logical_cz": 137260,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48203,
+    "access": "addressed",
+    "budget": 16384,
+    "init": "random",
+    "arm": "A",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 0.4291928000002372,
+  "peak_mib": 656.890625
+}

@@ -1,0 +1,99 @@
+{
+  "steps": 138,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.2231972687280375,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.2051673322096192,
+      "target": 967,
+      "model": 2978,
+      "inverse": 3945
+    },
+    "32": {
+      "rmse": 0.2040280786821036,
+      "target": 3833,
+      "model": 7540,
+      "inverse": 11373
+    },
+    "128": {
+      "rmse": 0.22622783133628413,
+      "target": 15087,
+      "model": 23874,
+      "inverse": 38961
+    }
+  },
+  "end": {
+    "rmse": 0.21909951468585043,
+    "target": 16384,
+    "model": 25566,
+    "inverse": 41950
+  },
+  "model_bill": {
+    "inverse": 41950,
+    "model": 25566
+  },
+  "candidate_bill": {
+    "pos_proposals": 13248,
+    "pos_accepted": 550,
+    "pos_empty": 672,
+    "neg_proposals": 13248,
+    "neg_accepted": 2339,
+    "neg_empty": 139
+  },
+  "last_condition": 18,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.002432381768396802,
+    "se_gain": 0.00200371958827812,
+    "paired_gains": [
+      -0.0033968532304965715,
+      0.004694597766638803,
+      0.005381929881047104,
+      0.0030498526563978723
+    ],
+    "distance": 0.019140274507341716,
+    "scale": 0.125,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 122,
+      "model": 477,
+      "inverse": 599
+    }
+  },
+  "target_bill": {
+    "kernel": 15278,
+    "unmatched": 0,
+    "shift+": 555,
+    "shift-": 551
+  },
+  "event_bytes": 69242,
+  "circuit_bill": {
+    "standard_circuits": 67516,
+    "standard_logical_cz": 135032,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48205,
+    "access": "addressed",
+    "budget": 16384,
+    "init": "random",
+    "arm": "B",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 0.42607520000001387,
+  "peak_mib": 673.1328125
+}

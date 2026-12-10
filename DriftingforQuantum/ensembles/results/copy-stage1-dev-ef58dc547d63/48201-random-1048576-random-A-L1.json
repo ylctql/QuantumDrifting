@@ -1,0 +1,105 @@
+{
+  "steps": 384,
+  "stop": "steps",
+  "snapshots": {
+    "0": {
+      "rmse": 0.1821529162997914,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.139785049311208,
+      "target": 1829,
+      "model": 1993,
+      "inverse": 3166
+    },
+    "32": {
+      "rmse": 0.15219312349065292,
+      "target": 7127,
+      "model": 6081,
+      "inverse": 10744
+    },
+    "128": {
+      "rmse": 0.13628311770092372,
+      "target": 27931,
+      "model": 21513,
+      "inverse": 40078
+    },
+    "384": {
+      "rmse": 0.1428032521877273,
+      "target": 83725,
+      "model": 63279,
+      "inverse": 118847
+    }
+  },
+  "end": {
+    "rmse": 0.1428032521877273,
+    "target": 83725,
+    "model": 63279,
+    "inverse": 118847
+  },
+  "model_bill": {
+    "inverse": 118847,
+    "model": 63279
+  },
+  "candidate_bill": {
+    "pos_proposals": 36864,
+    "pos_accepted": 15424,
+    "pos_empty": 3,
+    "neg_proposals": 36864,
+    "neg_accepted": 18482,
+    "neg_empty": 0
+  },
+  "last_condition": 12,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.005080027949654002,
+    "se_gain": 0.003478187453028484,
+    "paired_gains": [
+      -0.004041621736068424,
+      0.007469225191898243,
+      0.01254489669652395,
+      0.004347611646262239
+    ],
+    "distance": 0.02344280206628722,
+    "scale": 0.25,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 232,
+      "model": 271,
+      "inverse": 418
+    }
+  },
+  "target_bill": {
+    "kernel": 30276,
+    "unmatched": 28157,
+    "shift+": 22065,
+    "shift-": 31384
+  },
+  "event_bytes": 318091,
+  "circuit_bill": {
+    "standard_circuits": 182126,
+    "standard_logical_cz": 364252,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48201,
+    "access": "random",
+    "budget": 1048576,
+    "init": "random",
+    "arm": "A",
+    "profile": "L1"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 1.0
+  },
+  "wall": 2.1318222999998397,
+  "peak_mib": 656.83984375
+}

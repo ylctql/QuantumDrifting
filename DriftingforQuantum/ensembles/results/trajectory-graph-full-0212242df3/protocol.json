@@ -1,0 +1,52 @@
+{
+  "mode": "full",
+  "seeds": [
+    7101,
+    7102,
+    7103,
+    7104,
+    7105,
+    7106,
+    7107,
+    7108,
+    7109,
+    7110,
+    7111,
+    7112
+  ],
+  "steps": {
+    "trajectory": 1200,
+    "graph_exact": 160,
+    "graph_measured": 160
+  },
+  "copies": {
+    "trajectory": 2048,
+    "graph_measured": 1024
+  },
+  "batch": 32,
+  "lr": 0.001,
+  "particle_step": 0.12,
+  "epsilon": 0.5,
+  "temperatures": [
+    0.02,
+    0.05,
+    0.2
+  ],
+  "depth": 6,
+  "monitor_rate": 0.3,
+  "training_states": 96,
+  "trajectory_holdout": 512,
+  "interval": {
+    "trajectory": 25,
+    "graph_exact": 8,
+    "graph_measured": 8
+  },
+  "primary": {
+    "trajectory": "entropy_w1",
+    "graph_exact": "mode_tv",
+    "graph_measured": "mode_tv"
+  },
+  "graph_confidence": 0.8,
+  "torch": "2.11.0+cu128",
+  "workers": 3
+}

@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916
+  ],
+  "tuning_seeds": [
+    101,
+    102,
+    103
+  ],
+  "candidates": "four existing constant rates x scales plus six cosine schedules (.035, .09, .16) x same two scales per method, 10 total",
+  "budgets": "select at step 20 and 80 separately using tuning seeds only; 80-step cosine endpoint is 10 percent of initial step",
+  "threshold": "first recorded TV <= .15, with fraction reaching threshold and restricted mean shots (failures capped at 81920); secondary endpoints",
+  "tasks": "six and eight qubits on original tasks, independent four-branch transfer at eight; four-branch inherits modes hyperparameters"
+}

@@ -1,0 +1,99 @@
+{
+  "steps": 566,
+  "stop": "target",
+  "snapshots": {
+    "0": {
+      "rmse": 0.2231972687280375,
+      "target": 0,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.2051673322096192,
+      "target": 967,
+      "model": 2978,
+      "inverse": 3945
+    },
+    "32": {
+      "rmse": 0.2040280786821036,
+      "target": 3833,
+      "model": 7540,
+      "inverse": 11373
+    },
+    "128": {
+      "rmse": 0.22622783133628413,
+      "target": 15087,
+      "model": 23874,
+      "inverse": 38961
+    }
+  },
+  "end": {
+    "rmse": 0.23290695066821915,
+    "target": 65536,
+    "model": 99525,
+    "inverse": 165061
+  },
+  "model_bill": {
+    "inverse": 165061,
+    "model": 99525
+  },
+  "candidate_bill": {
+    "pos_proposals": 54336,
+    "pos_accepted": 2021,
+    "pos_empty": 2894,
+    "neg_proposals": 54336,
+    "neg_accepted": 8776,
+    "neg_empty": 595
+  },
+  "last_condition": 3,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.002432381768396802,
+    "se_gain": 0.00200371958827812,
+    "paired_gains": [
+      -0.0033968532304965715,
+      0.004694597766638803,
+      0.005381929881047104,
+      0.0030498526563978723
+    ],
+    "distance": 0.019140274507341716,
+    "scale": 0.125,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 122,
+      "model": 477,
+      "inverse": 599
+    }
+  },
+  "target_bill": {
+    "kernel": 61494,
+    "unmatched": 0,
+    "shift+": 2021,
+    "shift-": 2021
+  },
+  "event_bytes": 271310,
+  "circuit_bill": {
+    "standard_circuits": 264586,
+    "standard_logical_cz": 529172,
+    "bank_cx": 0,
+    "bank_depth_sum": 0
+  },
+  "job": {
+    "seed": 48205,
+    "access": "addressed",
+    "budget": 65536,
+    "init": "random",
+    "arm": "B",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 1.635141400000066,
+  "peak_mib": 673.13671875
+}

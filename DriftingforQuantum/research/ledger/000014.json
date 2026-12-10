@@ -1,0 +1,19 @@
+{
+  "focus": "在 Bell 系综训练中，为什么初始化改变了测量精度对留出四矩读出的作用？在相同训练状态和相同量子态位移下，这种差距能否保留？",
+  "card": "research/cards/BELL-004.md",
+  "status": "running",
+  "summary": "已锁定 48201 两种初值、两个历史和时点、四组日程及每组 16 对独立测量的目标盲预检。",
+  "next": "从根运行 python -B -X utf8 -u ensembles/bell_motion_preflight.py；按包续跑至 ensembles/results/bell-motion-preflight-d17e1b900ea7，核验主分层与双向计时。",
+  "evidence": [
+    "research/cards/BELL-004.md",
+    "research/notes/BELL-004-preflight.md",
+    "ensembles/bell_motion_geometry.py",
+    "ensembles/bell_motion_preflight.py"
+  ],
+  "base": 13,
+  "action": "checkpoint",
+  "why": "按原 90% 成功率和 10 个百分点差值门槛判定；精确历史的漂移 B12 为主。",
+  "revision": 14,
+  "card_sha256": "5421fca0fd7bb2c760433ea0887232303ecfb1957c18a4bf7bfe32c6e53155d5",
+  "date": "2026-12-07"
+}

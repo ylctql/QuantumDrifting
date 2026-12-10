@@ -1,0 +1,19 @@
+{
+  "focus": "在 Bell 系综训练中，为什么初始化改变了测量精度对留出四矩读出的作用？在相同训练状态和相同量子态位移下，这种差距能否保留？",
+  "card": "research/cards/BELL-004.md",
+  "status": "ready",
+  "summary": "32 条既有漂移历史全部重放，64 个第 32/416 步分叉状态已保存。八源双初值，含精确和低档两种历史。归档四项快照指标最大绝对差为 0，权重、Adam 状态保存/恢复校验通过。未运行正式等距读出干预。",
+  "next": "从 bell-motion-anchors-84eba114e191 读取 48201 的两个时间点与两种初值，用生成态完成目标盲的距离求根、可达性和耗时预检。登记正式启动命令与预算后再评分；BELL-003 作业独立留档。",
+  "evidence": [
+    "research/cards/BELL-004.md",
+    "research/notes/BELL-004-design.md",
+    "ensembles/results/bell-motion-anchors-84eba114e191/manifest.json",
+    "ensembles/bell_motion_anchors.py"
+  ],
+  "base": 12,
+  "action": "checkpoint",
+  "why": "已有可复用的相同训练状态，能控制历史混杂。主分析在精确与有限更新各自原生物理半径上交叉匹配，保留留出四矩 RMSE 作为评分。",
+  "revision": 13,
+  "card_sha256": "5421fca0fd7bb2c760433ea0887232303ecfb1957c18a4bf7bfe32c6e53155d5",
+  "date": "2026-12-07"
+}

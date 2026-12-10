@@ -1,0 +1,51 @@
+{
+  "card": "NATIVE-001",
+  "split": "dev",
+  "entry": "experiments/register_step.py",
+  "inputs": [],
+  "packages": ["numpy"], "timeout_seconds": 10,
+  "settings": {
+    "bandwidth": 2,
+    "steps": [
+      0.02,
+      0.01,
+      0.005,
+      0.0025
+    ]
+  },
+  "bounds": {
+    "slope_error": [
+      0,
+      0.025
+    ],
+    "halving_ratio": [
+      1.8,
+      2.2
+    ],
+    "density_defect": [
+      0,
+      1e-10
+    ],
+    "oracle_check": [
+      0,
+      1e-10
+    ]
+  },
+  "cells": [
+    {
+      "id": "rotated",
+      "relative_limit": 0.1
+    },
+    {
+      "id": "complex",
+      "seed": 143,
+      "relative_limit": 0.1
+    },
+    {
+      "id": "matched"
+    },
+    {
+      "id": "unbiased"
+    }
+  ]
+}

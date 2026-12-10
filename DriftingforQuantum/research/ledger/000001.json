@@ -1,0 +1,19 @@
+{
+  "base": 0,
+  "revision": 1,
+  "date": "2026-12-07",
+  "action": "seed",
+  "focus": "在有限测量的 Bell 系综生成中，能否在看见新源结果前，预测增加每步测量会改善还是恶化预先指定的物理读出？",
+  "card": "research/cards/BELL-001.md",
+  "card_sha256": "65a383c383572f18381009b77a254cbd551365338a67a6ac87670d128fe45a8e",
+  "status": "ready",
+  "summary": "历史已回溯。8 个 Bell 开发源上，漂移从 12 增至 3072 个候选后，结构化初值的留出 RMSE 从 0.1930 降至 0.1323，随机初值从 0.1886 升至 0.2075。同核 MMD 也呈初值依赖。当前无在途训练。",
+  "why": "暂采 12 月 7 日讨论中范围较窄的建议。互无偏基零场已有证明，纠缠链低端特异性未过独立确认。Bell 旧终点只供开发；单步读出理论仍缺超越初值类别的新源事前检验。",
+  "next": "执行 BELL-001 的理论设计。先读 bell_readout_theory.md 第 4–6 节，把单步判号的必要输入分成已有、可计费探测和仅模拟器可得，写入 research/notes/BELL-001-prediction.md。给出可推翻的新预测或注明不可行原因。",
+  "evidence": [
+    "ensembles/bell_readout_theory.md",
+    "ensembles/results/bell-shots-dev-ae33b518fc48/endpoints.csv",
+    "ensembles/results/tail-full-34f16c6325/report.md",
+    "research/HISTORY.md"
+  ]
+}

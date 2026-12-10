@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "cases": [
+    "rare4_02",
+    "rare4_05",
+    "rare8_02",
+    "rare8_05",
+    "round",
+    "thin",
+    "parity",
+    "bars",
+    "digits"
+  ],
+  "qubits": [
+    6,
+    8
+  ],
+  "methods": [
+    "drift",
+    "mmd",
+    "sinkhorn",
+    "ratio"
+  ],
+  "rates": [
+    0.05,
+    0.12,
+    0.28
+  ],
+  "scales": [
+    0,
+    1
+  ],
+  "tuning_seeds": [
+    101,
+    102,
+    103
+  ],
+  "paired_seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512
+  ],
+  "steps": 80,
+  "shots": 81920,
+  "data": "Synthetic training 2048, test independently sampled. Digits split 70:15:15, PCA fitted on train. Evaluation/selection use test/validation respectively.",
+  "primary": "Continuous RMS-coordinate empirical W2; discrete TV; lowest validation error at 81920 shots; paired seed bootstrap. No average of W2 and TV.",
+  "encoder": "Four independent normal latents, 4 linear + 12 fixed tanh features; trainable angle weights and eight Ry parameters; all methods share measurements.",
+  "sources": {
+    "problems.py": "c3b2ad2307b328e36b034704c4cc3568137b74cdedf75432ec8ea153634dfcfd",
+    "trials.py": "a3156490035b241cecc456e5ab817c044e822d3584ed048ed1b92e1b6462adac",
+    "circuit.py": "26634a5afaa50fe5817e69fd31174c898db14819253c1cd51ca593098dff3804",
+    "objectives.py": "74b1ba449494a53eadd41d6f7835479765cff6e96aae4d78c0798d79eaab9390"
+  }
+}

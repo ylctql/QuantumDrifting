@@ -1,0 +1,239 @@
+{
+  "training_settings": [
+    "XXY",
+    "XYX",
+    "XZY",
+    "XZZ",
+    "YXX",
+    "YXY",
+    "YXZ",
+    "YYZ",
+    "YZY",
+    "YZZ",
+    "ZXX",
+    "ZYX",
+    "ZYZ",
+    "ZZY"
+  ],
+  "validation_settings": [
+    "XZX",
+    "ZXZ",
+    "YYX",
+    "ZYY"
+  ],
+  "held_settings": [
+    "XXX",
+    "ZZZ",
+    "YYY",
+    "XYZ",
+    "YZX",
+    "ZXY",
+    "XXZ",
+    "ZZX",
+    "XYY"
+  ],
+  "development": [
+    [
+      "dev",
+      23101,
+      256
+    ],
+    [
+      "dev",
+      23101,
+      1024
+    ],
+    [
+      "dev",
+      23102,
+      256
+    ],
+    [
+      "dev",
+      23102,
+      1024
+    ],
+    [
+      "dev",
+      23103,
+      256
+    ],
+    [
+      "dev",
+      23103,
+      1024
+    ]
+  ],
+  "test": [
+    [
+      "test",
+      23201,
+      256
+    ],
+    [
+      "test",
+      23201,
+      1024
+    ],
+    [
+      "test",
+      23202,
+      256
+    ],
+    [
+      "test",
+      23202,
+      1024
+    ],
+    [
+      "test",
+      23203,
+      256
+    ],
+    [
+      "test",
+      23203,
+      1024
+    ],
+    [
+      "test",
+      23204,
+      256
+    ],
+    [
+      "test",
+      23204,
+      1024
+    ],
+    [
+      "test",
+      23205,
+      256
+    ],
+    [
+      "test",
+      23205,
+      1024
+    ],
+    [
+      "test",
+      23206,
+      256
+    ],
+    [
+      "test",
+      23206,
+      1024
+    ],
+    [
+      "test",
+      23207,
+      256
+    ],
+    [
+      "test",
+      23207,
+      1024
+    ],
+    [
+      "test",
+      23208,
+      256
+    ],
+    [
+      "test",
+      23208,
+      1024
+    ],
+    [
+      "test",
+      23209,
+      256
+    ],
+    [
+      "test",
+      23209,
+      1024
+    ],
+    [
+      "test",
+      23210,
+      256
+    ],
+    [
+      "test",
+      23210,
+      1024
+    ],
+    [
+      "test",
+      23211,
+      256
+    ],
+    [
+      "test",
+      23211,
+      1024
+    ],
+    [
+      "test",
+      23212,
+      256
+    ],
+    [
+      "test",
+      23212,
+      1024
+    ]
+  ],
+  "arms": [
+    "ar",
+    "first_noise",
+    "guard",
+    "moment",
+    "label_fit",
+    "diffusion"
+  ],
+  "rates": {
+    "ar": [
+      0.003,
+      0.012
+    ],
+    "first_noise": [
+      0.003,
+      0.012
+    ],
+    "guard": [
+      0.003,
+      0.012
+    ],
+    "moment": [
+      0.003,
+      0.012
+    ],
+    "label_fit": [
+      0.003,
+      0.012
+    ],
+    "diffusion": [
+      0.0005,
+      0.002
+    ]
+  },
+  "train_checkpoints": [
+    128,
+    384,
+    1024
+  ],
+  "selection": "mean validation circuit RMSE",
+  "circuits_per_split": [
+    12,
+    4,
+    8
+  ],
+  "worker_count": 3,
+  "source_qubits": 6,
+  "generator_qubits": 3,
+  "primary_budget": 1024,
+  "quality_margin_in_signal_units": 0.1
+}

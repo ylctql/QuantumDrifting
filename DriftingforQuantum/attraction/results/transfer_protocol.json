@@ -1,0 +1,6 @@
+{
+  "timing": "after confirmation: strongest numerical signal on 8-qubit two-cluster problem",
+  "fixed": "reuse confirm_chosen.json for all four methods, both sizes, no transfer tuning",
+  "design": "12 new circuit targets per task, 4 new paired seeds per target. Offsets uniform \u00b1.55 radians. Vary known prior: cluster branch probability .2\u2013.5 and noise halfwidth .32\u2013.75, or second harmonic phase uniform \u00b1.8 radians. All settings generated before observing transfer outcomes.",
+  "inference": "paired seed means within teacher, paired 95% bootstrap over 12 teachers for comparisons. Exploratory stress test, separate from primary and fresh seed confirmation."
+}

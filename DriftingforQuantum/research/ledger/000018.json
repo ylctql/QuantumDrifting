@@ -1,0 +1,19 @@
+{
+  "focus": "在有关联的横场 Ising 链上学习两种磁化分支的占比时，何时须改进重叠特征，何时须改变生成概率？",
+  "card": "research/cards/ISING-001.md",
+  "status": "inconclusive",
+  "summary": "完成 6/8 自旋、两个横场的训练筛选。12 个偏重实例的四种搬运均保留 8:8 占比；核拟合概率平均误差 13.59 个百分点，事后直接按磁化记录计数为 2.28 个百分点，12/12 联合达标。",
+  "next": "本卡结案。若继续，在新源固定可用分支计数信号与初始模板，仅改变连续搬运或离散重配，再核验额外峰间质量。",
+  "evidence": [
+    "research/notes/ISING-001-results.md",
+    "ensembles/results/ising-phase-7d8a465613f8/summary.json",
+    "ensembles/results/ising-phase-7d8a465613f8/weight-diagnostic.json",
+    "ensembles/results/ising-phase-7d8a465613f8/peaks.png"
+  ],
+  "base": 17,
+  "action": "close",
+  "why": "磁化特征未救回占比，核权重基线和漂移均衡对照也未按登记判据过关。筛选支持两种作用并存，未能唯一归因。",
+  "revision": 18,
+  "card_sha256": "89066fa241e821b1a83a28faee29b0ba2e053be33ea15e79de89086786e0050c",
+  "date": "2026-12-07"
+}

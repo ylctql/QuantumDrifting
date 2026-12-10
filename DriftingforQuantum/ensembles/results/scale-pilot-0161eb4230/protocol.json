@@ -1,0 +1,67 @@
+{
+  "config": {
+    "default": [
+      4.0,
+      0.15,
+      0.2
+    ],
+    "broader": [
+      2.0,
+      0.15,
+      0.2
+    ],
+    "less_local": [
+      4.0,
+      0.025,
+      0.2
+    ],
+    "shorter": [
+      4.0,
+      0.15,
+      0.05
+    ],
+    "longer": [
+      4.0,
+      0.15,
+      0.5
+    ]
+  },
+  "lr": 0.001,
+  "batch": 32,
+  "exploration": 0.08,
+  "tune_seeds": [
+    2601,
+    2602
+  ],
+  "test_seeds": [
+    2701,
+    2702,
+    2703,
+    2704,
+    2705
+  ],
+  "conditions": [
+    [
+      "xxz",
+      6,
+      2048
+    ],
+    [
+      "phase_y",
+      6,
+      2048
+    ],
+    [
+      "phase_y",
+      4,
+      512
+    ]
+  ],
+  "checkpoints": [
+    400
+  ],
+  "train_count": 96,
+  "validation_count": 48,
+  "eval_count": 256,
+  "workers": 3
+}

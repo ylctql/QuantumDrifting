@@ -1,0 +1,46 @@
+{
+  "task": "ising",
+  "n": 6,
+  "method": "diffusion",
+  "seed": 706,
+  "stage": "test",
+  "lr": 0.001,
+  "steps": 1200,
+  "validation": {},
+  "scores": {
+    "1": {
+      "energy": 0.621320096710902,
+      "moment_rmse": 0.5543343424797058,
+      "ms_batch1": 0.13003333333472256,
+      "ms_batch64": 0.3316000002087094
+    },
+    "4": {
+      "energy": 0.4551884992340665,
+      "moment_rmse": 0.5120552778244019,
+      "ms_batch1": 0.464066666609142,
+      "ms_batch64": 1.1324333330170095
+    },
+    "12": {
+      "energy": 0.1486624205492429,
+      "moment_rmse": 0.242470383644104,
+      "ms_batch1": 1.3734333333559334,
+      "ms_batch64": 3.2918666668895944
+    },
+    "32": {
+      "energy": 0.08035084336278947,
+      "moment_rmse": 0.14026403427124023,
+      "ms_batch1": 3.6779666667522783,
+      "ms_batch64": 8.658133333180254
+    }
+  },
+  "parameters": 34592,
+  "copies_per_state": 2048,
+  "train_copies": 196608,
+  "val_copies": 0,
+  "model_copies": 0,
+  "recon_fidelity": 0.9410534655772462,
+  "prep_seconds": 0.0016066000007413095,
+  "train_seconds": 2.7031177999997453,
+  "wall_seconds": 3.1850107999998727,
+  "peak_mib": 605.9140625
+}

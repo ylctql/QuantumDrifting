@@ -1,0 +1,116 @@
+{
+  "task": "graph_measured",
+  "seed": 7010,
+  "steps": 32,
+  "data_seconds": 0.2941117000000304,
+  "checks": {
+    "reconstruction_fidelity": 0.9421723840562383
+  },
+  "arms": {
+    "guard": {
+      "curve": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.031249999999999993,
+          "energy": 0.03100196850295256
+        },
+        {
+          "step": 8,
+          "seconds": 2.6242574999996577,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.038295261873262834,
+          "energy": 0.031099242247493053
+        },
+        {
+          "step": 16,
+          "seconds": 2.659087599999566,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.04248284264842295,
+          "energy": 0.03122830005233479
+        },
+        {
+          "step": 24,
+          "seconds": 2.6968235999997887,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.04779104185540383,
+          "energy": 0.03137585863664949
+        },
+        {
+          "step": 32,
+          "seconds": 2.7364497999997184,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.053347341375759805,
+          "energy": 0.03153060428792864
+        }
+      ],
+      "counts": {
+        "keep": 24,
+        "scale": 8
+      },
+      "first": {
+        "action": "keep",
+        "ar_rms": 0.1388193815946579,
+        "rms": 0.1388193815946579,
+        "d2": 0.04556662552617921,
+        "floor": 0.10673170279511521
+      },
+      "training_seconds": 2.7364497999997184
+    },
+    "ar": {
+      "curve": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.031249999999999993,
+          "energy": 0.03100196850295256
+        },
+        {
+          "step": 8,
+          "seconds": 0.025335899999845424,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.038295261873262834,
+          "energy": 0.031099242247493053
+        },
+        {
+          "step": 16,
+          "seconds": 0.06084569999984524,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.04212059955160274,
+          "energy": 0.031219081401956172
+        },
+        {
+          "step": 24,
+          "seconds": 0.08765949999997247,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.04714140575853379,
+          "energy": 0.031357868818574275
+        },
+        {
+          "step": 32,
+          "seconds": 0.1165237000000161,
+          "mode_tv": 1.0,
+          "modes_found": 0,
+          "mean_best_fidelity": 0.052557936483005406,
+          "energy": 0.031507240561126304
+        }
+      ],
+      "counts": {},
+      "first": null,
+      "training_seconds": 0.1165237000000161
+    }
+  },
+  "seconds": 3.1718150000001515,
+  "peak_mib": 555.45703125
+}

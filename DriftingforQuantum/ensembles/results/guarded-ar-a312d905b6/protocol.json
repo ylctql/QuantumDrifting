@@ -1,0 +1,46 @@
+{
+  "seeds": [
+    5701,
+    5702,
+    5703,
+    5704,
+    5705,
+    5706,
+    5707,
+    5708,
+    5709,
+    5710,
+    5711,
+    5712
+  ],
+  "archive": "D:\\\u8bfe\u7a0b\\\u535a\u4e8c\u4e0a\\\u91cf\u5b50\u4eba\u5de5\u667a\u80fd\\NotDecided\\quantum_drifting\\ensembles\\results\\multiscale-confirm-967e68825d",
+  "train_states": 96,
+  "test_states": 256,
+  "batch": 32,
+  "checkpoints": [
+    400,
+    1200
+  ],
+  "primary_step": 1200,
+  "tolerance": 0.01,
+  "copies": {
+    "xxz": 8192,
+    "phase_y": 2048
+  },
+  "epsilon": 0.5,
+  "temperatures": [
+    0.02,
+    0.05,
+    0.2
+  ],
+  "certificate_bandwidths": "sqrt(2) * temperatures",
+  "regular_estimator": "off-diagonal U statistic; positive part before sqrt",
+  "ideal_estimator": "exact atomic weights",
+  "zero_tolerance": "32 * dtype epsilon",
+  "d2_zero_tolerance": 1e-14,
+  "particle_steps": 64,
+  "particle_lr": 0.12,
+  "null_batches": 32,
+  "torch": "2.11.0+cu128",
+  "workers": 3
+}

@@ -1,0 +1,50 @@
+{
+  "task": "phase_x",
+  "n": 4,
+  "method": "diffusion",
+  "seed": 708,
+  "stage": "test",
+  "lr": 0.004,
+  "steps": 1200,
+  "validation": {},
+  "scores": {
+    "1": {
+      "energy": 0.4444467426428472,
+      "moment_rmse": 0.6606581807136536,
+      "decoy_margin": -0.0027209375379002587,
+      "ms_batch1": 0.12280000009923242,
+      "ms_batch64": 0.2074999999119124
+    },
+    "4": {
+      "energy": 0.2775999059946638,
+      "moment_rmse": 0.5828691720962524,
+      "decoy_margin": -0.0003644341028299358,
+      "ms_batch1": 0.4496000001381617,
+      "ms_batch64": 0.7554666669117674
+    },
+    "12": {
+      "energy": 0.15870775864044906,
+      "moment_rmse": 0.33673009276390076,
+      "decoy_margin": 0.05144524839760467,
+      "ms_batch1": 1.3417666662765744,
+      "ms_batch64": 2.1911999998944034
+    },
+    "32": {
+      "energy": 0.1350361750765553,
+      "moment_rmse": 0.22135256230831146,
+      "decoy_margin": 0.10102042762606112,
+      "ms_batch1": 3.5774000001159343,
+      "ms_batch64": 5.808500000057393
+    }
+  },
+  "parameters": 16064,
+  "copies_per_state": 512,
+  "train_copies": 49152,
+  "val_copies": 0,
+  "model_copies": 0,
+  "recon_fidelity": 0.9484417753240723,
+  "prep_seconds": 0.001131500001065433,
+  "train_seconds": 2.0188383999993675,
+  "wall_seconds": 2.37515010000061,
+  "peak_mib": 588.75
+}

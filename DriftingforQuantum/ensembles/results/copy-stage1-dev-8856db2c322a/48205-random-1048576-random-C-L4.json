@@ -1,0 +1,117 @@
+{
+  "steps": 465,
+  "stop": "model",
+  "snapshots": {
+    "0": {
+      "rmse": 0.2231972687280375,
+      "target": 1048576,
+      "model": 0,
+      "inverse": 0
+    },
+    "8": {
+      "rmse": 0.20817310239424708,
+      "target": 1048576,
+      "model": 6521,
+      "inverse": 6521
+    },
+    "32": {
+      "rmse": 0.21276490238223664,
+      "target": 1048576,
+      "model": 20797,
+      "inverse": 20797
+    },
+    "128": {
+      "rmse": 0.24055623765042997,
+      "target": 1048576,
+      "model": 74449,
+      "inverse": 74449
+    }
+  },
+  "end": {
+    "rmse": 0.2219662660803341,
+    "target": 1048576,
+    "model": 262096,
+    "inverse": 262096
+  },
+  "model_bill": {
+    "model": 262096,
+    "inverse": 262096,
+    "bank_analyzer": 178752,
+    "bank_control_15": 8832,
+    "bank_control_4": 9216,
+    "bank_control_8": 8448,
+    "bank_control_23": 9216,
+    "bank_control_13": 6144,
+    "bank_control_0": 7296,
+    "bank_control_2": 8832,
+    "bank_control_3": 9216,
+    "bank_control_21": 6720,
+    "bank_control_9": 6528,
+    "bank_control_12": 8448,
+    "bank_control_6": 6528,
+    "bank_control_20": 6912,
+    "bank_control_19": 5376,
+    "bank_control_1": 5376,
+    "bank_control_18": 11520,
+    "bank_control_17": 5760,
+    "bank_control_10": 5760,
+    "bank_control_7": 6912,
+    "bank_control_14": 6528,
+    "bank_control_16": 7296,
+    "bank_control_11": 6528,
+    "bank_control_22": 7680,
+    "bank_control_5": 7680
+  },
+  "candidate_bill": {
+    "neg_proposals": 44640,
+    "neg_accepted": 7532,
+    "neg_empty": 463
+  },
+  "last_condition": 21,
+  "paid_probe": {
+    "target": 16384,
+    "model": 131072,
+    "inverse": 65536,
+    "mean_gain": 0.0031278161283432096,
+    "se_gain": 0.0021881256650819153,
+    "paired_gains": [
+      -0.0029793038295160557,
+      0.006549337954869755,
+      0.006027018526004957,
+      0.002914211862014182
+    ],
+    "distance": 0.019139235229453922,
+    "scale": 0.10117476033070784,
+    "within_distance_tolerance": true,
+    "training_first_step": {
+      "target": 1048576,
+      "model": 867,
+      "inverse": 867
+    }
+  },
+  "bank": "bank-48205-random-1048576",
+  "bank_build_seconds": 0.0,
+  "mean_coverage": 1.0,
+  "circuit_bill": {
+    "standard_circuits": 345440,
+    "standard_logical_cz": 690880,
+    "bank_cx": 6613824,
+    "bank_depth_sum": 10188864
+  },
+  "job": {
+    "seed": 48205,
+    "access": "random",
+    "budget": 1048576,
+    "init": "random",
+    "arm": "C",
+    "profile": "L4"
+  },
+  "config": {
+    "batch": 12,
+    "lr": 0.012,
+    "rule": "ratio",
+    "lambda": 4.0
+  },
+  "wall": 1.2118125999995755,
+  "peak_mib": 673.14453125
+}
