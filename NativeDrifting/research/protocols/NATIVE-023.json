@@ -1,0 +1,23 @@
+{
+  "card": "NATIVE-023",
+  "split": "development",
+  "seed": 230333, "bench_seed": 230434, "check_seed": 230535,
+  "fit": [2, 3, 4, 5, 6, 7, 8], "predict": [10, 12],
+  "teachers": 24,
+  "rates": {"qdm": 0.03, "ot": 0.15},
+  "batch": {"qdm": 8, "ot": 4},
+  "budgets": [32768,46341,65536,92682,131072,185364,262144,370728,524288,741455,1048576,1482910,2097152,2965821,4194304],
+  "epsilon": 0.10, "secondary": [0.15,0.20],
+  "diagnostic_limit": 524288,
+  "blocks": 16, "repeats": 8, "panel": 128, "normalizer_pairs": 4096,
+  "bootstrap": 400, "bootstrap_seed": 230636,
+  "workers": 12,
+  "packages": ["numpy","numba","llvmlite","scipy","matplotlib"],
+  "files": [
+    "research/cards/NATIVE-023.md", "research/protocols/NATIVE-023.json",
+    "experiments/scale_chain.py", "experiments/shared_circuits.py",
+    "experiments/shared_training.py", "experiments/distill_circuits.py",
+    "research/qdm_scaling.py", "research/scaling_analysis.py",
+    "research/scaling_checks.py", "research/run.py", "research/curve_progress.py"
+  ]
+}

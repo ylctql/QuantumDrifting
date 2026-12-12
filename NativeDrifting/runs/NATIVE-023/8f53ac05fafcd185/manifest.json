@@ -1,0 +1,104 @@
+{
+  "card": "NATIVE-023",
+  "cpu": "AMD64",
+  "files": {
+    "experiments/distill_circuits.py": "61f0b98fcdfd194a7627743b2377ddb21cf202f54dd5992da6b5fd25bac31f07",
+    "experiments/scale_chain.py": "8dd675b246bd47cdd536d96dcde85ebb7ce2cd3447b80185467d58740723033c",
+    "experiments/shared_circuits.py": "21f988e50d18bd3e307f3ab7e0c0abc20eda29382b47d1fd1f22582f28c334c7",
+    "experiments/shared_training.py": "f918ca1349cc43da0c1b05321429262aebf92fd3b4315065cab0d725ccfb79df",
+    "research/cards/NATIVE-023.md": "98a0026819f2a60d3c82d77f692baee3c2eaeeedb5e1690eb91d1c607efd2331",
+    "research/curve_progress.py": "8bf9d67c6a36b9ca03bebbb832110a8ac2b3c222e7a66a57409a4ff96e74bfc7",
+    "research/protocols/NATIVE-023.json": "373c02451aecacf6a24dd0192bc226781accd4f0a7c861619520028269402fe8",
+    "research/qdm_scaling.py": "c2cbac257367b9f0179a1cf048d054cf332ef1bfb90c25fba42caf09299f1c6b",
+    "research/run.py": "2ba36f4af17660be640ad9516f8273a462fea8191c4a487002cd540980d32080",
+    "research/scaling_analysis.py": "cf091b9655a9d8e435d48592cc4d49fb74abd8ac460cc06159293dd7f0101545",
+    "research/scaling_checks.py": "47f7daabdc98c6c3daa4dff137b5896afb3013cd6a83c04b1cd4db55b8e49f54"
+  },
+  "packages": {
+    "llvmlite": "0.44.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.61.2",
+    "numpy": "2.2.6",
+    "scipy": "1.16.2"
+  },
+  "python": "3.13.6",
+  "spec": {
+    "batch": {
+      "ot": 4,
+      "qdm": 8
+    },
+    "bench_seed": 230434,
+    "blocks": 16,
+    "bootstrap": 400,
+    "bootstrap_seed": 230636,
+    "budgets": [
+      32768,
+      46341,
+      65536,
+      92682,
+      131072,
+      185364,
+      262144,
+      370728,
+      524288,
+      741455,
+      1048576,
+      1482910,
+      2097152,
+      2965821,
+      4194304
+    ],
+    "card": "NATIVE-023",
+    "check_seed": 230535,
+    "diagnostic_limit": 524288,
+    "epsilon": 0.1,
+    "files": [
+      "research/cards/NATIVE-023.md",
+      "research/protocols/NATIVE-023.json",
+      "experiments/scale_chain.py",
+      "experiments/shared_circuits.py",
+      "experiments/shared_training.py",
+      "experiments/distill_circuits.py",
+      "research/qdm_scaling.py",
+      "research/scaling_analysis.py",
+      "research/scaling_checks.py",
+      "research/run.py",
+      "research/curve_progress.py"
+    ],
+    "fit": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "normalizer_pairs": 4096,
+    "packages": [
+      "numpy",
+      "numba",
+      "llvmlite",
+      "scipy",
+      "matplotlib"
+    ],
+    "panel": 128,
+    "predict": [
+      10,
+      12
+    ],
+    "rates": {
+      "ot": 0.15,
+      "qdm": 0.03
+    },
+    "repeats": 8,
+    "secondary": [
+      0.15,
+      0.2
+    ],
+    "seed": 230333,
+    "split": "development",
+    "teachers": 24,
+    "workers": 12
+  }
+}

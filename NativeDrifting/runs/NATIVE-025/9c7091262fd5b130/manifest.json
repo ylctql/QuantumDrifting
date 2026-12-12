@@ -1,0 +1,79 @@
+{
+  "files": {
+    "experiments/distill_circuits.py": "61f0b98fcdfd194a7627743b2377ddb21cf202f54dd5992da6b5fd25bac31f07",
+    "experiments/ensemble_score.py": "8c1ba0ea7398c2a86347880169238f63e7456f2b74ebd097da16b086835ad02e",
+    "experiments/scale_chain.py": "8dd675b246bd47cdd536d96dcde85ebb7ce2cd3447b80185467d58740723033c",
+    "experiments/shared_circuits.py": "21f988e50d18bd3e307f3ab7e0c0abc20eda29382b47d1fd1f22582f28c334c7",
+    "experiments/shared_training.py": "f918ca1349cc43da0c1b05321429262aebf92fd3b4315065cab0d725ccfb79df",
+    "research/cards/NATIVE-025.md": "cc8842ecc073fc4504f6c19692dd011b77f71b8bb021fbfe621eab785ed3b523",
+    "research/curve_progress.py": "8bf9d67c6a36b9ca03bebbb832110a8ac2b3c222e7a66a57409a4ff96e74bfc7",
+    "research/protocols/NATIVE-025.json": "ed19f3b27749ae29f58cdda82c72278dec72e0fb791e45fba2abdb485f340a97",
+    "research/run.py": "2ba36f4af17660be640ad9516f8273a462fea8191c4a487002cd540980d32080",
+    "research/score_calibration.py": "f4e5ca11545fb2d27c25f59669f3bcdebed45aab9ccf366e21b6f2555babc39e"
+  },
+  "packages": {
+    "llvmlite": "0.44.0",
+    "numba": "0.61.2",
+    "numpy": "2.2.6",
+    "scipy": "1.16.2"
+  },
+  "python": "3.13.6",
+  "spec": {
+    "boot_seed": 250636,
+    "bootstrap": 4000,
+    "calibration": "results/NATIVE-023/diagnostic.json",
+    "calibration_sha256": "f234400e200a7c3f342fe7d11e64a993c5599924da83a6583f6a8ac648ceb5f7",
+    "card": "NATIVE-025",
+    "check_seed": 250535,
+    "cut": 0.1,
+    "files": [
+      "research/protocols/NATIVE-025.json",
+      "research/cards/NATIVE-025.md",
+      "research/score_calibration.py",
+      "experiments/ensemble_score.py",
+      "experiments/scale_chain.py",
+      "experiments/shared_circuits.py",
+      "experiments/shared_training.py",
+      "experiments/distill_circuits.py",
+      "research/run.py",
+      "research/curve_progress.py"
+    ],
+    "mixed": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "norm": 4096,
+    "packages": [
+      "numpy",
+      "numba",
+      "llvmlite",
+      "scipy"
+    ],
+    "pairs": 48,
+    "panels": 2,
+    "prefix": 64,
+    "sample": 128,
+    "seed": 250933,
+    "shifts": [
+      0.01,
+      0.1,
+      0.25
+    ],
+    "sizes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "split": "confirm",
+    "workers": 8
+  }
+}
