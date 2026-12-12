@@ -1,0 +1,20 @@
+{
+  "card":"NATIVE-018", "split":"dev", "entry":"research/c2_structure.py",
+  "inputs":["experiments/c2_slope.py","c2_hardware.py","experiments/c2.py","experiments/reupload.py",
+    "experiments/shared_circuits.py","experiments/shared_training.py","experiments/shared_scoring.py",
+    "experiments/distill_circuits.py","research/c2_pilot.py","research/protocols/NATIVE-016.json",
+    "research/reupload_pilot.py","research/shared_comparison.py","research/shared_planning.py",
+    "runs/NATIVE-016/8acd6560772ab79f/manifest.json","runs/NATIVE-016/8acd6560772ab79f/summary.json",
+    "runs/NATIVE-017/d8be26d3c65e1f16/manifest.json"],
+  "packages":["numpy","scipy"],"timeout_seconds":300,
+  "settings":{
+    "parent":"8acd6560772ab79f6a4c829ebbeaaabe2d3d6fc9736da3ff5727c53e906f9b0d",
+    "workers":4, "caps":[131072,262144], "seed":140333, "diagnostic_seed":180631,
+    "maxiter":140, "maxfun":200, "student_order":9, "teacher_order":10,
+    "validation_order":16, "smooth":1e-10, "margin":0.02
+  },
+  "cells":[{"id":"control-0","family":5,"start":0},{"id":"control-4","family":5,"start":4},
+           {"id":"bank-0","family":0,"start":0},{"id":"bank-4","family":0,"start":4}],
+  "bounds":{"teachers":[4,4],"trajectories":[8,8],"reads":[2097152,2097152],
+            "max_identity_error":[0,1e-11],"max_gradient_error":[0,0.000001]}
+}

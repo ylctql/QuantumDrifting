@@ -1,0 +1,30 @@
+{
+  "card": "NATIVE-017",
+  "split": "dev",
+  "entry": "research/check_c2_hardware.py",
+  "inputs": [
+    "c2_hardware.py",
+    "research/c2_pilot.py", "research/protocols/NATIVE-016.json",
+    "research/reupload_pilot.py", "research/shared_comparison.py",
+    "experiments/c2.py", "experiments/reupload.py", "experiments/shared_training.py",
+    "experiments/shared_circuits.py", "experiments/shared_scoring.py", "experiments/distill_circuits.py",
+    "runs/NATIVE-016/8acd6560772ab79f/manifest.json", "runs/NATIVE-016/8acd6560772ab79f/summary.json"
+  ],
+  "packages": ["numpy","scipy","qiskit"],
+  "timeout_seconds": 120,
+  "settings": {
+    "parent": "8acd6560772ab79f6a4c829ebbeaaabe2d3d6fc9736da3ff5727c53e906f9b0d",
+    "seed": 170635, "latent_count": 8, "training_reads": 8192
+  },
+  "cells": [{"id": "fixed-cx"}],
+  "bounds": {
+    "models": [96,96],
+    "max_unitary": [0,1e-11],
+    "max_inverse": [0,1e-11],
+    "max_shift": [0,1e-11],
+    "max_bell_gradient": [0,1e-10],
+    "max_qiskit": [0,1e-11],
+    "max_fd": [0,1e-7],
+    "trials": [8,8]
+  }
+}
