@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-022.md",
+  "status": "running",
+  "summary": "已按冻结方案实现训练、配对汇总与恢复。当前执行协议外自检及计时，未开正式任务。",
+  "next": "核验准备工作并写明一行启动命令。",
+  "evidence": [
+    "research/cards/NATIVE-022.md",
+    "research/reupload_projection.py",
+    "experiments/fixed_projection.py",
+    "research/projection_report.py"
+  ],
+  "base": 54,
+  "action": "checkpoint",
+  "why": "先复现 021 的 H，检查物理初值、固定方向的局部参数秩与回传、读数截止点，再估计运行时间。",
+  "revision": 55,
+  "card_sha256": "ff5b4e08c7b67a18aad3d46d7f6886b98f3c5e012ebc0adba1fb476266e678c1",
+  "date": "2026-12-12"
+}

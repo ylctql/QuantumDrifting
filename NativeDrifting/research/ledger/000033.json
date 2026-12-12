@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-014.md",
+  "status": "ready",
+  "summary": "NATIVE-014 已核验 7,680 条开发、14,592 份重评分及 5,120 条独立校准记录。六族等权主误差分支 QDM 0.2904、共享 QDM 0.2314、分支 OT 0.3371、共享 OT 0.2962。共享 QDM 在十格中七格最低，分支 OT 在固定 Ising 两格及二比特 Pauli 最低。",
+  "next": "独立确认尚未执行。若继续，先核对七格的面板误差、五格的样本量上限和指标反转，再按锁定配置及 31,232 条预计轨迹另开确认卡。",
+  "evidence": [
+    "research/notes/NATIVE-014-results.md",
+    "runs/NATIVE-014/ead2a983c885ac2b/configuration-lock.json",
+    "runs/NATIVE-014/ead2a983c885ac2b/variance-plan.json",
+    "research/cards/NATIVE-014.md"
+  ],
+  "base": 32,
+  "action": "checkpoint",
+  "why": "六个含连续变化的任务中，192 位教师的 QDM 主误差均因共享而降低。固定四条 Ising 线路时方向相反。逐条匹配的平均误差以分支 OT 最低，同事件重放误差以分支 QDM 最低。",
+  "revision": 33,
+  "card_sha256": "313d6b33327288e596330c79439368c128b4ec2aa261ef45b37aee467f1ec14f",
+  "date": "2026-12-12"
+}

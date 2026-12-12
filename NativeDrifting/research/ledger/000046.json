@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-018.md",
+  "status": "completed",
+  "summary": "双比特 C2 的 J 跨度上界约 0.0612。增加一个独立输入斜率后，32 条开发训练的连续和固定 Ising 误差分别变化 +0.0044、+0.0006。四个单元核验、重放完成，已归档线路图及六页报告。",
+  "next": "另开诊断卡，冻结其余参数，在零与正负非零斜率处比较完整 QDM 的期望更新、读数方差与主误差下降方向。先不扩大训练或增加 CX。",
+  "evidence": [
+    "results/NATIVE-018/c2-structure.pdf",
+    "results/NATIVE-018/c2-circuit.svg",
+    "research/notes/NATIVE-018-structure.md",
+    "runs/NATIVE-018/64b9089798cce07c/comparison.json"
+  ],
+  "base": 45,
+  "action": "close",
+  "why": "有限读数未过扩大门槛。白盒分别改善 0.0123、0.0231。零斜率处 J² 的光滑统计量存在一阶抵消，完整 QDM 仍需检验。保留原版两 CX 默认实现。",
+  "revision": 46,
+  "card_sha256": "2fafa58fe54f0b86c9e5ab7c9366206a285b148987c18994e678872997d133c2",
+  "date": "2026-12-12"
+}

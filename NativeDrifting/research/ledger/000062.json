@@ -1,0 +1,19 @@
+{
+  "focus": "固定共享模型和教师机制，QDM 在不同量子比特数上达到相同生成精度需要多少次总测量？",
+  "card": "research/cards/NATIVE-023.md",
+  "status": "inconclusive",
+  "summary": "NATIVE-023 已核验并归档。首轮读数在解析范围内，7 比特未观测到中位数，三条曲线都高估了 10、12 比特的达标成本。固定误差 0.10 下的总测量标度证据不足。",
+  "next": "先验证同目标和错配目标的区分能力，按规模复核可比的误差指标和评分预算后另卡重测。保留本轮原始判据和独立确认集。",
+  "evidence": [
+    "results/NATIVE-023/scaling.png",
+    "results/NATIVE-023/results.pdf",
+    "runs/NATIVE-023/8f53ac05fafcd185/summary.json",
+    "results/NATIVE-023/diagnostic.json"
+  ],
+  "base": 61,
+  "action": "close",
+  "why": "事后错配教师不经目标训练，10、12 比特分别有 21/24、24/24 组通过两面板评分。目标间距离与各自内部距离均接近 1，固定门槛在大尺寸失去区分力。",
+  "revision": 62,
+  "card_sha256": "98a0026819f2a60d3c82d77f692baee3c2eaeeedb5e1690eb91d1c607efd2331",
+  "date": "2026-12-12"
+}

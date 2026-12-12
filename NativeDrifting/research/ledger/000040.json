@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-016.md",
+  "status": "running",
+  "summary": "C2 完整和精简臂通过矩阵、移位梯度、积分、预算及恢复自检。12 条满额协议外轨迹计时 4.82 秒，6 进程预计 96 条用时 24–39 秒。签名 8acd6560772ab79f。",
+  "next": "python -B -X utf8 research/c2_pilot.py run 完成后执行 verify，对照主预算、匹配用量与参数秩。",
+  "evidence": [
+    "research/notes/NATIVE-016-timing.json",
+    "research/c2_pilot.py",
+    "experiments/c2.py",
+    "research/protocols/NATIVE-016.json"
+  ],
+  "base": 39,
+  "action": "checkpoint",
+  "why": "预检点完整双比特平均投影导数秩 12，内部保真度秩 10。删偏置的代价按配对实验判断。",
+  "revision": 40,
+  "card_sha256": "9e931b594a035cf189a0811017d5d1f684f7e06ffed9385deee773ba2342672f",
+  "date": "2026-12-12"
+}

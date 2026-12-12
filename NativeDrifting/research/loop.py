@@ -110,6 +110,17 @@ def load_record(path):
     return data
 
 
+def evidence_path(name):
+    """旧检查点仍引用迁移前的笔记。显示和起草时直接给出正文路径。"""
+    if name.startswith("research/notes/NATIVE-") and name.endswith(".md"):
+        note = local_file(name).read_text(encoding="utf-8-sig").strip()
+        moved = re.fullmatch(r"本文已迁至 \[[^]]+\]\(\.\./\.\./(实验文档/[^)]+\.md)\)。", note)
+        if moved:
+            local_file(moved[1])
+            return moved[1]
+    return name
+
+
 def resume(data):
     print(f"检查点 {data['revision']:06d} · {data['date']} · {data['status']}")
     for label, key in (("主问题", "focus"), ("工作卡", "card"), ("进展", "summary"),
@@ -117,12 +128,13 @@ def resume(data):
         print(f"{label}　{data[key]}")
     print(f"按需核查（路径相对 {ROOT.name}）")
     for name in data["evidence"]:
-        print(f"  {name}")
+        print(f"  {evidence_path(name)}")
 
 
 def draft(current, action, dest):
     require(not dest.resolve().is_relative_to(LEDGER), "草稿须保存在 ledger 以外")
-    data = {key: current[key] for key in ("focus", "card", "status", "summary", "next", "evidence")}
+    data = {key: current[key] for key in ("focus", "card", "status", "summary", "next")}
+    data["evidence"] = [evidence_path(name) for name in current["evidence"]]
     data.update(base=current["revision"], action=action, why="")
     if action == "close":
         data["status"] = "completed"
@@ -185,6 +197,8 @@ def check(paths):
         previous = data
     docs = [RESEARCH / name for name in ("README.md", "HISTORY.md", "IDEAS.md")]
     docs += sorted((RESEARCH / "cards").glob("*.md")) + sorted(ROOT.glob("*.md"))
+    docs += [RESEARCH / "notes" / "README.md", *sorted((RESEARCH / "notes").glob("NATIVE-*.md"))]
+    docs += sorted((ROOT / "实验文档").rglob("*.md"))
     count = 0
     for doc in docs:
         for link in re.findall(r"\[[^\]]*\]\(([^)]+)\)", doc.read_text(encoding="utf-8-sig")):

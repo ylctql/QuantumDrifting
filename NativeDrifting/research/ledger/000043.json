@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-017.md",
+  "status": "completed",
+  "summary": "C2 新硬件入口 c2_hardware.py 实现固定 CX。默认联合分解 2 CX，直接分解 4 CX。96 份旧模型、23,040 个移位矩阵、8 次短训练及 Qiskit 核验通过，--verify 和 --replay 通过，016 保持可复现。",
+  "next": "后续 C2 固定门训练和导出从 c2_hardware.py 进入。评估实机收益需按目标设备比较编译后成本。若继续模型研究，按 016 的建议先诊断双比特 Ising 拟合上限，再确定是否扩量。",
+  "evidence": [
+    "research/notes/NATIVE-017-hardware.md",
+    "c2_hardware.py",
+    "runs/NATIVE-017/d8be26d3c65e1f16/cell-fixed-cx.json",
+    "research/notes/NATIVE-016-pilot.md"
+  ],
+  "base": 42,
+  "action": "close",
+  "why": "2 CX 和 4 CX 两种门表均保持原模型参数及梯度。完整臂按 016 执行量重算，学生 CX 减半，总逻辑 CX 约降 14.87%。未上真机，未改变 016 的生成质量判断。",
+  "revision": 43,
+  "card_sha256": "625f7fb44c068e4de0cbb6b118f83df444f2016a64d42358706346ad945d75fb",
+  "date": "2026-12-12"
+}

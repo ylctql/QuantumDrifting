@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-021.md",
+  "status": "ready",
+  "summary": "登记下一轮重复编码机制对照的准备工作，正式训练留作单独入口。沿用 019 两端，添加两组中间模型和一组保留原初始化及去 Y 门次序的对照。",
+  "next": "核验轨迹与前缀，采用非研究教师计时，评估正式 120 条训练的成本和一行运行命令。",
+  "evidence": [
+    "research/cards/NATIVE-021.md",
+    "research/protocols/NATIVE-021.json",
+    "results/NATIVE-019/updates.json",
+    "research/notes/NATIVE-019-plan.md"
+  ],
+  "base": 49,
+  "action": "open",
+  "why": "每位置更新减少可以从门数推出，误差贡献需要匹配访问顺序与次数。另有独立的 020 预算曲线文件，保留不改。",
+  "revision": 50,
+  "card_sha256": "d204b09cce22923b54ac843e5d70a5011da4afb2edee857b1418b88c3de6eb76",
+  "date": "2026-12-12"
+}

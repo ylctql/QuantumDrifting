@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-019.md",
+  "status": "running",
+  "summary": "图线路、归档配对和统计入口就绪。80 份 A 收据已核验，五种尺寸与一个非链图通过门表和梯度自检，另用 98,304 个模拟读数作切点与计时检查。",
+  "next": "从 NativeDrifting 执行 python -B -X utf8 research/reupload_suite.py run 和 verify，解读匹配读数结果，记录跨任务决策。",
+  "evidence": [
+    "research/cards/NATIVE-019.md",
+    "experiments/graph_reupload.py",
+    "research/reupload_suite.py",
+    "research/protocols/NATIVE-019.json"
+  ],
+  "base": 47,
+  "action": "checkpoint",
+  "why": "同部署 CX，参数数目约为 A4 六成。短程外推训练约 10 秒，含重评分和并发争用预计分钟量级以内。",
+  "revision": 48,
+  "card_sha256": "9c8234454f1b98e815e6f3af2f9cce79d6323d9f6fc580049f4f38e332e3bc64",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-021.md",
+  "status": "completed",
+  "summary": "用户完成正式实验。120 条新增收据与 40 对端点、两档评分、全部短 H 已核验。D 两档平均误差最低。高档每门从三分量改为一路后 36/40 位教师误差上升，六族等权差 +0.03536。",
+  "next": "下一轮优先分开复核 S、H 的参数缩放、初始化与访问顺序。保留 D 为精度参照、H 为低参数候选。",
+  "evidence": [
+    "results/NATIVE-021/results.pdf",
+    "results/NATIVE-021/scores.png",
+    "research/cards/NATIVE-021.md",
+    "runs/NATIVE-021/9e54c562aff28661/comparison.json"
+  ],
+  "base": 52,
+  "action": "close",
+  "why": "高档缩短 H 的代价 +0.01941，减去总差一半为 +0.00096，区间跨零。低档支持更新次数的作用。高低档 H−S 均超过排查线，不能把差距只归因于门数。",
+  "revision": 53,
+  "card_sha256": "d204b09cce22923b54ac843e5d70a5011da4afb2edee857b1418b88c3de6eb76",
+  "date": "2026-12-12"
+}

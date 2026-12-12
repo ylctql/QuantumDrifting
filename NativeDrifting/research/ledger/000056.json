@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-022.md",
+  "status": "ready",
+  "summary": "固定投影 P 与 H 主比较已准备，正式训练未启动。核验上游档案，自检 327,680 次、六进程短测 1,638,400 次模拟读数，收据恢复和报告复核通过。签名前缀 060bb7c9a2f22816。",
+  "next": "用户按准备说明单行命令启动 run，预计 70–90 秒，六进程共 160 条。完成后执行 research/reupload_projection.py verify，检查两档和逐族表现，按主要归档流程整理，不将开发结果当独立确认。",
+  "evidence": [
+    "research/notes/NATIVE-022-preparation.md",
+    "research/cards/NATIVE-022.md",
+    "research/reupload_projection.py",
+    "runs/NATIVE-022/timing/060bb7c9a2f22816-1797047488182364500.json"
+  ],
+  "base": 55,
+  "action": "checkpoint",
+  "why": "在 H 上固定三路混合，不增参数和量子门。额外 U 排查边缘变化，T、I 拆分训练。高档 P−H 为主要判据，保留旧 A4 与 D 参照。",
+  "revision": 56,
+  "card_sha256": "ff5b4e08c7b67a18aad3d46d7f6886b98f3c5e012ebc0adba1fb476266e678c1",
+  "date": "2026-12-12"
+}

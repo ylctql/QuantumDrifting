@@ -1,0 +1,18 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-017.md",
+  "status": "ready",
+  "summary": "登记 C2 固定双比特门实现自检。保留所有独立参数，将两次可调 ZZ 分解到单比特门，直接路径 4 CX，联合分解目标 2 CX。",
+  "next": "完成固定门实现、Qiskit 门表、训练检查和旧存档重放。",
+  "evidence": [
+    "research/protocols/NATIVE-017.json",
+    "experiments/c2.py",
+    "research/notes/NATIVE-016-pilot.md"
+  ],
+  "base": 41,
+  "action": "open",
+  "why": "兼容固定纠缠门的硬件。逐样本检查酉矩阵和训练梯度，保持 016 参数与证据不变。",
+  "revision": 42,
+  "card_sha256": "625f7fb44c068e4de0cbb6b118f83df444f2016a64d42358706346ad945d75fb",
+  "date": "2026-12-12"
+}

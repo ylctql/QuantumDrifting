@@ -1,0 +1,18 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-018.md",
+  "status": "running",
+  "summary": "额外斜率的固定 CX 排布与模拟器矩阵、J 解析式和移位均通过预检。两格白盒目标及有限读数门角导数核验的最大偏差小于 8×10⁻¹¹。",
+  "next": "执行 python -B -X utf8 research/run.py NATIVE-018，验证后报告分格有限读数与多起点诊断，单独绘制实际门表。",
+  "evidence": [
+    "experiments/c2_slope.py",
+    "research/c2_structure.py",
+    "research/protocols/NATIVE-018.json"
+  ],
+  "base": 44,
+  "action": "checkpoint",
+  "why": "新线路共享原 C2 的起点，首个奇偶旋转多一个零初值斜率。单次仍 2 CX，10 个移位位置。",
+  "revision": 45,
+  "card_sha256": "2fafa58fe54f0b86c9e5ab7c9366206a285b148987c18994e678872997d133c2",
+  "date": "2026-12-12"
+}

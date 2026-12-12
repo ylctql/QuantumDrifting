@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-021.md",
+  "status": "ready",
+  "summary": "NATIVE-021 实验准备及协议外计时完成。120 条新增训练合计 28,878,213 个模拟读数。六进程墙时预计约 70–80 秒。已向用户提供单行 PowerShell 入口，未启动正式训练。",
+  "next": "若用户已执行命令，先核对 runs/NATIVE-021/9e54c562aff28661 与进程，使用 python -B -X utf8 research/reupload_bridge.py verify 核验完整结果。需要续跑时改用 run。没有正式结果时保持待运行。",
+  "evidence": [
+    "research/notes/NATIVE-021-preparation.md",
+    "research/cards/NATIVE-021.md",
+    "research/reupload_bridge.py",
+    "runs/NATIVE-021/timing/9e54c562aff28661-1797045704855129700.json"
+  ],
+  "base": 51,
+  "action": "checkpoint",
+  "why": "位置数解释了平均更新频率差异，误差来源仍须对照。D 与 S 隔离输入变换和稀疏化，H 保留 R 的共有门初始化与访问顺序，截取 H 前缀诊断更新次数。",
+  "revision": 52,
+  "card_sha256": "d204b09cce22923b54ac843e5d70a5011da4afb2edee857b1418b88c3de6eb76",
+  "date": "2026-12-12"
+}

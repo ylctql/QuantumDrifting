@@ -1,0 +1,19 @@
+{
+  "focus": "能否用相同的重复噪声编码规则，在不同规模和分布类型上以更少可训练参数、同等部署 CX 及测量预算接近或超过方案 A 的随机过程生成质量？",
+  "card": "research/cards/NATIVE-022.md",
+  "status": "ready",
+  "summary": "登记同参数、同移位位置下的固定投影 P 与 H 对照，增加 U 检查边缘分布，T、I 分解原训练差。",
+  "next": "只做协议外实现自检和六进程计时，核对旧档，给出正式运行入口和成本。",
+  "evidence": [
+    "research/cards/NATIVE-022.md",
+    "research/protocols/NATIVE-022.json",
+    "research/notes/NATIVE-019-plan.md",
+    "runs/NATIVE-021/9e54c562aff28661/comparison.json"
+  ],
+  "base": 53,
+  "action": "open",
+  "why": "021 中 D 到 S 同时改变参数和输入。保留 H 的初值、优化坐标与门序列，只改变固定输入规则，检验能否以 A4 一半参数获得实际改善。",
+  "revision": 54,
+  "card_sha256": "ff5b4e08c7b67a18aad3d46d7f6886b98f3c5e012ebc0adba1fb476266e678c1",
+  "date": "2026-12-12"
+}

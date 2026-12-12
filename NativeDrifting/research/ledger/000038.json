@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-015.md",
+  "status": "unsupported",
+  "summary": "NATIVE-015 开发初筛完成。6 进程估时 23–40 秒，48 条含启动实测 24.894 秒，训练读数 12,582,912 次。按 262,144 上限，C 减 A＋QDM 在相位、连续 Ising、固定 Ising 上分别 +0.1642、+0.1178、+0.1579。旧 288 份与新 48 份收据、汇总、恢复核验通过。",
+  "next": "暂停扩大本版线路的训练。若继续，另开卡先验证新编码能覆盖纯相位轴并让纠缠参数改变相对过程，再决定是否复用这三格。未运行 C＋OT、B 或独立确认。",
+  "evidence": [
+    "research/notes/NATIVE-015-pilot.md",
+    "runs/NATIVE-015/25a9835bb9694d49/comparison.md",
+    "research/reupload_pilot.py",
+    "research/notes/NATIVE-015-geometry.py"
+  ],
+  "base": 37,
+  "action": "close",
+  "why": "两项连续任务均超过 +0.02，匹配用量后判断不变。事后推导及 12,288 对样本矩阵复核表明仅第一层 RX 能改变内部过程保真度，此版不能精确表示非退化纯相位族。",
+  "revision": 38,
+  "card_sha256": "0a0c3647e77c531e021673131bf358d47d9386c58a089c2a2ab3e0834bee3f60",
+  "date": "2026-12-12"
+}

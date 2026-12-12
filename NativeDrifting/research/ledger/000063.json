@@ -1,0 +1,18 @@
+{
+  "focus": "怎样让随机过程的评价指标在量子比特数增加时仍能排除错误目标，并对已知程度的分布偏差给出可比的分数？",
+  "card": "research/cards/NATIVE-025.md",
+  "status": "ready",
+  "summary": "已登记 NATIVE-025。旧错配数据仅作设计和校准，固定原 S、相对误差 R、同规模错配归一化 T 及独立教师检验。",
+  "next": "在校准表与计分实现自检后，复算 023 冻结终点并检验新教师，不运行训练。",
+  "evidence": [
+    "research/cards/NATIVE-025.md",
+    "research/protocols/NATIVE-025.json",
+    "results/NATIVE-023/diagnostic.json"
+  ],
+  "base": 62,
+  "action": "pivot",
+  "why": "023 的组内和组间距离都趋近 1。用相似度归一化消去共同缩放，再检验不同掺错比例及相同物理偏转。",
+  "revision": 63,
+  "card_sha256": "cc8842ecc073fc4504f6c19692dd011b77f71b8bb021fbfe621eab785ed3b523",
+  "date": "2026-12-12"
+}

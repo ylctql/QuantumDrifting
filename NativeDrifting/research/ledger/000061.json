@@ -1,0 +1,19 @@
+{
+  "focus": "固定共享模型和教师机制，QDM 在不同量子比特数上达到相同生成精度需要多少次总测量？",
+  "card": "research/cards/NATIVE-023.md",
+  "status": "ready",
+  "summary": "正式训练已由用户完成，签名 8f53ac05fafcd185 的 432 条轨迹与 216 份诊断均通过 verify。7 比特仅 8/24 达标，10 和 12 比特均 24/24，模型外推全部落空。按封存判据证据不足。",
+  "next": "归档前事后复算同尺寸教师 i 对下一位 (i+1) mod 24 的固定生成器，原两评分面板同时 ≤0.10 的比例，附原教师自比较及终点匹配保真度。只重用已生成的开发教师与评分输入，不加训练、额外读数或更改判据。",
+  "evidence": [
+    "research/cards/NATIVE-023.md",
+    "runs/NATIVE-023/8f53ac05fafcd185/summary.json",
+    "runs/NATIVE-023/8f53ac05fafcd185/prediction-lock.json",
+    "runs/NATIVE-023/8f53ac05fafcd185/status.json"
+  ],
+  "base": 60,
+  "action": "checkpoint",
+  "why": "需要解释固定误差门槛是否跨尺寸保持相同的区分力，不能从 10、12 比特回落推断训练更容易。",
+  "revision": 61,
+  "card_sha256": "98a0026819f2a60d3c82d77f692baee3c2eaeeedb5e1690eb91d1c607efd2331",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-016.md",
+  "status": "completed",
+  "summary": "NATIVE-016 两臂 96 条初筛已核验。6 进程估时 24–39 秒，实际 34.381 秒。高预算相位 5→2 参数误差 0.0427→0.0095，双比特删两偏置后连续和固定 Ising 误差分别增加 0.0571、0.0528。",
+  "next": "已知相位可用 2 参数。双比特保留末端偏置，暂缓整体扩量。若后续继续，先另卡检查连续 Ising 的表达误差与有限读数优化差距。无独立确认。",
+  "evidence": [
+    "research/notes/NATIVE-016-pilot.md",
+    "runs/NATIVE-016/8acd6560772ab79f/comparison.md",
+    "runs/NATIVE-016/8acd6560772ab79f/summary.json",
+    "research/c2_pilot.py"
+  ],
+  "base": 40,
+  "action": "close",
+  "why": "96 份初值和末值的平均 Choi 投影导数均满列秩。双比特 d 对内部保真度无影响但有独立作用。相位可用已知结构，有先验和更新频率差异。两项 Ising 完整 C2 平均误差仍高于原 C。",
+  "revision": 41,
+  "card_sha256": "9e931b594a035cf189a0811017d5d1f684f7e06ffed9385deee773ba2342672f",
+  "date": "2026-12-12"
+}

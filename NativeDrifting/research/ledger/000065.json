@@ -1,0 +1,19 @@
+{
+  "focus": "怎样让随机过程的评价指标在量子比特数增加时仍能排除错误目标，并对已知程度的分布偏差给出可比的分数？",
+  "card": "research/cards/NATIVE-025.md",
+  "status": "supported",
+  "summary": "NATIVE-025 同族评分校准通过。432 对独立新教师、各两份 128 样本，T 保留正确复本 431 组，半错 1 组、全错 0 组通过。全部九个尺寸通过预设掺错判据。",
+  "next": "如继续同族标度研究，以 T 衡量相对分布误差，R 检查物理扰动，先做预算与可达性先导，再封存完整路径的新训练。不同任务族需重新校准，原始训练和旧结论不变。",
+  "evidence": [
+    "research/notes/NATIVE-025-metric.md",
+    "results/NATIVE-025/results.pdf",
+    "runs/NATIVE-025/9c7091262fd5b130/summary.json",
+    "results/NATIVE-025/old_prefix.json"
+  ],
+  "base": 64,
+  "action": "close",
+  "why": "与已知掺错比例平方的逐尺寸最大均值偏差 0.0782。相同物理偏转下 T 仍受尺寸影响，需另报 R。023 路径 95 条跑满未过，337 条提前停止，不能推算新达标成本。",
+  "revision": 65,
+  "card_sha256": "cc8842ecc073fc4504f6c19692dd011b77f71b8bb021fbfe621eab785ed3b523",
+  "date": "2026-12-12"
+}

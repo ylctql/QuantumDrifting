@@ -1,0 +1,19 @@
+{
+  "focus": "怎样用量子态副本在寄存器上实现可验证的漂移，并得到可重复制备的生成器？",
+  "card": "research/cards/NATIVE-014.md",
+  "status": "ready",
+  "summary": "NATIVE-014 已按总读数上限重算 5,120 条校准轨迹。共享 QDM 与共享 OT 的六族等权主误差在 262,144 次上限为 0.2629 和 0.2962，131,072 次上限为 0.3218 和 0.3021。高预算下独立分支的配对差区间跨零。",
+  "next": "独立确认尚未执行。后续如把总测量改为主要资源轴，另开卡按实际总读数保存模型并在同一预算下选型和评分，保留高低两个预算的反转检查。",
+  "evidence": [
+    "research/notes/NATIVE-014-total-budget.md",
+    "research/shared_budget_report.py",
+    "research/notes/NATIVE-014-results.md",
+    "runs/NATIVE-014/ead2a983c885ac2b/configuration-lock.json"
+  ],
+  "base": 33,
+  "action": "checkpoint",
+  "why": "原设计的同总读数辅助截面用上限内最后一份存档。QDM 的 73 条第三档超出 262,144，采用第二档。对齐读数的线性插值也显示低预算 OT 领先、高预算共享 QDM 领先。",
+  "revision": 34,
+  "card_sha256": "313d6b33327288e596330c79439368c128b4ec2aa261ef45b37aee467f1ec14f",
+  "date": "2026-12-12"
+}
