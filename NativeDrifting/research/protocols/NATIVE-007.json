@@ -1,0 +1,13 @@
+{
+  "card":"NATIVE-007", "workers":4, "pilot_instances":16, "min_instances":48,
+  "max_instances":480, "primary_alpha":0.04, "subgroup_alpha":0.01,
+  "margin":0.01, "power_gap":0.015, "power_per_test":0.98,
+  "target_halfwidth":0.008, "sd_upper_confidence":0.90,
+  "train_events":500, "score_events":120, "matched_steps":12, "bandwidth":2,
+  "repeats_per_side":2, "move_rate":0.16, "mass_rate":0.35,
+  "tasks":{
+    "mpe6":{"tickets":6,"axes":8,"budgets":[96000,384000]},
+    "ring2":{"tickets":6,"axes":3,"budgets":[24000,96000]},
+    "xxz4":{"tickets":6,"axes":6,"budgets":[64000,256000]}
+  }
+}

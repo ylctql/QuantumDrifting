@@ -1,0 +1,161 @@
+{
+  "contrasts": [
+    {
+      "baseline": "move",
+      "capped": false,
+      "gap": 0.03,
+      "halfwidth": 0.009992725114871806,
+      "margin": 0.02,
+      "metric": "mass_error",
+      "pilot_sd": 0.06143821634513869,
+      "planned_power": 0.9999998775205923,
+      "required_or_cap": 444,
+      "task": "aligned",
+      "upper_sd": 0.0813923465706265
+    },
+    {
+      "baseline": "move",
+      "capped": false,
+      "gap": 0.03,
+      "halfwidth": 0.009991599656599633,
+      "margin": 0.02,
+      "metric": "ot",
+      "pilot_sd": 0.05820659903366236,
+      "planned_power": 0.999999878389982,
+      "required_or_cap": 399,
+      "task": "tilted",
+      "upper_sd": 0.0771111526843699
+    },
+    {
+      "baseline": "mass",
+      "capped": false,
+      "gap": 0.02,
+      "halfwidth": 0.00999378597405504,
+      "margin": 0.02,
+      "metric": "ot",
+      "pilot_sd": 0.04153982325597363,
+      "planned_power": 0.995133290487234,
+      "required_or_cap": 205,
+      "task": "tilted",
+      "upper_sd": 0.05503128007394211
+    },
+    {
+      "baseline": "move",
+      "capped": false,
+      "gap": 0.015,
+      "halfwidth": 0.004999720486664349,
+      "margin": 0.01,
+      "metric": "ot",
+      "pilot_sd": 0.030634823760232327,
+      "planned_power": 0.9999998740928483,
+      "required_or_cap": 441,
+      "task": "noise",
+      "upper_sd": 0.04058451467105761
+    },
+    {
+      "baseline": "move",
+      "capped": false,
+      "gap": 0.03,
+      "halfwidth": 0.009471043398185044,
+      "margin": -0.03,
+      "metric": "mass_error",
+      "pilot_sd": 0.016697371698234532,
+      "planned_power": 0.9999999901884518,
+      "required_or_cap": 40,
+      "task": "balanced",
+      "upper_sd": 0.022120405586755112
+    }
+  ],
+  "tasks": {
+    "aligned": {
+      "pairs": 444,
+      "pilot_receipts": [
+        "33c63dd732f739380687e76ff60ae627ffa967427f75fe76541642f4bbe11896",
+        "a411837e3097b98dabed9e0c505357d0f4f0e2f85e0ae350e02d18924a20a487",
+        "154bf4914d8d68f388d1e233c8b1d5094abd50a0c4f86b4f70f1a46accfd41ef",
+        "5407b6586b5f42ea48549f8bbd42e8c45373f05469b1e5972bfeb3c97989cd3a",
+        "81ab2879a5c1d24d5818db70fdb8989a366a8b735777a77e760e7564943e559e",
+        "315654952f2c7bb6bb61f2b7a3e112770326415ddaddbeb730d0e7f84fa50930",
+        "1440312cf01d71cec97b1d7b4c273022b4690291af48ac7c581370b14bb36871",
+        "230727a0a5aa4ec74f6bfaf146968d650a786cfb2951201b7a895ce586d7cf7a",
+        "bcc352c76698bf4f747ac26db3e6a4954a6b01e505dca0a1fabc032452302e31",
+        "0bba11d09be3be701b054c0f45e9adf0e057230e8eb22f80619dc06f91754e06",
+        "ab2fb6f65960b55e23d524f7db1e075f0940c433dbbace5d6f0bd0f9845c61ff",
+        "1a16c278d395a52f647c7712a0706aee9ed6be666fbe5793240101b8882a7cb9",
+        "69cf92594ce7bfc4a39ec31ca946e25b2ecc2527c03098e659e644bdee726728",
+        "0587dc2fdac1c5ab6b79e7b30d070eee690035bdfe533d7e9b608b5afc87f44e",
+        "7d5e16b7fe8f94a934b667f04e03699a022d2a48a94ca0de487d46aa01dd55e8",
+        "449e95063b50727c9c44dec3470fd3fdb41f1006a78141bd5f91d952ffb32b40"
+      ],
+      "pilot_seconds_per_pair": 0.18475878750001584
+    },
+    "balanced": {
+      "pairs": 40,
+      "pilot_receipts": [
+        "87285be941dc838cd5b357983c0a0e60fa19a57702c6f4f070ccb20b66f9ea6b",
+        "05ffb660876b74b8d15a9d010c86c358e5cdfb8716e2021bf0b8023ad449871a",
+        "0b286786ffe25846b07ca571b7be62614e6774940992963f97a3af7f65162a52",
+        "0ecfa0bd49ae45fd4439d69dad107ae7d0e71ecc606b3e1f5eba756ea3abd119",
+        "22874155a0f7cfb97c3f864ce78f4be7bae2736d5cfb53cd458cde05518bfcdf",
+        "22a3ad8e6c8fa6f04586c071eed4f6d65f7093c9a974d029ac4bddd7717c57b9",
+        "c487bac33139b173adb5db1ef043440758cdc5cbbc01b867f3fadf06804f0e97",
+        "9e510af1c653b9565434dd41a324a0b79ce314ab7af5df0f7e0f858b6fd59ff1",
+        "aa3b728b9dbc2838cf51428e675ff4f9158617f8e52f7ca481565fbdb7ad3c6c",
+        "1924baed01427579bb20709750e5e334dedbfaca7aaf652d0958b24749486b6f",
+        "37f57826a49492a119041c7758ea9998f33085df39d5c41c9330239ba582bc1b",
+        "9d65ec4af24afdae7bfdd0043481c812e8e5c5d7906b6f94bf88398b61d05534",
+        "38ad1e33bfac7749f703f5afe860248688ad5b42eee75dfb9d225ba3ee11c32b",
+        "d9f841eff3e9a0db139cb0999062e23ccf0218d2eaf2c93be72923464bffe9a7",
+        "cce6690fc85163d8929fcae498964ade2efb2c1df81929ace9d92bdb73e51374",
+        "588cecc3c6f71d9641b8f6190c379e38f0e86c8849f4076b127303cb5d5fac42"
+      ],
+      "pilot_seconds_per_pair": 0.17789673125002992
+    },
+    "noise": {
+      "pairs": 441,
+      "pilot_receipts": [
+        "9d2b6dc21ee51613f424b3f5a5ad077792ea7fcd6bb4d616abfe6c5f2477c926",
+        "86b32e35eea9c2b26a50a5544c28e33f8130ce6acddc9430a78095f5d49a9656",
+        "ac628acbfb84374317f44993b45a66055b5ed989b961dbbaf701c190a77eefd8",
+        "b5a16d3a2451594bbad5c8b740c70791d2f4e0789d8c46e70f7429be2e591422",
+        "585916162fab8c37b175068345df70ab46f99872e6836052bb1433eb6e7a3897",
+        "c79668b9d8c922ccee2701bef1ddc904f3558f36fc0378df353ae6a15635289a",
+        "af9b46107f43250836e1873456c35e97567149a0633a8271647745e21a9a3ae9",
+        "f19f614e9dce6e39c138e640733b5a130179cb39b97388eab539bcd1f3559101",
+        "e34e0a770581dd95dc062a305b99baab7c3870dbdb0efe30765718e07f54d432",
+        "c8a10cf42b6ba7ce5f0d99a1dff76fc00dce51a6e1fc1b554a704e826cac274a",
+        "b6ed42bfb20a434d6fc7ae6a5f5b35f7deb18635a6b4baba316fb6cd8092d7f9",
+        "b75f97fef94caaca7c6378578964b1a3f386f07401d1a7254a4c68727212a101",
+        "235f8175adcb5fcdde7ee183b54eda4aa7e6189c9d861907ce7ba603aecef860",
+        "e067d2490a336507c1d46912345041c85eb6fa3fd23c19a5e7982fe4fe059e02",
+        "00cf705a34ea382c1d79190f6153a42e6d1bc01c5c0efb68ce8e80fcd4d06279",
+        "f0e95f2fce4e0622d7012b689b25360b6b857fd6760053876e9761ba0664ef3f"
+      ],
+      "pilot_seconds_per_pair": 0.492545437500155
+    },
+    "tilted": {
+      "pairs": 399,
+      "pilot_receipts": [
+        "aa1be1b3a1a34a408367e777b534cc4c800dad1630cc1aac11024bbd4d371ca0",
+        "9c6bde71389aab36688dac7c493475659a5d17bd3885176f10812a0af15c5e09",
+        "a77a936f9e241c07ceb11f2c524dc20810148854130188570ecb9e7c0338444d",
+        "04677e0018f400516285f66291e050eda88fe2765761efef9c46050508a9b29a",
+        "659845925f86da2cb57ad419d0d0c33f581e3b299c9ec8b61a83a2f56d817bcb",
+        "c5fa9935a941e65e0b2c3194988b1dc7813bbc38d5598d69ca69a3751f65f97c",
+        "b95abb058811a83d6bd21c71d5e719b55df85dd1fb5ea6056c1e18b44fbe7b3d",
+        "fb09419ae7391a6aabf547ee2962150272e9f9fae667246d82eba4b9e3997e18",
+        "bb2581282c99b6d04b71d95d3cbe68201a8f452d12efe5a0585b8d46bc34a7bd",
+        "27697890792531b01f088fd0f562b04cfbf024facc206663b7205a416b4c68f7",
+        "a64ec3eaadc97841de3434dba3610c2c4175e91df0f39c7ebda119a9c43029e0",
+        "a0d43b31c2ba94ef623fded8d8a208a3987752030414b32be03d57d2004e3dca",
+        "12195eebcf9881d2faf9c9d7ab478ca825069df924fb67a6287248e8bda74381",
+        "e1f4c9362266dbbe2063d309e320d25f8bc355b19157b33463015a82e480bd2c",
+        "7abd00f93ae1dac69adcdec8c42e385cef5d7295d6819349c59993790582be8d",
+        "6b1aa91ecd20f279aa8cb38af6d50195c585d1f2e49115d8135f42dc37c89ecb"
+      ],
+      "pilot_seconds_per_pair": 0.1779538687501372
+    }
+  },
+  "wall_minutes": 1.5723537602870055,
+  "worker_seconds": 377.3649024688813
+}

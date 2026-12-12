@@ -1,0 +1,20 @@
+{
+  "card": "NATIVE-006", "workers": 4, "pilot_pairs": 16,
+  "min_pairs": 40, "max_pairs": 800, "family_alpha": 0.05,
+  "family_beta": 0.10, "sd_upper_confidence": 0.90,
+  "bandwidth": 2, "repeats_per_side": 2, "move_rate": 0.16, "mass_rate": 0.35,
+  "train_events": 500, "score_events": 96, "score_batches": 6,
+  "tasks": {
+    "aligned": {"tickets": 2, "budgets": [1024,4096,16384], "targets": {"mass_error": 0.05,"support_error": 0.02}},
+    "tilted":  {"tickets": 2, "budgets": [1024,4096,16384], "targets": {"mass_error": 0.05,"support_error": 0.02}},
+    "noise":   {"tickets": 12, "budgets": [24000,96000,384000], "targets": {"p_xx_error": 0.10,"ot": 0.20}},
+    "balanced":{"tickets": 2, "budgets": [1024,4096,16384], "targets": {"mass_error": 0.05,"support_error": 0.02}}
+  },
+  "contrasts": [
+    {"task":"aligned","metric":"mass_error","baseline":"move","margin":0.02,"gap":0.03},
+    {"task":"tilted","metric":"ot","baseline":"move","margin":0.02,"gap":0.03},
+    {"task":"tilted","metric":"ot","baseline":"mass","margin":0.02,"gap":0.02},
+    {"task":"noise","metric":"ot","baseline":"move","margin":0.01,"gap":0.015},
+    {"task":"balanced","metric":"mass_error","baseline":"move","margin":-0.03,"gap":0.03}
+  ]
+}
