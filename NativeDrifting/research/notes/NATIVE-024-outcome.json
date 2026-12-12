@@ -1,0 +1,43 @@
+{
+  "card": "NATIVE-024",
+  "status": "inconclusive",
+  "execution": "completed",
+  "date": "2026-12-12",
+  "split": "development",
+  "signature": "e0fb1eb7a2b00a48e913c5e01d145e5291cb2bde5bf53c6f084c73364d05a430",
+  "checks": {
+    "verified_old_receipts": 8320,
+    "verified_paths": 5440,
+    "verified_report_pages": 6,
+    "initial_reference_paths": 320
+  },
+  "decision": "unresolved",
+  "primary": {
+    "cap": 262144,
+    "delta": 0.0028294089118417625,
+    "group": "suite",
+    "lower": -0.004946810507754905,
+    "method": "exp",
+    "reference": "qdm",
+    "score": 0.25098125226610674,
+    "section": "total",
+    "upper": 0.010605628331438431
+  },
+  "source": "runs/NATIVE-024/e0fb1eb7a2b00a48",
+  "files": {
+    "runs/NATIVE-024/e0fb1eb7a2b00a48/summary.json": "bf0de7a465a44f0af42a0a02cb0d89f927683de2ff0844315f971fc606b95f3a",
+    "runs/NATIVE-024/e0fb1eb7a2b00a48/comparison.csv": "10336a4092a6c84faeb32b9055e3c47929fa8ef60cc8ec91c285ab83efb97990",
+    "runs/NATIVE-024/e0fb1eb7a2b00a48/resources.csv": "59a94cc7843ca987f19311166abe1562d11474158d6f8c44a045b8f4944985ae",
+    "runs/NATIVE-024/e0fb1eb7a2b00a48/shadows.csv": "7256dbf000847653899a7cbc38915a3e1882d4603ad0757a75cf029850e81443",
+    "runs/NATIVE-024/e0fb1eb7a2b00a48/lock.json": "50bec1e77056cd873e0cdf548678d61e26b8a317531762de8960601d687d3646",
+    "runs/NATIVE-024/e0fb1eb7a2b00a48/manifest.json": "638499941553732fd6de633fce6db3da0251757e0da409fdb2a0faac26dff8fa",
+    "results/NATIVE-024/build_report.py": "919604d33ba8e72e453fe52747657ec71804183ba67a72e469723ccd8a3b78f2",
+    "results/NATIVE-024/circuit.pdf": "811c4e70ef930f5fd700a7106fb4b530d343ab9d7c04d1ca8046073cfd070444",
+    "results/NATIVE-024/circuit.png": "b1510ceb7f93f184fcbcfc5c3a3ec70f82962ba65dfdf9139bdce4fc0d68e837",
+    "results/NATIVE-024/initial.json": "1bf849b813463eec0dc5fc973b9904ba0f71e3bfc19af2870ce2d6739b2b991f",
+    "results/NATIVE-024/initial.py": "5efa7b208b4dcf97782c42d6f78b363af1fb69cc3d3c3e14bf1e4e5bc0429bed",
+    "results/NATIVE-024/results.pdf": "a1653773e39a1f58817c06a8c922b0baa2391f151cf2e17778ceb29766cc18e0",
+    "results/NATIVE-024/scores.png": "ca2cea69d7fc57b56f1ac0b5320fe710c8f7432b129f3118e9362295677491a2"
+  },
+  "verify": "python -B -X utf8 research/fair_baselines.py verify"
+}

@@ -1,0 +1,11 @@
+{
+  "card":"NATIVE-024", "split":"development", "source":"e18d24155899cd92",
+  "tune":240231, "check":240535, "bench":240434, "eval":200333,
+  "tune_teachers":4, "teachers":8, "replicas":2, "capacities":[4,8],
+  "methods":["qdm","ot","dot","exp","m2","energy","shadow"],
+  "grid":[[0.03,false],[0.03,true],[0.15,false],[0.15,true]],
+  "batch":8, "factor":0.25, "decay_after":65536,
+  "caps":[65536,131072,196608,262144,524288],
+  "teacher_cap":65536, "primary":262144, "margin":0.02, "families":4,
+  "forks":["ot_slow","dot_fixed","dot_slow"], "panel_id":2000000
+}

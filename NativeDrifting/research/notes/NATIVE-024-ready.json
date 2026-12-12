@@ -1,0 +1,64 @@
+{
+  "card": "NATIVE-024",
+  "checks": {
+    "interrupt_after": 3,
+    "legacy_equivalence": 40,
+    "seed": 240535,
+    "shadow_errors": [
+      0.010283974144472185,
+      0.012261043915674784
+    ],
+    "short_paths": 760,
+    "tamper_rejected": true,
+    "verified_020": 8320,
+    "accelerated_paths": 70,
+    "max_score_error": 6.661338147750939e-16,
+    "replicated_pipeline_paths": 140,
+    "concurrency": [
+      8,
+      12,
+      16
+    ]
+  },
+  "command": "& 'C:\\Python313\\python.exe' -B -X utf8 'D:\\课程\\博二上\\量子人工智能\\QuantumDrifting\\NativeDrifting\\research\\fair_baselines.py' run --workers 12",
+  "date": "2026-12-12",
+  "manifest": {
+    "source": "e18d24155899cd927c053625e908969f9b2fff3658b9ae3facd640a25346970d",
+    "split": "development",
+    "backend": "cuda",
+    "numba": "0.61.2",
+    "llvmlite": "0.44.0",
+    "psutil": "7.0.0",
+    "source_summary": "b22bb244277fde198d13ced7bba10a65ad1ebf91c1b059133dd023943400c6f9",
+    "spread": "e1f616c77a04c6460b2829f8a835b42966369468605a5be84c224a30dced3161",
+    "files": {
+      "research/protocols/NATIVE-024.json": "a9b858395dce42829519215f3577ad4d927510cd053f400daa7ad071e6cfb8e6",
+      "research/cards/NATIVE-024.md": "d09f6fa5aa10ff7bed44b5018ace04a70c57cc9171376d0d2d83989111a5dae0",
+      "research/notes/NATIVE-024-proposal.md": "ee6ea382a5519113beb1bf96b7d4246a4893b1b656b3b89fe55ed4f5709c821c",
+      "research/notes/NATIVE-024-review.md": "5b5b60289307a1a1e9b27694be8ed5bbddadb62bd5f9016a0be4f6e6ddca92b7",
+      "experiments/fair_training.py": "f3d4b6e3a15752eb5019f9629dea7ec07684f99d87c783779f8505bf3e91edac",
+      "research/fair_scores.py": "0e6a8c38cda4c6660f968316b7711a1368018be794cfba761a59a185eafe98d2",
+      "research/fair_jobs.py": "e5025b9f3b56949e5ea1edca06c5c5cbaadfc03d3435dcbf3512dd75ec797fac",
+      "research/fair_baselines.py": "38891047e897e63aad0fdba7433a6f44430f3a62606d172486697dabbb642251",
+      "research/fair_checks.py": "6ef3eeb32da6116f0c3f437d3213ec19463644d6acb1d8d7f790c0c032cce89a",
+      "experiments/fair_accel.py": "362e44f535a48f50efe267950b625aaf6a6cb31a2e5cafcf6d01e7082b8015d6",
+      "experiments/fair_exchange.py": "e91c02dc36494e06422bec823529561cdf79eeccc9499eed82cec4696889b6a1",
+      "experiments/scale_chain.py": "8dd675b246bd47cdd536d96dcde85ebb7ce2cd3447b80185467d58740723033c",
+      "research/fair_cuda.py": "2ee66eaa7eafaf5ef7380d0e6da4438f8c07448b0f7575a363330dd21ba35c00"
+    }
+  },
+  "output": "runs/NATIVE-024/e0fb1eb7a2b00a48",
+  "prepared": "research/notes/NATIVE-024-preparation.md",
+  "signature": "e0fb1eb7a2b00a48e913c5e01d145e5291cb2bde5bf53c6f084c73364d05a430",
+  "split": "development",
+  "started": false,
+  "status": "ready",
+  "timing": "runs/NATIVE-024/timing/pipeline-e0fb1eb7a2b00a48-1797055082347535700.json",
+  "upper_reads": 2013265920,
+  "previous_signature": "2b7841028f7e40c53222c68d856b579783ef08b67bcda2b47b8502583198e5db",
+  "performance": "research/notes/NATIVE-024-performance.md",
+  "estimated_minutes": [
+    9,
+    15
+  ]
+}

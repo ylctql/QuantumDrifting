@@ -1,0 +1,22 @@
+{
+  "card": "NATIVE-020",
+  "split": "development",
+  "seed": 200333,
+  "check_seed": 200535,
+  "teachers": 8,
+  "replicas": 2,
+  "capacities": [4, 8],
+  "rules": ["qdm", "ot"],
+  "configuration": "runs/NATIVE-014/ead2a983c885ac2b/configuration-lock.json",
+  "configuration_sha256": "e5b757906b8ee945d2d529e9fa3aad8aa2b6ffe8445a08c052ac355dc73f5680",
+  "budgets": [32768, 49152, 65536, 98304, 131072, 196608, 262144, 393216, 524288, 786432, 1048576, 1572864, 2097152],
+  "panel_id": 2000000,
+  "stop": {
+    "from": 524288,
+    "consecutive": 2,
+    "suite": 0.005,
+    "gap": 0.005,
+    "by_capacity": 0.01,
+    "by_cell": 0.025
+  }
+}

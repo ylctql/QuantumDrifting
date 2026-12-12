@@ -1,0 +1,18 @@
+{
+  "card": "NATIVE-014",
+  "phase": "development-and-independent-variance-calibration",
+  "workers": 6,
+  "development_teachers": 12,
+  "variance_teachers": 32,
+  "variance_replicas": 2,
+  "capacities": [4, 8],
+  "architectures": ["branch", "shared"],
+  "rules": ["qdm", "ot"],
+  "rates": [0.03, 0.15],
+  "local_readouts": [false, true],
+  "batches": [4, 8],
+  "budgets": [16384, 65536, 131072, 262144],
+  "panel_sizes": [256, 512, 1024],
+  "panel_se_target": 0.005,
+  "seeds": {"development": 140231, "variance": 140333, "timing": 140434, "smoke": 140535}
+}
