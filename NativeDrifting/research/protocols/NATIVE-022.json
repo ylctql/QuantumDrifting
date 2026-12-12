@@ -1,0 +1,23 @@
+{
+  "card": "NATIVE-022",
+  "split": "dev",
+  "parent": "9e54c562aff28661e31aa5ffa958250591ca2a59fc2d74525aa5c29ad2d52630",
+  "inputs": [
+    "research/cards/NATIVE-022.md",
+    "research/protocols/NATIVE-022.json",
+    "experiments/fixed_projection.py",
+    "research/reupload_projection.py",
+    "research/projection_report.py"
+  ],
+  "arms": ["T", "I", "P", "U"],
+  "caps": [131072, 262144],
+  "reads": 38504284,
+  "workers": 6,
+  "check_seed": 220535,
+  "bench_seed": 220434,
+  "bench_caps": [8192, 32768],
+  "margin": 0.01,
+  "a_margin": 0.02,
+  "worst": 0.05,
+  "families": 4
+}
