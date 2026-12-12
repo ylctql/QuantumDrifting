@@ -1,0 +1,26 @@
+{
+  "card": "NATIVE-013",
+  "workers": 6,
+  "qubits": [4, 6],
+  "families": ["offset", "correlated", "domains"],
+  "branches": [4, 8],
+  "replay": [12, 0],
+  "budgets": [512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072],
+  "thresholds": [0.025, 0.0125, 0.00625],
+  "primary_threshold": 0.0125,
+  "plateau_margin": 0.00125,
+  "development_teachers": 12,
+  "confirmation_teachers": 112,
+  "confirmation_max": 192,
+  "paired_seeds": 3,
+  "probes_per_panel": 64,
+  "seeds": {"development": 13013, "confirmation": 23013, "timing": 33013, "smoke": 43013},
+  "candidates": {
+    "qdm": [{"rate": 0.14, "shots": 4}, {"rate": 0.065, "shots": 8}, {"rate": 0.24, "shots": 8}],
+    "dense-ot": [{"rate": 0.14, "shots": 2}, {"rate": 0.065, "shots": 4}, {"rate": 0.24, "shots": 8}],
+    "debiased-ot": [{"rate": 0.14, "shots": 2, "batch": 2}, {"rate": 0.065, "shots": 4, "batch": 4}, {"rate": 0.24, "shots": 8, "batch": 4}],
+    "mmd": [{"rate": 0.14, "shots": 4}, {"rate": 0.065, "shots": 8}, {"rate": 0.24, "shots": 8}],
+    "physics": [{"model": "point"}, {"model": "smooth"}, {"model": "mixture"}],
+    "shadow": [{}]
+  }
+}
