@@ -1,0 +1,24 @@
+{
+  "card": "NATIVE-011",
+  "split": "dev",
+  "parent_protocol": "research/protocols/NATIVE-009.json",
+  "archive": "runs/NATIVE-010/b85fe79e05d788bc",
+  "workers": 6,
+  "base_reads": 65536,
+  "ensemble_multipliers": [0.25, 0.5, 1, 2, 4, 8, 16],
+  "single_schedules": [
+    {"rate":0.003,"decay":false}, {"rate":0.01,"decay":false},
+    {"rate":0.03,"decay":false}, {"rate":0.08,"decay":false},
+    {"rate":0.03,"decay":true}, {"rate":0.08,"decay":true}
+  ],
+  "tuning_teachers": 6,
+  "pilot_teachers": 20,
+  "paired_restarts": 3,
+  "tuning_seed_base": 11010000,
+  "pilot_seed_base": 11020000,
+  "timing_seed_base": 11030000,
+  "family_alpha": 0.05,
+  "margin": 0.01,
+  "per_contrast_power": 0.80,
+  "sd_upper_confidence": 0.80
+}

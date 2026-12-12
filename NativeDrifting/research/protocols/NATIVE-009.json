@@ -1,0 +1,125 @@
+{
+  "card": "NATIVE-009",
+  "split": "dev",
+  "entry": "experiments/distill_validation.py",
+  "inputs": [
+    "experiments/distill_cell.py",
+    "experiments/distill_circuits.py",
+    "experiments/distill_checks.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 300,
+  "settings": {
+    "teacher_layers": 8,
+    "student_layers": 2,
+    "bandwidth": 2,
+    "gradient_shots": 12,
+    "plan_shots": 12,
+    "readout_budgets": [
+      16384,
+      65536
+    ],
+    "teacher_budget": 16384,
+    "cx_budget_per_bond": 720000,
+    "score_probes": 256,
+    "learning_rates": [
+      0.03,
+      0.08,
+      0.22,
+      0.55,
+      1.1
+    ],
+    "unitary_arms": [
+      "qdm",
+      "hst",
+      "lhst",
+      "product-erm"
+    ],
+    "ensemble_arms": [
+      "qdm",
+      "ot-global",
+      "ot-local",
+      "mmd-exp",
+      "mmd2"
+    ]
+  },
+  "bounds": {
+    "max_primary_unused_fraction": [
+      0,
+      0.03
+    ],
+    "missing_resource_axis": [
+      0,
+      0
+    ]
+  },
+  "cells": [
+    {
+      "id": "q2-k1",
+      "qubits": 2,
+      "branches": 1,
+      "tuning_seeds": [
+        902101,
+        902102,
+        902103
+      ],
+      "validation_seeds": [
+        902151,
+        902152,
+        902153,
+        902154
+      ]
+    },
+    {
+      "id": "q2-k4",
+      "qubits": 2,
+      "branches": 4,
+      "tuning_seeds": [
+        902401,
+        902402,
+        902403
+      ],
+      "validation_seeds": [
+        902451,
+        902452,
+        902453,
+        902454
+      ]
+    },
+    {
+      "id": "q3-k1",
+      "qubits": 3,
+      "branches": 1,
+      "tuning_seeds": [
+        903101,
+        903102,
+        903103
+      ],
+      "validation_seeds": [
+        903151,
+        903152,
+        903153,
+        903154
+      ]
+    },
+    {
+      "id": "q3-k4",
+      "qubits": 3,
+      "branches": 4,
+      "tuning_seeds": [
+        903401,
+        903402,
+        903403
+      ],
+      "validation_seeds": [
+        903451,
+        903452,
+        903453,
+        903454
+      ]
+    }
+  ]
+}

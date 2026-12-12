@@ -1,0 +1,1425 @@
+{
+  "body": {
+    "cell": {
+      "branches": 4,
+      "id": "q2-k4-dev2",
+      "qubits": 2,
+      "seed": 800242
+    },
+    "observation": {
+      "coarse_whitebox": {
+        "heldout_haar_infidelity": 0.028787406915530278,
+        "matched_average_gate_infidelity": 0.02848739798845661,
+        "process_ot": 0.03560924748557076,
+        "two_copy_moment_hs2": 0.03398877386602012
+      },
+      "initial": {
+        "heldout_haar_infidelity": 0.6927923280171526,
+        "matched_average_gate_infidelity": 0.6977174716461906,
+        "process_ot": 0.8721468395577382,
+        "two_copy_moment_hs2": 1.0528540527652486
+      },
+      "methods": {
+        "mmd-exp": {
+          "0.08": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6904057631466409,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6982666831575224,
+                "paid": {
+                  "bell_readouts": 3958,
+                  "logical_cx": 66468,
+                  "product_readouts": 0,
+                  "screen_proposals": 1344,
+                  "screen_rejections": 733,
+                  "student_forward": 2377,
+                  "student_inverse": 3958,
+                  "teacher_forward": 1581
+                },
+                "process_ot": 0.8728333539469029,
+                "two_copy_moment_hs2": 0.9012780053898258,
+                "updates": 14
+              },
+              {
+                "heldout_haar_infidelity": 0.6581806806299523,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.6676511237048889,
+                "paid": {
+                  "bell_readouts": 16381,
+                  "logical_cx": 280524,
+                  "product_readouts": 0,
+                  "screen_proposals": 5952,
+                  "screen_rejections": 3760,
+                  "student_forward": 9385,
+                  "student_inverse": 16381,
+                  "teacher_forward": 6996
+                },
+                "process_ot": 0.8345639046311111,
+                "two_copy_moment_hs2": 0.49701595315700103,
+                "updates": 62
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 280596,
+              "product_readouts": 0,
+              "screen_proposals": 5952,
+              "screen_rejections": 3760,
+              "student_forward": 9385,
+              "student_inverse": 16384,
+              "teacher_forward": 6999
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.6794675613055295,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.6882180391723136,
+                "paid": {
+                  "bell_readouts": 10605,
+                  "logical_cx": 179748,
+                  "product_readouts": 0,
+                  "screen_proposals": 3744,
+                  "screen_rejections": 2254,
+                  "student_forward": 6231,
+                  "student_inverse": 10605,
+                  "teacher_forward": 4374
+                },
+                "process_ot": 0.860272548965392,
+                "two_copy_moment_hs2": 0.621698781814925,
+                "updates": 39
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.6783758950325299,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6856525585765666,
+                "paid": {
+                  "bell_readouts": 9859,
+                  "logical_cx": 166896,
+                  "product_readouts": 0,
+                  "screen_proposals": 3456,
+                  "screen_rejections": 2062,
+                  "student_forward": 5810,
+                  "student_inverse": 9859,
+                  "teacher_forward": 4049
+                },
+                "process_ot": 0.8570656982207082,
+                "two_copy_moment_hs2": 0.6419596152575975,
+                "updates": 36
+              }
+            },
+            "student_angles": [
+              [
+                0.29832256667164603,
+                -0.4331487843082868,
+                0.11141436144174374,
+                -0.1922148171694427,
+                -0.5065370927838216,
+                -0.20723445952433153,
+                -0.515842763043638,
+                0.060522289543483654,
+                -0.5345690646187046,
+                -0.2946680143658744
+              ],
+              [
+                0.27926793389601384,
+                0.14925097324143577,
+                0.41927620302434015,
+                0.4547493334153688,
+                -0.2436020933019972,
+                0.6093912213046041,
+                -0.14001753477199946,
+                0.5700485023293567,
+                0.647888545250183,
+                -0.5521998879680118
+              ],
+              [
+                -0.0647544243529703,
+                -0.41077668836588116,
+                -0.1747635892596307,
+                -0.09114934552794174,
+                0.1692792845730674,
+                0.6567708531507493,
+                -0.1591831749202444,
+                -0.6995254862663669,
+                0.3631449505187423,
+                0.36849333706224313
+              ],
+              [
+                -0.7653176325271259,
+                -0.09401538924692396,
+                -0.1107487108499679,
+                0.26022844630168146,
+                0.18280666261711565,
+                -0.3814060125446442,
+                0.5650253315822154,
+                0.36109122300844393,
+                0.1390999552083347,
+                -0.0023475723100558413
+              ]
+            ]
+          },
+          "0.22": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6147366720075739,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6179294435131978,
+                "paid": {
+                  "bell_readouts": 3858,
+                  "logical_cx": 65112,
+                  "product_readouts": 0,
+                  "screen_proposals": 1344,
+                  "screen_rejections": 796,
+                  "student_forward": 2290,
+                  "student_inverse": 3858,
+                  "teacher_forward": 1568
+                },
+                "process_ot": 0.7724118043914971,
+                "two_copy_moment_hs2": 0.5950489829502638,
+                "updates": 14
+              },
+              {
+                "heldout_haar_infidelity": 0.46363229497456393,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.4667790976170119,
+                "paid": {
+                  "bell_readouts": 16216,
+                  "logical_cx": 282972,
+                  "product_readouts": 0,
+                  "screen_proposals": 6144,
+                  "screen_rejections": 4209,
+                  "student_forward": 8851,
+                  "student_inverse": 16216,
+                  "teacher_forward": 7365
+                },
+                "process_ot": 0.5834738720212649,
+                "two_copy_moment_hs2": 0.35503612071475177,
+                "updates": 64
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 285900,
+              "product_readouts": 0,
+              "screen_proposals": 6204,
+              "screen_rejections": 4247,
+              "student_forward": 8943,
+              "student_inverse": 16384,
+              "teacher_forward": 7441
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.49640885258472833,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.4966225584009218,
+                "paid": {
+                  "bell_readouts": 10221,
+                  "logical_cx": 177108,
+                  "product_readouts": 0,
+                  "screen_proposals": 3840,
+                  "screen_rejections": 2586,
+                  "student_forward": 5683,
+                  "student_inverse": 10221,
+                  "teacher_forward": 4538
+                },
+                "process_ot": 0.6207781980011522,
+                "two_copy_moment_hs2": 0.37753991294098566,
+                "updates": 40
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.5064783885337572,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5077270484826856,
+                "paid": {
+                  "bell_readouts": 9245,
+                  "logical_cx": 159888,
+                  "product_readouts": 0,
+                  "screen_proposals": 3456,
+                  "screen_rejections": 2307,
+                  "student_forward": 5166,
+                  "student_inverse": 9245,
+                  "teacher_forward": 4079
+                },
+                "process_ot": 0.6346588106033569,
+                "two_copy_moment_hs2": 0.3794685674598497,
+                "updates": 36
+              }
+            },
+            "student_angles": [
+              [
+                0.3034171779320677,
+                -0.5198840125215703,
+                1.0706412812848405,
+                -0.953887214146808,
+                -0.29263515844182125,
+                0.9348138272648727,
+                -0.8398783473823049,
+                -0.38119033537577685,
+                -0.8128099411387153,
+                -0.8115001014949976
+              ],
+              [
+                -0.8456399790780877,
+                0.29438079099581665,
+                -0.8086952013253136,
+                1.1669523619793662,
+                -0.440051203935967,
+                0.4921476266545123,
+                -0.33908479590310925,
+                -0.8282115764011865,
+                1.2529677565246555,
+                -1.2514645372835829
+              ],
+              [
+                -0.6204610587541617,
+                -0.7843250444322277,
+                0.33814121959929805,
+                0.5831313964193277,
+                1.193267184555746,
+                -1.0441089358214763,
+                -1.26128796113063,
+                -1.158384837813562,
+                1.0422719098783328,
+                0.6493485575200936
+              ],
+              [
+                -1.068354259277725,
+                -0.13299972598844267,
+                0.5142901303474285,
+                0.18876149289745867,
+                0.45470919582327596,
+                -0.8576882059606267,
+                1.2801720461555863,
+                -0.1449823554191612,
+                0.4529319749456134,
+                0.1999492953732782
+              ]
+            ]
+          }
+        },
+        "mmd2": {
+          "0.08": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.657481043430687,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.662808348777624,
+                "paid": {
+                  "bell_readouts": 3972,
+                  "logical_cx": 62712,
+                  "product_readouts": 0,
+                  "screen_proposals": 2112,
+                  "screen_rejections": 1182,
+                  "student_forward": 2718,
+                  "student_inverse": 3972,
+                  "teacher_forward": 1254
+                },
+                "process_ot": 0.8285104359720299,
+                "two_copy_moment_hs2": 0.7295932555101367,
+                "updates": 22
+              },
+              {
+                "heldout_haar_infidelity": 0.5429746534838726,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.5498174010720519,
+                "paid": {
+                  "bell_readouts": 16262,
+                  "logical_cx": 271080,
+                  "product_readouts": 0,
+                  "screen_proposals": 10176,
+                  "screen_rejections": 7133,
+                  "student_forward": 9934,
+                  "student_inverse": 16262,
+                  "teacher_forward": 6328
+                },
+                "process_ot": 0.6872717513400649,
+                "two_copy_moment_hs2": 0.39467761886037256,
+                "updates": 106
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 273312,
+              "product_readouts": 0,
+              "screen_proposals": 10260,
+              "screen_rejections": 7202,
+              "student_forward": 9992,
+              "student_inverse": 16384,
+              "teacher_forward": 6392
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.5825526462487282,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.5869235738995113,
+                "paid": {
+                  "bell_readouts": 10912,
+                  "logical_cx": 178440,
+                  "product_readouts": 0,
+                  "screen_proposals": 6432,
+                  "screen_rejections": 4192,
+                  "student_forward": 6954,
+                  "student_inverse": 10912,
+                  "teacher_forward": 3958
+                },
+                "process_ot": 0.7336544673743891,
+                "two_copy_moment_hs2": 0.4377595636470096,
+                "updates": 67
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.5841635088441366,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5881449735216732,
+                "paid": {
+                  "bell_readouts": 11182,
+                  "logical_cx": 183144,
+                  "product_readouts": 0,
+                  "screen_proposals": 6624,
+                  "screen_rejections": 4345,
+                  "student_forward": 7102,
+                  "student_inverse": 11182,
+                  "teacher_forward": 4080
+                },
+                "process_ot": 0.7351812169020915,
+                "two_copy_moment_hs2": 0.43437075302548217,
+                "updates": 69
+              }
+            },
+            "student_angles": [
+              [
+                -0.30364788945592913,
+                -0.7119981813503107,
+                0.2929441920144601,
+                -0.11920115160262074,
+                -0.4790083653137661,
+                0.07633438639236477,
+                -0.6532395590279011,
+                -0.47495074239299906,
+                -0.26654254864917626,
+                -0.5247983810261234
+              ],
+              [
+                -0.6362879141945681,
+                0.6186961005457238,
+                -0.10545298042358645,
+                0.6092200545512447,
+                -0.789025277129733,
+                -0.31176597201049155,
+                0.4811002200291252,
+                0.08200185332552577,
+                0.6979684923899195,
+                -0.8140934714810503
+              ],
+              [
+                0.626801360212789,
+                -0.2143777050466134,
+                -0.4193977173026965,
+                -0.2714929739951558,
+                0.8223914211682367,
+                0.9233029819338672,
+                -0.30240523287086957,
+                -0.9909958215913494,
+                -0.35784885629065366,
+                0.37427922382766315
+              ],
+              [
+                -0.8192642392554643,
+                0.5752444187199554,
+                0.2669872415814896,
+                -0.4477919597753104,
+                0.5010621409398485,
+                -0.43257020235512966,
+                0.7397943598775811,
+                0.5298494791217734,
+                -0.1295859248726507,
+                0.3933407464947778
+              ]
+            ]
+          },
+          "0.22": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6452957052838136,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6469474609065415,
+                "paid": {
+                  "bell_readouts": 4052,
+                  "logical_cx": 66552,
+                  "product_readouts": 0,
+                  "screen_proposals": 2496,
+                  "screen_rejections": 1718,
+                  "student_forward": 2558,
+                  "student_inverse": 4052,
+                  "teacher_forward": 1494
+                },
+                "process_ot": 0.8086843261331769,
+                "two_copy_moment_hs2": 0.4516783949905222,
+                "updates": 26
+              },
+              {
+                "heldout_haar_infidelity": 0.47384733650043454,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.47542034850118836,
+                "paid": {
+                  "bell_readouts": 16330,
+                  "logical_cx": 280512,
+                  "product_readouts": 0,
+                  "screen_proposals": 11040,
+                  "screen_rejections": 8395,
+                  "student_forward": 9284,
+                  "student_inverse": 16330,
+                  "teacher_forward": 7046
+                },
+                "process_ot": 0.5942754356264854,
+                "two_copy_moment_hs2": 0.34973518074529875,
+                "updates": 115
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 281616,
+              "product_readouts": 0,
+              "screen_proposals": 11076,
+              "screen_rejections": 8421,
+              "student_forward": 9300,
+              "student_inverse": 16384,
+              "teacher_forward": 7084
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.5515315981834623,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.5510759220473385,
+                "paid": {
+                  "bell_readouts": 10580,
+                  "logical_cx": 179712,
+                  "product_readouts": 0,
+                  "screen_proposals": 7104,
+                  "screen_rejections": 5366,
+                  "student_forward": 6184,
+                  "student_inverse": 10580,
+                  "teacher_forward": 4396
+                },
+                "process_ot": 0.6888449025591731,
+                "two_copy_moment_hs2": 0.3877390605863056,
+                "updates": 74
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.5614835189881092,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5608914746782883,
+                "paid": {
+                  "bell_readouts": 9854,
+                  "logical_cx": 167040,
+                  "product_readouts": 0,
+                  "screen_proposals": 6624,
+                  "screen_rejections": 5009,
+                  "student_forward": 5788,
+                  "student_inverse": 9854,
+                  "teacher_forward": 4066
+                },
+                "process_ot": 0.7011143433478603,
+                "two_copy_moment_hs2": 0.395920916823146,
+                "updates": 69
+              }
+            },
+            "student_angles": [
+              [
+                -0.5551372959429972,
+                -0.9147097472163743,
+                1.517630835288995,
+                -1.0178762727774722,
+                -1.8204920541275351,
+                -0.4126239355158864,
+                -0.7393830591998616,
+                0.35831999027185985,
+                -1.0809846072675178,
+                0.5835830473001228
+              ],
+              [
+                0.7611965693313278,
+                0.09806907231341458,
+                1.690031599831268,
+                -1.1872278410857295,
+                -1.0594191226912142,
+                1.6164596468607204,
+                1.3456535364530362,
+                0.9524478268453523,
+                2.0567845403699847,
+                -1.0251752443181057
+              ],
+              [
+                1.513228314110583,
+                -0.2831903964070716,
+                -1.2902441617436353,
+                -1.7011786218867466,
+                0.5873848098494788,
+                0.5818004150719215,
+                -1.3825107467910587,
+                -1.5886414602300232,
+                -0.656931552611143,
+                -1.4693764629546766
+              ],
+              [
+                -0.8414494874360039,
+                0.971131418677183,
+                -0.6950272239355162,
+                0.5415032051762773,
+                0.23963405048690997,
+                0.3486394518815218,
+                0.8372376999594904,
+                -0.42440322492593574,
+                0.05557986316103199,
+                0.6012770906949179
+              ]
+            ]
+          }
+        },
+        "ot-global": {
+          "0.08": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6445670854850587,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6499112747182408,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.812389093397801,
+                "two_copy_moment_hs2": 1.0104588075844743,
+                "updates": 14
+              },
+              {
+                "heldout_haar_infidelity": 0.47693395143110573,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.48277115654501285,
+                "paid": {
+                  "bell_readouts": 16128,
+                  "logical_cx": 387072,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 16128,
+                  "teacher_forward": 16128
+                },
+                "process_ot": 0.603463945681266,
+                "two_copy_moment_hs2": 0.7007137209261394,
+                "updates": 56
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 393216,
+              "product_readouts": 0,
+              "screen_proposals": 0,
+              "screen_rejections": 0,
+              "student_forward": 0,
+              "student_inverse": 16384,
+              "teacher_forward": 16384
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.5968891196904856,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.6019965241357972,
+                "paid": {
+                  "bell_readouts": 7488,
+                  "logical_cx": 179712,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 7488,
+                  "teacher_forward": 7488
+                },
+                "process_ot": 0.7524956551697464,
+                "two_copy_moment_hs2": 0.9514018951147849,
+                "updates": 26
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.6445670854850587,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6499112747182408,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.812389093397801,
+                "two_copy_moment_hs2": 1.0104588075844743,
+                "updates": 14
+              }
+            },
+            "student_angles": [
+              [
+                -0.40119006546524766,
+                0.29561046326108975,
+                -0.012758158908204031,
+                -0.19563963553916203,
+                -0.1111299439285891,
+                -0.2535805201829309,
+                0.2725407278041202,
+                0.31145430449877093,
+                -0.34692348020899855,
+                0.23242983737982825
+              ],
+              [
+                -0.44336244770911015,
+                0.5536866717010351,
+                -0.15142747858766872,
+                -0.27369796882687436,
+                0.22590671338491836,
+                -0.2015617052454951,
+                -0.0677184405908354,
+                0.46954546768183125,
+                0.0021045493494919187,
+                0.16356061701233815
+              ],
+              [
+                -0.3857857676517727,
+                0.2612275826811224,
+                -0.18739110741249804,
+                0.0053570195497421105,
+                0.23732289873944412,
+                -0.07668650820250814,
+                0.2069977483198428,
+                -0.7078857631542308,
+                0.06688580170298261,
+                -0.03028365272627327
+              ],
+              [
+                -0.7685569448797035,
+                0.3982923765138341,
+                0.16652666267748378,
+                -0.2204465904455673,
+                0.39297610231917374,
+                -0.33836508191404563,
+                0.5203270662364359,
+                0.5269646616885435,
+                -0.2687589398010716,
+                0.31059030827260087
+              ]
+            ]
+          },
+          "0.22": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.5493452291979111,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5494976370858716,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.6868720463573396,
+                "two_copy_moment_hs2": 0.7097162461576499,
+                "updates": 14
+              },
+              {
+                "heldout_haar_infidelity": 0.33126900415111526,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.33153576529181894,
+                "paid": {
+                  "bell_readouts": 16128,
+                  "logical_cx": 387072,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 16128,
+                  "teacher_forward": 16128
+                },
+                "process_ot": 0.4144197066147737,
+                "two_copy_moment_hs2": 0.2466590188232568,
+                "updates": 56
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 393216,
+              "product_readouts": 0,
+              "screen_proposals": 0,
+              "screen_rejections": 0,
+              "student_forward": 0,
+              "student_inverse": 16384,
+              "teacher_forward": 16384
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.41116893093193385,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.4108452965327679,
+                "paid": {
+                  "bell_readouts": 7488,
+                  "logical_cx": 179712,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 7488,
+                  "teacher_forward": 7488
+                },
+                "process_ot": 0.5135566206659599,
+                "two_copy_moment_hs2": 0.4508468196904504,
+                "updates": 26
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.5493452291979111,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5494976370858716,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.6868720463573396,
+                "two_copy_moment_hs2": 0.7097162461576499,
+                "updates": 14
+              }
+            },
+            "student_angles": [
+              [
+                -1.0081069930439654,
+                0.9476126850167695,
+                -0.2560272325916367,
+                -0.5145773641271031,
+                -0.07316153611733432,
+                -0.6677335996520979,
+                0.33404320046326696,
+                0.9345893187678188,
+                -0.2567798017395843,
+                0.46900061055256065
+              ],
+              [
+                -0.8217501791449401,
+                0.6501874270625351,
+                1.1393511995857215,
+                -1.1065954827685032,
+                -1.2536527782925173,
+                -0.23804925593832252,
+                -0.48342003443701254,
+                1.3860203885546774,
+                -0.7564550508224088,
+                -0.5845346536931151
+              ],
+              [
+                -0.9134120658499392,
+                0.6542154852790315,
+                -0.6201606273965848,
+                -0.2679117708858819,
+                -0.32218308973730175,
+                -0.6236830039583172,
+                0.9249667447182002,
+                -0.4144949330602392,
+                -0.6829960586888507,
+                -0.19669468319468159
+              ],
+              [
+                -0.9257191827288213,
+                0.7208306234073837,
+                0.44753526613145406,
+                -0.7079802389970752,
+                0.5762231476848878,
+                -0.39090505870184533,
+                1.1475164699057292,
+                0.9140021408098395,
+                -0.5513953981262892,
+                0.8411402260434411
+              ]
+            ]
+          }
+        },
+        "ot-local": {
+          "0.08": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6350290954332399,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.641470752674846,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.8018384408435575,
+                "two_copy_moment_hs2": 0.9966473724242882,
+                "updates": 14
+              },
+              {
+                "heldout_haar_infidelity": 0.4738759704493367,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.47912324461275707,
+                "paid": {
+                  "bell_readouts": 16128,
+                  "logical_cx": 387072,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 16128,
+                  "teacher_forward": 16128
+                },
+                "process_ot": 0.5989040557659463,
+                "two_copy_moment_hs2": 0.7190861434595879,
+                "updates": 56
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 393216,
+              "product_readouts": 0,
+              "screen_proposals": 0,
+              "screen_rejections": 0,
+              "student_forward": 0,
+              "student_inverse": 16384,
+              "teacher_forward": 16384
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.586055788032507,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.5901057871703456,
+                "paid": {
+                  "bell_readouts": 7488,
+                  "logical_cx": 179712,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 7488,
+                  "teacher_forward": 7488
+                },
+                "process_ot": 0.737632233962932,
+                "two_copy_moment_hs2": 0.9216958756406045,
+                "updates": 26
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.6350290954332399,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.641470752674846,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.8018384408435575,
+                "two_copy_moment_hs2": 0.9966473724242882,
+                "updates": 14
+              }
+            },
+            "student_angles": [
+              [
+                -0.4621437478387831,
+                0.31797812530931324,
+                0.13841661788355678,
+                -0.35161501229972253,
+                0.03174958163332967,
+                -0.2627589914960017,
+                0.2804463598864062,
+                -0.0431898174763126,
+                -0.34628992684954446,
+                0.35712861880530394
+              ],
+              [
+                -0.4467155411365286,
+                0.4589063191770464,
+                -0.23641766386229313,
+                -0.34878774848725347,
+                0.05006338521377283,
+                -0.2064187931264399,
+                -0.07573704151462318,
+                0.19343380938632498,
+                0.17635236090104633,
+                0.09879718298805876
+              ],
+              [
+                -0.4168682911500681,
+                0.3697614699304541,
+                -0.35084454631894585,
+                -0.34838284931525026,
+                0.054728922397057005,
+                -0.0822166528499131,
+                0.16875241560214438,
+                -0.5798006320568078,
+                -0.22605090370727443,
+                -0.08232445350779416
+              ],
+              [
+                -0.7583929939857332,
+                0.4289095446945011,
+                -0.0444000092582875,
+                -0.3333939160398432,
+                0.2673388252277822,
+                -0.33300745181523955,
+                0.5225540412169655,
+                0.4825714684939076,
+                -0.1770550672197048,
+                0.41445609800039884
+              ]
+            ]
+          },
+          "0.22": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.5456284528626654,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5514857122437228,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.6893571403046534,
+                "two_copy_moment_hs2": 0.7865043167465569,
+                "updates": 14
+              },
+              {
+                "heldout_haar_infidelity": 0.39844506385980827,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.38615436991766217,
+                "paid": {
+                  "bell_readouts": 16128,
+                  "logical_cx": 387072,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 16128,
+                  "teacher_forward": 16128
+                },
+                "process_ot": 0.4826929623970777,
+                "two_copy_moment_hs2": 0.39415329942167177,
+                "updates": 56
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 393216,
+              "product_readouts": 0,
+              "screen_proposals": 0,
+              "screen_rejections": 0,
+              "student_forward": 0,
+              "student_inverse": 16384,
+              "teacher_forward": 16384
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.4191649932771826,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.4223638904845891,
+                "paid": {
+                  "bell_readouts": 7488,
+                  "logical_cx": 179712,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 7488,
+                  "teacher_forward": 7488
+                },
+                "process_ot": 0.5279548631057364,
+                "two_copy_moment_hs2": 0.520933514063629,
+                "updates": 26
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.5456284528626654,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.5514857122437228,
+                "paid": {
+                  "bell_readouts": 4032,
+                  "logical_cx": 96768,
+                  "product_readouts": 0,
+                  "screen_proposals": 0,
+                  "screen_rejections": 0,
+                  "student_forward": 0,
+                  "student_inverse": 4032,
+                  "teacher_forward": 4032
+                },
+                "process_ot": 0.6893571403046534,
+                "two_copy_moment_hs2": 0.7865043167465569,
+                "updates": 14
+              }
+            },
+            "student_angles": [
+              [
+                -1.036051768567672,
+                0.7174491366410833,
+                -0.14659328258362964,
+                -1.004315575872907,
+                -0.23087660337163757,
+                -0.824437044331169,
+                0.8408353099688601,
+                0.2264117990859745,
+                -1.0118951382791073,
+                0.37394833164048646
+              ],
+              [
+                -0.949322728340887,
+                1.4184105463436665,
+                -0.4132938908574906,
+                -0.5590936909661053,
+                0.9054620771521075,
+                -0.7282938448791497,
+                0.22561861010578785,
+                -0.014219601806846043,
+                -0.2716562321876652,
+                0.7603374521931012
+              ],
+              [
+                -0.8527734792777298,
+                0.7480840032316088,
+                -0.5528373563422536,
+                0.12664882048658718,
+                0.8911768904295003,
+                -0.4600703477249376,
+                0.7312096860231312,
+                -0.5820982858264843,
+                0.9392780260781418,
+                0.9194889231128025
+              ],
+              [
+                -0.8467587098295896,
+                0.9411265348583979,
+                -0.5412675858325169,
+                -0.9699891023352866,
+                -0.4583553430025792,
+                -0.7619926077327118,
+                1.0823201495457373,
+                -0.4354826860048495,
+                -0.49293156650242087,
+                0.20776874241261
+              ]
+            ]
+          }
+        },
+        "qdm": {
+          "0.08": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6786393410001552,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6833406699081014,
+                "paid": {
+                  "bell_readouts": 3561,
+                  "logical_cx": 74892,
+                  "product_readouts": 0,
+                  "screen_proposals": 1382,
+                  "screen_rejections": 998,
+                  "student_forward": 881,
+                  "student_inverse": 3561,
+                  "teacher_forward": 2680
+                },
+                "process_ot": 0.8541758373851267,
+                "two_copy_moment_hs2": 1.0086858691944782,
+                "updates": 4
+              },
+              {
+                "heldout_haar_infidelity": 0.6325469285180613,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.6387589164360264,
+                "paid": {
+                  "bell_readouts": 15748,
+                  "logical_cx": 329976,
+                  "product_readouts": 0,
+                  "screen_proposals": 6126,
+                  "screen_rejections": 4398,
+                  "student_forward": 3998,
+                  "student_inverse": 15748,
+                  "teacher_forward": 11750
+                },
+                "process_ot": 0.798448645545033,
+                "two_copy_moment_hs2": 0.815869600701353,
+                "updates": 18
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 343344,
+              "product_readouts": 0,
+              "screen_proposals": 6377,
+              "screen_rejections": 4589,
+              "student_forward": 4156,
+              "student_inverse": 16384,
+              "teacher_forward": 12228
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.6624989277434746,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.6670544220662995,
+                "paid": {
+                  "bell_readouts": 8018,
+                  "logical_cx": 168684,
+                  "product_readouts": 0,
+                  "screen_proposals": 3123,
+                  "screen_rejections": 2259,
+                  "student_forward": 1979,
+                  "student_inverse": 8018,
+                  "teacher_forward": 6039
+                },
+                "process_ot": 0.8338180275828744,
+                "two_copy_moment_hs2": 0.9449594244945769,
+                "updates": 9
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.6707795912425158,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.675680044500886,
+                "paid": {
+                  "bell_readouts": 5406,
+                  "logical_cx": 113976,
+                  "product_readouts": 0,
+                  "screen_proposals": 2112,
+                  "screen_rejections": 1536,
+                  "student_forward": 1314,
+                  "student_inverse": 5406,
+                  "teacher_forward": 4092
+                },
+                "process_ot": 0.8446000556261075,
+                "two_copy_moment_hs2": 0.9921334948860163,
+                "updates": 6
+              }
+            },
+            "student_angles": [
+              [
+                -0.14948351791184783,
+                -0.17007931180717725,
+                0.36172649241311816,
+                -0.14061043716508767,
+                -0.03782849140253049,
+                -0.021584786197727093,
+                -0.1331854813131015,
+                -0.011978163347661178,
+                -0.30277821378057596,
+                -0.07153759353704674
+              ],
+              [
+                0.10493831008572657,
+                0.3202783089256751,
+                -0.08675965115634098,
+                -0.061885095620004146,
+                -0.3812428082181325,
+                0.04232771058787986,
+                0.005470024146734101,
+                0.13715923841394784,
+                0.26721859189823394,
+                -0.1735616930968657
+              ],
+              [
+                -0.13053396219263763,
+                0.06981145359248508,
+                -0.12130707101444263,
+                -0.47530109703031165,
+                0.22245347166859536,
+                0.16212453586593814,
+                0.06711395785745654,
+                -0.4096080737813646,
+                0.01647321462396917,
+                0.12433290671340531
+              ],
+              [
+                -0.48523122725842477,
+                0.11557793353484366,
+                -0.17970751476395147,
+                0.2545904315490406,
+                0.10057208611243364,
+                -0.12494579364440911,
+                0.29195357452153375,
+                0.21871062956142645,
+                0.022829047423263575,
+                0.18814633462504937
+              ]
+            ]
+          },
+          "0.22": {
+            "curve": [
+              {
+                "heldout_haar_infidelity": 0.6734700166989145,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6774022893140259,
+                "paid": {
+                  "bell_readouts": 3758,
+                  "logical_cx": 79368,
+                  "product_readouts": 0,
+                  "screen_proposals": 1451,
+                  "screen_rejections": 1067,
+                  "student_forward": 902,
+                  "student_inverse": 3758,
+                  "teacher_forward": 2856
+                },
+                "process_ot": 0.8467528616425324,
+                "two_copy_moment_hs2": 0.8663721927415291,
+                "updates": 4
+              },
+              {
+                "heldout_haar_infidelity": 0.5438564838510949,
+                "limit": 16384,
+                "matched_average_gate_infidelity": 0.5455293432264595,
+                "paid": {
+                  "bell_readouts": 15999,
+                  "logical_cx": 330240,
+                  "product_readouts": 0,
+                  "screen_proposals": 6301,
+                  "screen_rejections": 4669,
+                  "student_forward": 4478,
+                  "student_inverse": 15999,
+                  "teacher_forward": 11521
+                },
+                "process_ot": 0.6819116790330744,
+                "two_copy_moment_hs2": 0.48106106828079187,
+                "updates": 17
+              }
+            ],
+            "executed": {
+              "bell_readouts": 16384,
+              "logical_cx": 338688,
+              "product_readouts": 0,
+              "screen_proposals": 6471,
+              "screen_rejections": 4805,
+              "student_forward": 4544,
+              "student_inverse": 16384,
+              "teacher_forward": 11840
+            },
+            "secondary": {
+              "logical_cx": {
+                "heldout_haar_infidelity": 0.6420374286316096,
+                "limit": 180000,
+                "matched_average_gate_infidelity": 0.6447096756312094,
+                "paid": {
+                  "bell_readouts": 7690,
+                  "logical_cx": 161868,
+                  "product_readouts": 0,
+                  "screen_proposals": 2995,
+                  "screen_rejections": 2227,
+                  "student_forward": 1891,
+                  "student_inverse": 7690,
+                  "teacher_forward": 5799
+                },
+                "process_ot": 0.8058870945390118,
+                "two_copy_moment_hs2": 0.68563515536165,
+                "updates": 8
+              },
+              "teacher_forward": {
+                "heldout_haar_infidelity": 0.6562054071629457,
+                "limit": 4096,
+                "matched_average_gate_infidelity": 0.6598129902986316,
+                "paid": {
+                  "bell_readouts": 4638,
+                  "logical_cx": 97536,
+                  "product_readouts": 0,
+                  "screen_proposals": 1797,
+                  "screen_rejections": 1317,
+                  "student_forward": 1148,
+                  "student_inverse": 4638,
+                  "teacher_forward": 3490
+                },
+                "process_ot": 0.8247662378732894,
+                "two_copy_moment_hs2": 0.8128998606651301,
+                "updates": 5
+              }
+            },
+            "student_angles": [
+              [
+                -0.3144874800671277,
+                -0.5132798112276449,
+                0.2903027260072574,
+                -0.20061043819365962,
+                -0.2773280588974143,
+                -0.23178302978979648,
+                -0.26581704434468256,
+                -0.3119781535476617,
+                -0.4427781889805792,
+                0.3554061546070055
+              ],
+              [
+                0.08261187053772485,
+                0.606266843059062,
+                -0.4171098214653678,
+                0.25942185233550136,
+                -0.6547202717748716,
+                0.3996324460401903,
+                0.21358900484234158,
+                0.4371592072139515,
+                0.4872185885982341,
+                -0.6167683873442852
+              ],
+              [
+                -0.14916014074692416,
+                0.35054685029478194,
+                -0.4068675855141509,
+                -0.09667776036332507,
+                -0.3275415839084844,
+                -0.12435685437300323,
+                0.400754638219729,
+                -0.5496080725813646,
+                -0.20352677877603118,
+                -0.19395153257034586
+              ],
+              [
+                -0.16516804482493952,
+                -0.19888225286469363,
+                0.4039953346581553,
+                0.3145904115490441,
+                0.22011615687545039,
+                -0.3330940223721359,
+                0.5459733095636508,
+                0.518710613361428,
+                0.16282904102326395,
+                0.46145730106680516
+              ]
+            ]
+          }
+        }
+      },
+      "metrics": {
+        "accounting_error": 0
+      },
+      "parameters_per_branch": 10,
+      "student_cx": 4,
+      "teacher_cx": 16
+    },
+    "passed": true,
+    "signature": "a636b2852455453202f61cacf4773ad6cd55d94e35af86768cff6a72d28db123"
+  },
+  "sha256": "c2eb226240daee9fdf78d05c749c4ba94b1a5c10bf0139f63df00ab648097812"
+}

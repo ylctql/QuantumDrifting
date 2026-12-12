@@ -1,0 +1,579 @@
+{
+  "q2-k1": {
+    "boundary_rates": [
+      "qdm",
+      "hst",
+      "lhst",
+      "product-erm"
+    ],
+    "budget_checks_passed": true,
+    "coarse_whitebox_ot": 0.011649189884871292,
+    "initial_ot": 0.6083734505217571,
+    "methods": {
+      "hst": {
+        "heldout_haar_infidelity": 0.005938123372575876,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.0068369792826075415,
+          "process_ot": 0.008553047644225015,
+          "two_copy_moment_hs2": 0.03404663312111095
+        },
+        "process_ot": 0.0074002628299963125,
+        "resources": {
+          "bell_readouts": 65520.0,
+          "logical_cx": 1572480.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65520.0,
+          "teacher_forward": 65520.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.0062070489288964525,
+          "process_ot": 0.007770045298487155,
+          "two_copy_moment_hs2": 0.030952421262891272
+        },
+        "two_copy_moment_hs2": 0.02947964453280688
+      },
+      "lhst": {
+        "heldout_haar_infidelity": 0.006555850982620848,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.006499012364814788,
+          "process_ot": 0.008229718573099898,
+          "two_copy_moment_hs2": 0.032766065065771566
+        },
+        "process_ot": 0.008186416354372922,
+        "resources": {
+          "bell_readouts": 65520.0,
+          "logical_cx": 1572480.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65520.0,
+          "teacher_forward": 65520.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.005867485013646312,
+          "process_ot": 0.0072593084940428265,
+          "two_copy_moment_hs2": 0.028925018854427387
+        },
+        "two_copy_moment_hs2": 0.032597237973855386
+      },
+      "product-erm": {
+        "heldout_haar_infidelity": 0.005423911824413513,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.0054838549031501205,
+          "process_ot": 0.006981365993894734,
+          "two_copy_moment_hs2": 0.027825951973758534
+        },
+        "process_ot": 0.006660763125015179,
+        "resources": {
+          "bell_readouts": 0.0,
+          "logical_cx": 1310400.0,
+          "product_readouts": 65520.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65520.0,
+          "teacher_forward": 65520.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.005818355757197524,
+          "process_ot": 0.007302220045453778,
+          "two_copy_moment_hs2": 0.02909018674367919
+        },
+        "two_copy_moment_hs2": 0.026538761549477985
+      },
+      "qdm": {
+        "heldout_haar_infidelity": 0.00756408954036536,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.017570605362842523,
+          "process_ot": 0.021876099829690687,
+          "two_copy_moment_hs2": 0.08638602850254945
+        },
+        "process_ot": 0.009546011542682253,
+        "resources": {
+          "bell_readouts": 65482.0,
+          "logical_cx": 1205862.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 17468.5,
+          "screen_rejections": 2288.5,
+          "student_forward": 30475.5,
+          "student_inverse": 65482.0,
+          "teacher_forward": 35006.5
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.03952682955443515,
+          "process_ot": 0.049102140887265416,
+          "two_copy_moment_hs2": 0.18777207263167955
+        },
+        "two_copy_moment_hs2": 0.03796113854269889
+      }
+    },
+    "metrics": {
+      "max_primary_unused_fraction": 0.00115966796875,
+      "missing_resource_axis": 0
+    },
+    "reduced_qdm_alias": "hst",
+    "selected_rates": {
+      "hst": 0.03,
+      "lhst": 0.03,
+      "product-erm": 0.03,
+      "qdm": 0.03
+    },
+    "validation_teachers": 4
+  },
+  "q2-k4": {
+    "boundary_rates": [],
+    "budget_checks_passed": true,
+    "coarse_whitebox_ot": 0.024307992165501932,
+    "initial_ot": 0.7139292006599576,
+    "methods": {
+      "mmd-exp": {
+        "heldout_haar_infidelity": 0.2935403850110576,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.36974499551785694,
+          "process_ot": 0.4626468862042734,
+          "two_copy_moment_hs2": 0.31531392001717995
+        },
+        "process_ot": 0.36682771933985414,
+        "resources": {
+          "bell_readouts": 65432.25,
+          "logical_cx": 1152381.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 24528.0,
+          "screen_rejections": 16282.5,
+          "student_forward": 34832.75,
+          "student_inverse": 65432.25,
+          "teacher_forward": 30599.5
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.3815341309938488,
+          "process_ot": 0.47542066433530183,
+          "two_copy_moment_hs2": 0.31978822371973936
+        },
+        "two_copy_moment_hs2": 0.25471808448368427
+      },
+      "mmd2": {
+        "heldout_haar_infidelity": 0.1871839115951715,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.21267058396736704,
+          "process_ot": 0.26573111639976377,
+          "two_copy_moment_hs2": 0.15767244046186651
+        },
+        "process_ot": 0.2333521944156008,
+        "resources": {
+          "bell_readouts": 65467.0,
+          "logical_cx": 1151634.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 40440.0,
+          "screen_rejections": 27926.5,
+          "student_forward": 34964.5,
+          "student_inverse": 65467.0,
+          "teacher_forward": 30502.5
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.23566364775450485,
+          "process_ot": 0.29487490830677976,
+          "two_copy_moment_hs2": 0.1809799445969535
+        },
+        "two_copy_moment_hs2": 0.13950629019859917
+      },
+      "ot-global": {
+        "heldout_haar_infidelity": 0.11462389172865509,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.17662069784132534,
+          "process_ot": 0.21962604746074182,
+          "two_copy_moment_hs2": 0.18957515782365864
+        },
+        "process_ot": 0.14360368106084503,
+        "resources": {
+          "bell_readouts": 65376.0,
+          "logical_cx": 1569024.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65376.0,
+          "teacher_forward": 65376.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.23877052746738875,
+          "process_ot": 0.294313902053488,
+          "two_copy_moment_hs2": 0.2673855123631125
+        },
+        "two_copy_moment_hs2": 0.13641129157531162
+      },
+      "ot-local": {
+        "heldout_haar_infidelity": 0.1439742325657248,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.27246949472166115,
+          "process_ot": 0.34106315388586095,
+          "two_copy_moment_hs2": 0.27138554054218494
+        },
+        "process_ot": 0.1817430894292465,
+        "resources": {
+          "bell_readouts": 65376.0,
+          "logical_cx": 1569024.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65376.0,
+          "teacher_forward": 65376.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.38276358128683274,
+          "process_ot": 0.47798068288672974,
+          "two_copy_moment_hs2": 0.48933362471314057
+        },
+        "two_copy_moment_hs2": 0.14656220972154127
+      },
+      "qdm": {
+        "heldout_haar_infidelity": 0.3661896251575643,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.40505033686895164,
+          "process_ot": 0.5072817257376361,
+          "two_copy_moment_hs2": 0.3527604040705139
+        },
+        "process_ot": 0.4571990041373844,
+        "resources": {
+          "bell_readouts": 64974.0,
+          "logical_cx": 1257672.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 24834.25,
+          "screen_rejections": 17106.25,
+          "student_forward": 25142.0,
+          "student_inverse": 64974.0,
+          "teacher_forward": 39832.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.41819732055662234,
+          "process_ot": 0.5251398356211006,
+          "two_copy_moment_hs2": 0.3698524834940709
+        },
+        "two_copy_moment_hs2": 0.28327110409484035
+      }
+    },
+    "metrics": {
+      "max_primary_unused_fraction": 0.0102386474609375,
+      "missing_resource_axis": 0
+    },
+    "reduced_qdm_alias": null,
+    "selected_rates": {
+      "mmd-exp": 0.08,
+      "mmd2": 0.08,
+      "ot-global": 0.22,
+      "ot-local": 0.08,
+      "qdm": 0.22
+    },
+    "validation_teachers": 4
+  },
+  "q3-k1": {
+    "boundary_rates": [
+      "hst",
+      "lhst",
+      "product-erm"
+    ],
+    "budget_checks_passed": true,
+    "coarse_whitebox_ot": 0.029440382961210432,
+    "initial_ot": 0.8352760043106909,
+    "methods": {
+      "hst": {
+        "heldout_haar_infidelity": 0.012071883197996125,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.0074492385482854695,
+          "process_ot": 0.008318133502768804,
+          "two_copy_moment_hs2": 0.0331100350567225
+        },
+        "process_ot": 0.013418639199553412,
+        "resources": {
+          "bell_readouts": 65520.0,
+          "logical_cx": 3013920.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65520.0,
+          "teacher_forward": 65520.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.02179389683478042,
+          "process_ot": 0.02462998791605006,
+          "two_copy_moment_hs2": 0.09726340721382909
+        },
+        "two_copy_moment_hs2": 0.053235276621164285
+      },
+      "lhst": {
+        "heldout_haar_infidelity": 0.013108052237481321,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.008016078031718582,
+          "process_ot": 0.00902061213776345,
+          "two_copy_moment_hs2": 0.035913658529340864
+        },
+        "process_ot": 0.014700379246572498,
+        "resources": {
+          "bell_readouts": 65520.0,
+          "logical_cx": 3013920.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65520.0,
+          "teacher_forward": 65520.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.026590342247723914,
+          "process_ot": 0.030101059457958435,
+          "two_copy_moment_hs2": 0.1182242469921525
+        },
+        "two_copy_moment_hs2": 0.05831396159674146
+      },
+      "product-erm": {
+        "heldout_haar_infidelity": 0.012817788266446445,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.014752264762372236,
+          "process_ot": 0.016543577500973683,
+          "two_copy_moment_hs2": 0.0656121854975128
+        },
+        "process_ot": 0.014197124521219184,
+        "resources": {
+          "bell_readouts": 0.0,
+          "logical_cx": 2620800.0,
+          "product_readouts": 65520.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65520.0,
+          "teacher_forward": 65520.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.026900083787297663,
+          "process_ot": 0.030595257103579215,
+          "two_copy_moment_hs2": 0.12023454026725638
+        },
+        "two_copy_moment_hs2": 0.056292408326910404
+      },
+      "qdm": {
+        "heldout_haar_infidelity": 0.05477082229384014,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.062007754898400685,
+          "process_ot": 0.07061783097773336,
+          "two_copy_moment_hs2": 0.2716813366627832
+        },
+        "process_ot": 0.06114700497705883,
+        "resources": {
+          "bell_readouts": 65489.75,
+          "logical_cx": 2318178.5,
+          "product_readouts": 0.0,
+          "screen_proposals": 18278.5,
+          "screen_rejections": 3794.5,
+          "student_forward": 28931.25,
+          "student_inverse": 65489.75,
+          "teacher_forward": 36558.5
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.1119942558785465,
+          "process_ot": 0.1273444990046201,
+          "two_copy_moment_hs2": 0.47447693674852226
+        },
+        "two_copy_moment_hs2": 0.23632784864147455
+      }
+    },
+    "metrics": {
+      "max_primary_unused_fraction": 0.0014495849609375,
+      "missing_resource_axis": 0
+    },
+    "reduced_qdm_alias": "hst",
+    "selected_rates": {
+      "hst": 0.03,
+      "lhst": 0.03,
+      "product-erm": 0.03,
+      "qdm": 0.08
+    },
+    "validation_teachers": 4
+  },
+  "q3-k4": {
+    "boundary_rates": [],
+    "budget_checks_passed": true,
+    "coarse_whitebox_ot": 0.04503327224181751,
+    "initial_ot": 0.9104609051430272,
+    "methods": {
+      "mmd-exp": {
+        "heldout_haar_infidelity": 0.7549685963250676,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.7601025841797925,
+          "process_ot": 0.8475980975024668,
+          "two_copy_moment_hs2": 0.47320203522610166
+        },
+        "process_ot": 0.8432433486892781,
+        "resources": {
+          "bell_readouts": 65436.0,
+          "logical_cx": 2149302.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 25536.0,
+          "screen_rejections": 18229.75,
+          "student_forward": 35864.75,
+          "student_inverse": 65436.0,
+          "teacher_forward": 29571.25
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.7631027552862844,
+          "process_ot": 0.851059807898665,
+          "two_copy_moment_hs2": 0.47646807119237977
+        },
+        "two_copy_moment_hs2": 0.46963764782590744
+      },
+      "mmd2": {
+        "heldout_haar_infidelity": 0.7213438966055952,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.7432996523945286,
+          "process_ot": 0.8351508102922099,
+          "two_copy_moment_hs2": 0.4605702059585619
+        },
+        "process_ot": 0.8107197107998123,
+        "resources": {
+          "bell_readouts": 65480.5,
+          "logical_cx": 2077219.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 46824.0,
+          "screen_rejections": 37495.75,
+          "student_forward": 38953.5,
+          "student_inverse": 65480.5,
+          "teacher_forward": 26527.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.7460223439670863,
+          "process_ot": 0.8379222702119306,
+          "two_copy_moment_hs2": 0.4626585794406767
+        },
+        "two_copy_moment_hs2": 0.44787912161029125
+      },
+      "ot-global": {
+        "heldout_haar_infidelity": 0.30927677255327735,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.3878860391600261,
+          "process_ot": 0.4366912443508642,
+          "two_copy_moment_hs2": 0.3063512323197709
+        },
+        "process_ot": 0.3452961596007843,
+        "resources": {
+          "bell_readouts": 65376.0,
+          "logical_cx": 3007296.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65376.0,
+          "teacher_forward": 65376.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.47195319278142467,
+          "process_ot": 0.5299533993608537,
+          "two_copy_moment_hs2": 0.3625011674438666
+        },
+        "two_copy_moment_hs2": 0.25546326387580487
+      },
+      "ot-local": {
+        "heldout_haar_infidelity": 0.28269916857782423,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.46378575988434023,
+          "process_ot": 0.5224124104521705,
+          "two_copy_moment_hs2": 0.35289666661145824
+        },
+        "process_ot": 0.3167594887207627,
+        "resources": {
+          "bell_readouts": 65376.0,
+          "logical_cx": 3007296.0,
+          "product_readouts": 0.0,
+          "screen_proposals": 0.0,
+          "screen_rejections": 0.0,
+          "student_forward": 0.0,
+          "student_inverse": 65376.0,
+          "teacher_forward": 65376.0
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.5105794920487472,
+          "process_ot": 0.5741972697649158,
+          "two_copy_moment_hs2": 0.38400885502094906
+        },
+        "two_copy_moment_hs2": 0.24603031350697221
+      },
+      "qdm": {
+        "heldout_haar_infidelity": 0.6471764549318547,
+        "logical_cx": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.6977953476316224,
+          "process_ot": 0.7859176684402713,
+          "two_copy_moment_hs2": 0.45868228551414897
+        },
+        "process_ot": 0.7269410941808708,
+        "resources": {
+          "bell_readouts": 65104.25,
+          "logical_cx": 2480049.5,
+          "product_readouts": 0.0,
+          "screen_proposals": 26298.5,
+          "screen_rejections": 19962.5,
+          "student_forward": 21447.75,
+          "student_inverse": 65104.25,
+          "teacher_forward": 43656.5
+        },
+        "teacher_forward": {
+          "covered": 4,
+          "heldout_haar_infidelity": 0.7360240088415744,
+          "process_ot": 0.8281345031336962,
+          "two_copy_moment_hs2": 0.5123129656130322
+        },
+        "two_copy_moment_hs2": 0.4265658947777664
+      }
+    },
+    "metrics": {
+      "max_primary_unused_fraction": 0.0142364501953125,
+      "missing_resource_axis": 0
+    },
+    "reduced_qdm_alias": null,
+    "selected_rates": {
+      "mmd-exp": 0.08,
+      "mmd2": 0.08,
+      "ot-global": 0.22,
+      "ot-local": 0.22,
+      "qdm": 0.22
+    },
+    "validation_teachers": 4
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "card": "NATIVE-008",
+  "split": "dev",
+  "entry": "experiments/distill_cell.py",
+  "inputs": [
+    "experiments/distill_circuits.py",
+    "experiments/distill_checks.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 120,
+  "settings": {
+    "teacher_layers": 8,
+    "student_layers": 2,
+    "bandwidth": 2,
+    "gradient_shots": 12,
+    "plan_shots": 12,
+    "readout_budgets": [
+      4096,
+      16384
+    ],
+    "teacher_budget": 4096,
+    "cx_budget_per_bond": 180000,
+    "score_probes": 256,
+    "learning_rates": [
+      0.08,
+      0.22
+    ],
+    "unitary_arms": [
+      "qdm",
+      "hst",
+      "lhst",
+      "product-erm"
+    ],
+    "ensemble_arms": [
+      "qdm",
+      "ot-global",
+      "ot-local",
+      "mmd-exp",
+      "mmd2"
+    ]
+  },
+  "bounds": {
+    "accounting_error": [
+      0,
+      0
+    ]
+  },
+  "cells": [
+    {
+      "id": "q2-k1-dev1",
+      "qubits": 2,
+      "branches": 1,
+      "seed": 800211
+    },
+    {
+      "id": "q2-k1-dev2",
+      "qubits": 2,
+      "branches": 1,
+      "seed": 800212
+    },
+    {
+      "id": "q2-k4-dev1",
+      "qubits": 2,
+      "branches": 4,
+      "seed": 800241
+    },
+    {
+      "id": "q2-k4-dev2",
+      "qubits": 2,
+      "branches": 4,
+      "seed": 800242
+    },
+    {
+      "id": "q3-k1-dev1",
+      "qubits": 3,
+      "branches": 1,
+      "seed": 800311
+    },
+    {
+      "id": "q3-k1-dev2",
+      "qubits": 3,
+      "branches": 1,
+      "seed": 800312
+    },
+    {
+      "id": "q3-k4-dev1",
+      "qubits": 3,
+      "branches": 4,
+      "seed": 800341
+    },
+    {
+      "id": "q3-k4-dev2",
+      "qubits": 3,
+      "branches": 4,
+      "seed": 800342
+    }
+  ]
+}

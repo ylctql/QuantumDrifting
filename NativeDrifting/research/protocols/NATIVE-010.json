@@ -1,0 +1,27 @@
+{
+  "card": "NATIVE-010",
+  "split": "dev",
+  "entry": "experiments/distill_scale.py",
+  "inputs": [
+    "experiments/distill_cell.py", "experiments/distill_circuits.py",
+    "research/protocols/NATIVE-009.json",
+    "runs/NATIVE-009/9de3648f8c95ead1/cell-q2-k1.json",
+    "runs/NATIVE-009/9de3648f8c95ead1/cell-q2-k4.json",
+    "runs/NATIVE-009/9de3648f8c95ead1/cell-q3-k1.json",
+    "runs/NATIVE-009/9de3648f8c95ead1/cell-q3-k4.json"
+  ],
+  "packages": ["numpy", "scipy"],
+  "timeout_seconds": 1200,
+  "settings": {
+    "source_protocol": "research/protocols/NATIVE-009.json",
+    "source_directory": "runs/NATIVE-009/9de3648f8c95ead1",
+    "readout_budgets": [16384, 32768, 65536, 131072, 262144],
+    "restarts": 3,
+    "workers": 6,
+    "margin": 0.01,
+    "family_alpha": 0.05,
+    "power": 0.8
+  },
+  "bounds": {"missing_prefix_points": [0, 0]},
+  "cells": [{"id":"q2-k1"}, {"id":"q2-k4"}, {"id":"q3-k1"}, {"id":"q3-k4"}]
+}
