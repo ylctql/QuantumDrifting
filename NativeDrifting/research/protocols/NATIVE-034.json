@@ -1,0 +1,13 @@
+{
+  "card": "NATIVE-034", "split": "development", "entry": "research/tail_regions.py",
+  "parent_sha256": "85ba3f8e36becb48deb1dbadedbb8a11796a4f6e7d0e1d6c8c56badd88558994",
+  "teacher_seed": 321213, "seed": 341214, "check_seed": 345214, "timing_seed": 349214,
+  "bootstrap_seed": 346214, "bootstrap": 10000, "interval": [0.025, 0.975],
+  "floor": 0.00001, "site_guard": 0.01, "j_margin": 0.01, "r_margin": 0.01,
+  "n": 10, "teachers": 16, "starts": 2, "schedules": 2, "draws": 2, "repeats": 4,
+  "arms": ["local1", "site1"], "outputs": ["half", "last", "average"],
+  "rate": 0.03, "cap": 4194304, "panel": 64, "probe": 1024,
+  "bench": {"processes": [8, 12, 16], "rounds": 3, "cap": 131072, "panel": 16, "tie": 0.05},
+  "files": ["research/cards/NATIVE-034.md", "research/protocols/NATIVE-034.json",
+            "research/tail_regions.py", "research/tail_analysis.py", "research/tail_checks.py"]
+}

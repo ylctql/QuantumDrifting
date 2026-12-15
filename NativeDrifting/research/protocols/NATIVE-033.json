@@ -1,0 +1,14 @@
+{
+  "card": "NATIVE-033", "split": "development", "entry": "research/repeat_regions.py",
+  "parent_sha256": "031e5300f631490e306a6d22b2896fd044c1d07a4676fec7e0f5aec813d768ae",
+  "teacher_seed": 321213, "seed": 331214, "check_seed": 335214, "timing_seed": 339214,
+  "bootstrap_seed": 336214, "bootstrap": 10000, "interval": [0.025, 0.975],
+  "floor": 0.00001, "site_guard": 0.01, "n": 10, "teachers": 16,
+  "starts": 3, "repeats": 2, "arms": ["local1", "local0", "site1"],
+  "rate": 0.03, "cap": 4194304, "panel": 64, "probe": 1024,
+  "bench": {"processes": [8, 12, 16], "rounds": 3, "cap": 131072, "panel": 16, "tie": 0.05},
+  "files": [
+    "research/protocols/NATIVE-033.json", "research/cards/NATIVE-033.md",
+    "research/repeat_regions.py", "research/repeat_analysis.py", "research/repeat_checks.py"
+  ]
+}

@@ -1,0 +1,4043 @@
+{
+  "body": {
+    "cell": {
+      "id": "ising4",
+      "n": 4
+    },
+    "observation": {
+      "arms": [
+        {
+          "C_cos": -0.13494053656583513,
+          "P_norm": 0.047244271905028806,
+          "Q_norm": 0.2304445096478282,
+          "SNR_D_100k": 22.469235883257962,
+          "alpha": 0,
+          "common_cos": 1.0,
+          "conditional_var_D": 9.294031886299948e-05,
+          "expected_cost": 7310.877135383237,
+          "expected_good": 3,
+          "median_finite": 0.171875,
+          "mode": "global",
+          "negD_cos": 0.7766602463682002,
+          "net_norm": 0.21781471505635858
+        },
+        {
+          "C_cos": -0.059911671644605036,
+          "P_norm": 0.10888753436085206,
+          "Q_norm": 0.31578972145589895,
+          "SNR_D_100k": 20.174166882223773,
+          "alpha": 0.5,
+          "common_cos": 0.9899537668616897,
+          "conditional_var_D": 0.00012706764689667929,
+          "expected_cost": 11885.504432751339,
+          "expected_good": 4,
+          "median_finite": 0.40625,
+          "mode": "global",
+          "negD_cos": 0.7564550521519229,
+          "net_norm": 0.30090720449841396
+        },
+        {
+          "C_cos": 0.10654124332170647,
+          "P_norm": 0.25141134656413483,
+          "Q_norm": 0.4342417595847408,
+          "SNR_D_100k": 17.26774513635978,
+          "alpha": 1,
+          "common_cos": 0.9318225680607675,
+          "conditional_var_D": 0.00016901024821873776,
+          "expected_cost": 21384.11608172163,
+          "expected_good": 5,
+          "median_finite": 0.828125,
+          "mode": "global",
+          "negD_cos": 0.6710470350399647,
+          "net_norm": 0.43427609753552626
+        },
+        {
+          "C_cos": 0.04279551123355632,
+          "P_norm": 0.29231769267288615,
+          "Q_norm": 0.6061255473523748,
+          "SNR_D_100k": 9.629637218855311,
+          "alpha": 0,
+          "common_cos": 1.0,
+          "conditional_var_D": 0.0019235290763774254,
+          "expected_cost": 9876.459409482346,
+          "expected_good": 4,
+          "median_finite": 0.5,
+          "mode": "uniform",
+          "negD_cos": 0.6399839650502581,
+          "net_norm": 0.552607591734813
+        },
+        {
+          "C_cos": 0.12377826967069439,
+          "P_norm": 0.4603043502237316,
+          "Q_norm": 0.6850564861013098,
+          "SNR_D_100k": 8.08441394514821,
+          "alpha": 0.5,
+          "common_cos": 0.9825577552156269,
+          "conditional_var_D": 0.0024490629086609526,
+          "expected_cost": 12507.760738048626,
+          "expected_good": 6,
+          "median_finite": 0.6875,
+          "mode": "uniform",
+          "negD_cos": 0.6175654479936864,
+          "net_norm": 0.6436488482530857
+        },
+        {
+          "C_cos": 0.2120427652357358,
+          "P_norm": 0.7254143529644862,
+          "Q_norm": 0.7727295297645158,
+          "SNR_D_100k": 6.475879386228689,
+          "alpha": 1,
+          "common_cos": 0.9174080681262248,
+          "conditional_var_D": 0.0032016555156277075,
+          "expected_cost": 16313.733599189816,
+          "expected_good": 8,
+          "median_finite": 0.796875,
+          "mode": "uniform",
+          "negD_cos": 0.552113816352704,
+          "net_norm": 0.8051695499526337
+        },
+        {
+          "C_cos": 0.042795511233556315,
+          "P_norm": 0.2923176926728862,
+          "Q_norm": 0.6061255473523749,
+          "SNR_D_100k": 15.799924565331382,
+          "alpha": 0,
+          "common_cos": 1.0,
+          "conditional_var_D": 0.0007723497794029364,
+          "expected_cost": 9876.459409482346,
+          "expected_good": 4,
+          "median_finite": 0.484375,
+          "mode": "cone",
+          "negD_cos": 0.6399839650502581,
+          "net_norm": 0.552607591734813
+        },
+        {
+          "C_cos": 0.12377826967069441,
+          "P_norm": 0.4603043502237316,
+          "Q_norm": 0.6850564861013098,
+          "SNR_D_100k": 13.425350286606164,
+          "alpha": 0.5,
+          "common_cos": 0.982557755215627,
+          "conditional_var_D": 0.0009664268051253088,
+          "expected_cost": 12507.760738048626,
+          "expected_good": 6,
+          "median_finite": 0.78125,
+          "mode": "cone",
+          "negD_cos": 0.6175654479936865,
+          "net_norm": 0.6436488482530857
+        },
+        {
+          "C_cos": 0.21204276523573584,
+          "P_norm": 0.7254143529644862,
+          "Q_norm": 0.7727295297645158,
+          "SNR_D_100k": 10.907738543063692,
+          "alpha": 1,
+          "common_cos": 0.9174080681262247,
+          "conditional_var_D": 0.0012268995707257753,
+          "expected_cost": 16313.733599189816,
+          "expected_good": 8,
+          "median_finite": 0.921875,
+          "mode": "cone",
+          "negD_cos": 0.552113816352704,
+          "net_norm": 0.8051695499526337
+        }
+      ],
+      "metrics": {
+        "peak": 21,
+        "reads": 30175121,
+        "recommend": 1,
+        "tech_ok": 1,
+        "training_reads": 0
+      },
+      "primary": {
+        "C_cos": 0.12377826967069441,
+        "P_norm": 0.4603043502237316,
+        "Q_norm": 0.6850564861013098,
+        "SNR_D_100k": 13.425350286606164,
+        "alpha": 0.5,
+        "common_cos": 0.982557755215627,
+        "conditional_var_D": 0.0009664268051253088,
+        "expected_cost": 12507.760738048626,
+        "expected_good": 6,
+        "median_finite": 0.78125,
+        "mode": "cone",
+        "negD_cos": 0.6175654479936865,
+        "net_norm": 0.6436488482530857
+      },
+      "resources": {
+        "bell_cx": 241400968,
+        "inverse": 30175121,
+        "source_and_inverse_cx": 724202904,
+        "student": {
+          "emitted": 1414161,
+          "handles": 1915642,
+          "over_limit": 0,
+          "peak": 21,
+          "reads": 15142528,
+          "rejected": 501481,
+          "retried": 293626,
+          "screen": 3829240,
+          "shifted": 11313288,
+          "zero_stop": 207855
+        },
+        "teacher": {
+          "emitted": 1043952,
+          "handles": 3339074,
+          "over_limit": 0,
+          "peak": 18,
+          "reads": 15032593,
+          "rejected": 2295122,
+          "retried": 1717058,
+          "screen": 6680977,
+          "shifted": 8351616,
+          "zero_stop": 578064
+        }
+      },
+      "teachers": [
+        {
+          "arms": [
+            {
+              "C_cos": -0.250462676878558,
+              "P_bill": {
+                "emitted": 4240,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 14,
+                "reads": 78778,
+                "rejected": 18288,
+                "retried": 0,
+                "screen": 44858,
+                "shifted": 33920,
+                "zero_stop": 18288
+              },
+              "P_norm": 0.04546879253171703,
+              "Q_bill": {
+                "emitted": 14995,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 165016,
+                "rejected": 7533,
+                "retried": 0,
+                "screen": 45056,
+                "shifted": 119960,
+                "zero_stop": 7533
+              },
+              "Q_norm": 0.19117249804688008,
+              "SNR_D_100k": 16.579617794410527,
+              "alpha": 0,
+              "common_cos": 0.9999999999999998,
+              "conditional_var_D": 0.00012970412345915004,
+              "expected_cost": 7600.4941225628345,
+              "finite_C": 3,
+              "finite_good": 3,
+              "finite_mean": [
+                -0.0027535952159692136,
+                0.05234323996373624,
+                0.02181906049680409
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00010325677961106958,
+              "mode": "global",
+              "negD_cos": 0.8125558034520353,
+              "net_norm": 0.18346658196330892,
+              "predicted_good": false,
+              "projection": [
+                -0.0032014176996207847,
+                0.05205618293816209,
+                0.02078899042186769
+              ]
+            },
+            {
+              "C_cos": -0.14093684702939452,
+              "P_bill": {
+                "emitted": 9830,
+                "handles": 52087,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 182490,
+                "rejected": 42257,
+                "retried": 29559,
+                "screen": 103850,
+                "shifted": 78640,
+                "zero_stop": 12698
+              },
+              "P_norm": 0.10499214016070897,
+              "Q_bill": {
+                "emitted": 18273,
+                "handles": 27766,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 201377,
+                "rejected": 9493,
+                "retried": 5238,
+                "screen": 55193,
+                "shifted": 146184,
+                "zero_stop": 4255
+              },
+              "Q_norm": 0.24457396555460958,
+              "SNR_D_100k": 14.250147379230215,
+              "alpha": 0.5,
+              "common_cos": 0.9764709353983254,
+              "conditional_var_D": 0.00016939717544841838,
+              "expected_cost": 12015.162322688662,
+              "finite_C": 9,
+              "finite_good": 9,
+              "finite_mean": [
+                -0.0021609295597973975,
+                0.06255504421292148,
+                0.02829788038672178
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00013045357674116973,
+              "mode": "global",
+              "negD_cos": 0.7761539968929139,
+              "net_norm": 0.23720683984347388,
+              "predicted_good": false,
+              "projection": [
+                -0.002329132057667009,
+                0.0642890871898152,
+                0.028869314659550845
+              ]
+            },
+            {
+              "C_cos": 0.04646449298458533,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 122715,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 426441,
+                "rejected": 100187,
+                "retried": 100187,
+                "screen": 246217,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.24319594842595518,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 34322,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 248678,
+                "rejected": 11794,
+                "retried": 11794,
+                "screen": 68454,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.31632165283160246,
+              "SNR_D_100k": 11.13431706332038,
+              "alpha": 1,
+              "common_cos": 0.8508700534451282,
+              "conditional_var_D": 0.00022655490848216185,
+              "expected_cost": 21023.99288189649,
+              "finite_C": 22,
+              "finite_good": 22,
+              "finite_mean": [
+                0.001335362695336651,
+                0.07616075316433796,
+                0.04225300075832729
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00027482050660513724,
+              "mode": "global",
+              "negD_cos": 0.6458538793484346,
+              "net_norm": 0.34073088134026197,
+              "predicted_good": true,
+              "projection": [
+                0.0011029988329793853,
+                0.07684363891449641,
+                0.042151329582554534
+              ]
+            },
+            {
+              "C_cos": -0.017477183362330215,
+              "P_bill": {
+                "emitted": 9176,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 118236,
+                "rejected": 13352,
+                "retried": 0,
+                "screen": 44828,
+                "shifted": 73408,
+                "zero_stop": 13352
+              },
+              "P_norm": 0.31446132816245953,
+              "Q_bill": {
+                "emitted": 19321,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 199473,
+                "rejected": 3207,
+                "retried": 0,
+                "screen": 44905,
+                "shifted": 154568,
+                "zero_stop": 3207
+              },
+              "Q_norm": 0.4650917588291693,
+              "SNR_D_100k": 6.972851393311101,
+              "alpha": 0,
+              "common_cos": 0.9999999999999997,
+              "conditional_var_D": 0.00251470561918605,
+              "expected_cost": 9960.345185135535,
+              "finite_C": 15,
+              "finite_good": 15,
+              "finite_mean": [
+                -0.00164752456710765,
+                0.1163957270409105,
+                0.057321134299825924
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.002026769295502191,
+              "mode": "uniform",
+              "negD_cos": 0.6427335840286483,
+              "net_norm": 0.49169753806555144,
+              "predicted_good": false,
+              "projection": [
+                -0.0005987035457927538,
+                0.11035478791266215,
+                0.056240675559989226
+              ]
+            },
+            {
+              "C_cos": 0.07595047775911537,
+              "P_bill": {
+                "emitted": 14376,
+                "handles": 35285,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 185798,
+                "rejected": 20909,
+                "retried": 12757,
+                "screen": 70790,
+                "shifted": 115008,
+                "zero_stop": 8152
+              },
+              "P_norm": 0.49495406395588837,
+              "Q_bill": {
+                "emitted": 20837,
+                "handles": 24336,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 215126,
+                "rejected": 3499,
+                "retried": 1808,
+                "screen": 48430,
+                "shifted": 166696,
+                "zero_stop": 1691
+              },
+              "Q_norm": 0.5149728991372912,
+              "SNR_D_100k": 5.437686341891368,
+              "alpha": 0.5,
+              "common_cos": 0.9724055853042621,
+              "conditional_var_D": 0.003203074747078204,
+              "expected_cost": 12543.9433774371,
+              "finite_C": 20,
+              "finite_good": 18,
+              "finite_mean": [
+                0.001811421249337402,
+                0.10607781428906515,
+                0.058755233186999295
+              ],
+              "finite_negD": 30,
+              "finite_var_D": 0.00482134569496011,
+              "mode": "uniform",
+              "negD_cos": 0.50645239569082,
+              "net_norm": 0.6163309099458767,
+              "predicted_good": true,
+              "projection": [
+                0.0032612704298265356,
+                0.10899704703149321,
+                0.06312547896715082
+              ]
+            },
+            {
+              "C_cos": 0.16758148350713223,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 54687,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 289418,
+                "rejected": 32159,
+                "retried": 32159,
+                "screen": 109194,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.7803146190066317,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 26367,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 232717,
+                "rejected": 3839,
+                "retried": 3839,
+                "screen": 52493,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.5715473530688369,
+              "SNR_D_100k": 3.80425331758661,
+              "alpha": 1,
+              "common_cos": 0.8886406715322369,
+              "conditional_var_D": 0.00418969702152555,
+              "expected_cost": 16349.594977841214,
+              "finite_C": 23,
+              "finite_good": 22,
+              "finite_mean": [
+                0.005384061105500063,
+                0.07217084233430107,
+                0.048139429765774094
+              ],
+              "finite_negD": 31,
+              "finite_var_D": 0.0023493322407746697,
+              "mode": "uniform",
+              "negD_cos": 0.3399038436651144,
+              "net_norm": 0.8388725958889507,
+              "predicted_good": true,
+              "projection": [
+                0.0097940967909368,
+                0.09956672820531517,
+                0.07106666395611724
+              ]
+            },
+            {
+              "C_cos": -0.0174771833623303,
+              "P_bill": {
+                "emitted": 9231,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 118988,
+                "rejected": 13297,
+                "retried": 0,
+                "screen": 45140,
+                "shifted": 73848,
+                "zero_stop": 13297
+              },
+              "P_norm": 0.3144613281624596,
+              "Q_bill": {
+                "emitted": 19350,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 199950,
+                "rejected": 3178,
+                "retried": 0,
+                "screen": 45150,
+                "shifted": 154800,
+                "zero_stop": 3178
+              },
+              "Q_norm": 0.46509175882916926,
+              "SNR_D_100k": 10.64461049827807,
+              "alpha": 0,
+              "common_cos": 0.9999999999999997,
+              "conditional_var_D": 0.0010790670272228945,
+              "expected_cost": 9960.345185135535,
+              "finite_C": 14,
+              "finite_good": 14,
+              "finite_mean": [
+                -0.0014876136412708457,
+                0.10763897032086513,
+                0.053079442075680154
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0016748945677604774,
+              "mode": "cone",
+              "negD_cos": 0.6427335840286483,
+              "net_norm": 0.4916975380655514,
+              "predicted_good": false,
+              "projection": [
+                -0.000598703545792756,
+                0.11035478791266212,
+                0.056240675559989205
+              ]
+            },
+            {
+              "C_cos": 0.07595047775911533,
+              "P_bill": {
+                "emitted": 14458,
+                "handles": 35229,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 186428,
+                "rejected": 20771,
+                "retried": 12701,
+                "screen": 70764,
+                "shifted": 115664,
+                "zero_stop": 8070
+              },
+              "P_norm": 0.4949540639558884,
+              "Q_bill": {
+                "emitted": 20809,
+                "handles": 24357,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 215517,
+                "rejected": 3548,
+                "retried": 1829,
+                "screen": 49045,
+                "shifted": 166472,
+                "zero_stop": 1719
+              },
+              "Q_norm": 0.5149728991372912,
+              "SNR_D_100k": 8.400550409543191,
+              "alpha": 0.5,
+              "common_cos": 0.9724055853042624,
+              "conditional_var_D": 0.0013420846054255837,
+              "expected_cost": 12543.9433774371,
+              "finite_C": 22,
+              "finite_good": 22,
+              "finite_mean": [
+                0.004202382663733329,
+                0.1045412725133426,
+                0.06265796272094608
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0010015520890729944,
+              "mode": "cone",
+              "negD_cos": 0.5064523956908199,
+              "net_norm": 0.6163309099458766,
+              "predicted_good": true,
+              "projection": [
+                0.003261270429826533,
+                0.1089970470314932,
+                0.06312547896715079
+              ]
+            },
+            {
+              "C_cos": 0.16758148350713212,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 54979,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 290420,
+                "rejected": 32451,
+                "retried": 32451,
+                "screen": 110196,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.7803146190066317,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 26369,
+                "over_limit": 0,
+                "peak": 19,
+                "reads": 233487,
+                "rejected": 3841,
+                "retried": 3841,
+                "screen": 53263,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.5715473530688369,
+              "SNR_D_100k": 5.982610235345,
+              "alpha": 1,
+              "common_cos": 0.888640671532237,
+              "conditional_var_D": 0.0016941039489115244,
+              "expected_cost": 16349.594977841214,
+              "finite_C": 27,
+              "finite_good": 27,
+              "finite_mean": [
+                0.007680460122070512,
+                0.11434647762503479,
+                0.07459984066781909
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0009019100126299859,
+              "mode": "cone",
+              "negD_cos": 0.33990384366511434,
+              "net_norm": 0.8388725958889506,
+              "predicted_good": true,
+              "projection": [
+                0.009794096790936796,
+                0.09956672820531517,
+                0.07106666395611724
+              ]
+            }
+          ],
+          "cone_error": 5.551115123125783e-16,
+          "derivative_error": 2.3902319359891955e-11,
+          "starting_C_D_R": [
+            0.11506523596039529,
+            0.43492545937242655,
+            0.6539682437335813
+          ],
+          "teacher": 0
+        },
+        {
+          "arms": [
+            {
+              "C_cos": -0.4653311016854577,
+              "P_bill": {
+                "emitted": 4142,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 78305,
+                "rejected": 18386,
+                "retried": 0,
+                "screen": 45169,
+                "shifted": 33136,
+                "zero_stop": 18386
+              },
+              "P_norm": 0.05500406589910886,
+              "Q_bill": {
+                "emitted": 13183,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 150680,
+                "rejected": 9345,
+                "retried": 0,
+                "screen": 45216,
+                "shifted": 105464,
+                "zero_stop": 9345
+              },
+              "Q_norm": 0.2255215450226007,
+              "SNR_D_100k": 19.417786733293244,
+              "alpha": 0,
+              "common_cos": 1.0,
+              "conditional_var_D": 7.449988669390171e-05,
+              "expected_cost": 7177.536539077955,
+              "finite_C": 0,
+              "finite_good": 0,
+              "finite_mean": [
+                -0.005881189778492122,
+                0.043135036224955514,
+                0.006509670001291956
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 5.8797328895073834e-05,
+              "mode": "global",
+              "negD_cos": 0.7971046470913815,
+              "net_norm": 0.1969761888293558,
+              "predicted_good": false,
+              "projection": [
+                -0.005881005670917281,
+                0.04490195383662122,
+                0.007331220002560852
+              ]
+            },
+            {
+              "C_cos": -0.37626996708197996,
+              "P_bill": {
+                "emitted": 9677,
+                "handles": 52277,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 181940,
+                "rejected": 42600,
+                "retried": 29749,
+                "screen": 104524,
+                "shifted": 77416,
+                "zero_stop": 12851
+              },
+              "P_norm": 0.12739151152504832,
+              "Q_bill": {
+                "emitted": 17251,
+                "handles": 29677,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 197416,
+                "rejected": 12426,
+                "retried": 7149,
+                "screen": 59408,
+                "shifted": 138008,
+                "zero_stop": 5277
+              },
+              "Q_norm": 0.30636713097813073,
+              "SNR_D_100k": 16.839197818032122,
+              "alpha": 0.5,
+              "common_cos": 0.9781268289438182,
+              "conditional_var_D": 0.00010281493401775375,
+              "expected_cost": 11865.971210863854,
+              "finite_C": 0,
+              "finite_good": 0,
+              "finite_mean": [
+                -0.005750895373529403,
+                0.05942702169095137,
+                0.014380806861197328
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00013899605956996504,
+              "mode": "global",
+              "negD_cos": 0.8257818856415559,
+              "net_norm": 0.24905750029654808,
+              "predicted_good": false,
+              "projection": [
+                -0.0060127752040866345,
+                0.05881676642304798,
+                0.01349446480401157
+              ]
+            },
+            {
+              "C_cos": -0.15939882523537724,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 123056,
+                "over_limit": 0,
+                "peak": 14,
+                "reads": 426404,
+                "rejected": 100528,
+                "retried": 100528,
+                "screen": 246180,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.2958819309210147,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 39401,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 259080,
+                "rejected": 16873,
+                "retried": 16873,
+                "screen": 78856,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.41810304410554955,
+              "SNR_D_100k": 13.558686175014577,
+              "alpha": 1,
+              "common_cos": 0.8302003632537179,
+              "conditional_var_D": 0.00014400939905273976,
+              "expected_cost": 21394.443558709,
+              "finite_C": 3,
+              "finite_good": 3,
+              "finite_mean": [
+                -0.003274805716903635,
+                0.07229929680769381,
+                0.02606181105107495
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 7.574753933605588e-05,
+              "mode": "global",
+              "negD_cos": 0.7976807061681835,
+              "net_norm": 0.3299121197576255,
+              "predicted_good": false,
+              "projection": [
+                -0.003374109507952415,
+                0.07525988071266242,
+                0.027209103167174956
+              ]
+            },
+            {
+              "C_cos": -0.15434235883553124,
+              "P_bill": {
+                "emitted": 9807,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 123657,
+                "rejected": 12721,
+                "retried": 0,
+                "screen": 45201,
+                "shifted": 78456,
+                "zero_stop": 12721
+              },
+              "P_norm": 0.37718565439814594,
+              "Q_bill": {
+                "emitted": 18022,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 188847,
+                "rejected": 4506,
+                "retried": 0,
+                "screen": 44671,
+                "shifted": 144176,
+                "zero_stop": 4506
+              },
+              "Q_norm": 0.6136292338883514,
+              "SNR_D_100k": 8.339653905478652,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 0.0016695163834595144,
+              "expected_cost": 9779.90858319867,
+              "finite_C": 7,
+              "finite_good": 7,
+              "finite_mean": [
+                -0.005574324885182217,
+                0.10641730653068998,
+                0.036624641285632455
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0009896681459034236,
+              "mode": "uniform",
+              "negD_cos": 0.7398144692351128,
+              "net_norm": 0.5036766055313717,
+              "predicted_good": false,
+              "projection": [
+                -0.004987842138621647,
+                0.1065640623880783,
+                0.03804269099174877
+              ]
+            },
+            {
+              "C_cos": 0.0037715331957744436,
+              "P_bill": {
+                "emitted": 14887,
+                "handles": 33920,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 186577,
+                "rejected": 19033,
+                "retried": 11392,
+                "screen": 67481,
+                "shifted": 119096,
+                "zero_stop": 7641
+              },
+              "P_norm": 0.57589231012117,
+              "Q_bill": {
+                "emitted": 20123,
+                "handles": 25300,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 211658,
+                "rejected": 5177,
+                "retried": 2772,
+                "screen": 50674,
+                "shifted": 160984,
+                "zero_stop": 2405
+              },
+              "Q_norm": 0.6962319383969592,
+              "SNR_D_100k": 6.866372227471214,
+              "alpha": 0.5,
+              "common_cos": 0.9659534146060695,
+              "conditional_var_D": 0.0021406393196335125,
+              "expected_cost": 12465.400593576573,
+              "finite_C": 9,
+              "finite_good": 9,
+              "finite_mean": [
+                -0.0033865064935096104,
+                0.11378146022910444,
+                0.045082412584948585
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0016793599452462156,
+              "mode": "uniform",
+              "negD_cos": 0.6562637621959686,
+              "net_norm": 0.5976371972924824,
+              "predicted_good": true,
+              "projection": [
+                0.00014462099397222162,
+                0.11216367025427504,
+                0.05245783397689949
+              ]
+            },
+            {
+              "C_cos": 0.18274529409686627,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 52179,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 284602,
+                "rejected": 29651,
+                "retried": 29651,
+                "screen": 104378,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.880466273386986,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 28207,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 236468,
+                "rejected": 5679,
+                "retried": 5679,
+                "screen": 56244,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7905182751680236,
+              "SNR_D_100k": 5.336207367049926,
+              "alpha": 1,
+              "common_cos": 0.8497555652225338,
+              "conditional_var_D": 0.0028002979476264155,
+              "expected_cost": 16277.872220538418,
+              "finite_C": 26,
+              "finite_good": 26,
+              "finite_mean": [
+                0.008460220182768896,
+                0.10673297207324886,
+                0.06907325370019987
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.002090161916470019,
+              "mode": "uniform",
+              "negD_cos": 0.5126358266557862,
+              "net_norm": 0.7771207664067296,
+              "predicted_good": true,
+              "projection": [
+                0.009111932706667086,
+                0.11392882980291213,
+                0.0739173120962342
+              ]
+            },
+            {
+              "C_cos": -0.15434235883553124,
+              "P_bill": {
+                "emitted": 9861,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 124105,
+                "rejected": 12667,
+                "retried": 0,
+                "screen": 45217,
+                "shifted": 78888,
+                "zero_stop": 12667
+              },
+              "P_norm": 0.377185654398146,
+              "Q_bill": {
+                "emitted": 18016,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 189389,
+                "rejected": 4512,
+                "retried": 0,
+                "screen": 45261,
+                "shifted": 144128,
+                "zero_stop": 4512
+              },
+              "Q_norm": 0.6136292338883514,
+              "SNR_D_100k": 12.403510963195707,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 0.0007547401803275757,
+              "expected_cost": 9779.90858319867,
+              "finite_C": 11,
+              "finite_good": 11,
+              "finite_mean": [
+                -0.002593410231010157,
+                0.10541006124391569,
+                0.04301742637625528
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0005220104180866063,
+              "mode": "cone",
+              "negD_cos": 0.7398144692351126,
+              "net_norm": 0.5036766055313718,
+              "predicted_good": false,
+              "projection": [
+                -0.004987842138621647,
+                0.10656406238807829,
+                0.038042690991748764
+              ]
+            },
+            {
+              "C_cos": 0.0037715331957744215,
+              "P_bill": {
+                "emitted": 14864,
+                "handles": 34191,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 187071,
+                "rejected": 19327,
+                "retried": 11663,
+                "screen": 68159,
+                "shifted": 118912,
+                "zero_stop": 7664
+              },
+              "P_norm": 0.57589231012117,
+              "Q_bill": {
+                "emitted": 20159,
+                "handles": 25209,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 211444,
+                "rejected": 5050,
+                "retried": 2681,
+                "screen": 50172,
+                "shifted": 161272,
+                "zero_stop": 2369
+              },
+              "Q_norm": 0.6962319383969592,
+              "SNR_D_100k": 10.307499856263306,
+              "alpha": 0.5,
+              "common_cos": 0.9659534146060695,
+              "conditional_var_D": 0.0009499297941899705,
+              "expected_cost": 12465.400593576573,
+              "finite_C": 15,
+              "finite_good": 15,
+              "finite_mean": [
+                -0.0009169394708847488,
+                0.10654416134390249,
+                0.04740303403196355
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0008311053495268846,
+              "mode": "cone",
+              "negD_cos": 0.6562637621959687,
+              "net_norm": 0.5976371972924823,
+              "predicted_good": true,
+              "projection": [
+                0.00014462099397222076,
+                0.11216367025427504,
+                0.05245783397689949
+              ]
+            },
+            {
+              "C_cos": 0.18274529409686632,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 52073,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 284945,
+                "rejected": 29545,
+                "retried": 29545,
+                "screen": 104721,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.880466273386986,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 28173,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 236702,
+                "rejected": 5645,
+                "retried": 5645,
+                "screen": 56478,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7905182751680238,
+              "SNR_D_100k": 8.101005742194529,
+              "alpha": 1,
+              "common_cos": 0.8497555652225338,
+              "conditional_var_D": 0.0012150433091374874,
+              "expected_cost": 16277.872220538418,
+              "finite_C": 30,
+              "finite_good": 30,
+              "finite_mean": [
+                0.009695154678244939,
+                0.11623993398511479,
+                0.07633367803001276
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.001669899391947036,
+              "mode": "cone",
+              "negD_cos": 0.5126358266557862,
+              "net_norm": 0.7771207664067294,
+              "predicted_good": true,
+              "projection": [
+                0.009111932706667087,
+                0.11392882980291208,
+                0.0739173120962342
+              ]
+            }
+          ],
+          "cone_error": 4.440892098500626e-16,
+          "derivative_error": 1.0407664313705212e-11,
+          "starting_C_D_R": [
+            0.08903023718958226,
+            0.44093424258046954,
+            0.7123392663934865
+          ],
+          "teacher": 1
+        },
+        {
+          "arms": [
+            {
+              "C_cos": -0.3140584099296928,
+              "P_bill": {
+                "emitted": 3826,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 12,
+                "reads": 75557,
+                "rejected": 18702,
+                "retried": 0,
+                "screen": 44949,
+                "shifted": 30608,
+                "zero_stop": 18702
+              },
+              "P_norm": 0.0329241080699873,
+              "Q_bill": {
+                "emitted": 11907,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 140011,
+                "rejected": 10621,
+                "retried": 0,
+                "screen": 44755,
+                "shifted": 95256,
+                "zero_stop": 10621
+              },
+              "Q_norm": 0.2582602940341917,
+              "SNR_D_100k": 22.81667066606619,
+              "alpha": 0,
+              "common_cos": 0.9999999999999999,
+              "conditional_var_D": 5.485570957222788e-05,
+              "expected_cost": 6722.014143502452,
+              "finite_C": 0,
+              "finite_good": 0,
+              "finite_mean": [
+                -0.004415955596707251,
+                0.04865386181667256,
+                0.018587655286571744
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 5.4901017656360256e-05,
+              "mode": "global",
+              "negD_cos": 0.5712026027608792,
+              "net_norm": 0.24920200228508507,
+              "predicted_good": false,
+              "projection": [
+                -0.004358524551749284,
+                0.04381399994851982,
+                0.015833514448416974
+              ]
+            },
+            {
+              "C_cos": -0.2595260310801843,
+              "P_bill": {
+                "emitted": 9343,
+                "handles": 55095,
+                "over_limit": 0,
+                "peak": 14,
+                "reads": 184899,
+                "rejected": 45752,
+                "retried": 32567,
+                "screen": 110155,
+                "shifted": 74744,
+                "zero_stop": 13185
+              },
+              "P_norm": 0.07883318791060633,
+              "Q_bill": {
+                "emitted": 16314,
+                "handles": 31006,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 192395,
+                "rejected": 14692,
+                "retried": 8478,
+                "screen": 61883,
+                "shifted": 130512,
+                "zero_stop": 6214
+              },
+              "Q_norm": 0.3611399689233822,
+              "SNR_D_100k": 20.146255380047116,
+              "alpha": 0.5,
+              "common_cos": 0.9950879804855155,
+              "conditional_var_D": 7.513347451892147e-05,
+              "expected_cost": 11763.229440873669,
+              "finite_C": 0,
+              "finite_good": 0,
+              "finite_mean": [
+                -0.005108745056963695,
+                0.05972625126864295,
+                0.02355770016428344
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 8.08942020218129e-05,
+              "mode": "global",
+              "negD_cos": 0.5679387420517681,
+              "net_norm": 0.34261128363439164,
+              "predicted_good": false,
+              "projection": [
+                -0.00495176617500469,
+                0.059892763940203535,
+                0.02402923884933419
+              ]
+            },
+            {
+              "C_cos": -0.15846244473333543,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 133811,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 449130,
+                "rejected": 111283,
+                "retried": 111283,
+                "screen": 268906,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.18890078246942318,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 43315,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 266307,
+                "rejected": 20787,
+                "retried": 20787,
+                "screen": 86083,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.5058856597103861,
+              "SNR_D_100k": 16.841610456462103,
+              "alpha": 1,
+              "common_cos": 0.9641554790747865,
+              "conditional_var_D": 0.00010352184823223133,
+              "expected_cost": 22283.768822182294,
+              "finite_C": 1,
+              "finite_good": 1,
+              "finite_mean": [
+                -0.004528263982640559,
+                0.0799714109508225,
+                0.03702369289302247
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 8.321884753564493e-05,
+              "mode": "global",
+              "negD_cos": 0.5524587819934185,
+              "net_norm": 0.47568873722170857,
+              "predicted_good": false,
+              "projection": [
+                -0.004197848515115348,
+                0.08088983484103486,
+                0.03835537037354648
+              ]
+            },
+            {
+              "C_cos": -0.16464333332785727,
+              "P_bill": {
+                "emitted": 8191,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 110880,
+                "rejected": 14337,
+                "retried": 0,
+                "screen": 45352,
+                "shifted": 65528,
+                "zero_stop": 14337
+              },
+              "P_norm": 0.2305524504437892,
+              "Q_bill": {
+                "emitted": 18070,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 189540,
+                "rejected": 4458,
+                "retried": 0,
+                "screen": 44980,
+                "shifted": 144560,
+                "zero_stop": 4458
+              },
+              "Q_norm": 0.6253037699593847,
+              "SNR_D_100k": 10.729286995185797,
+              "alpha": 0,
+              "common_cos": 1.0000000000000004,
+              "conditional_var_D": 0.0010480197874632397,
+              "expected_cost": 9421.450160277747,
+              "finite_C": 3,
+              "finite_good": 3,
+              "finite_mean": [
+                -0.005567985481525179,
+                0.10493818174000491,
+                0.0494688385423245
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0012034026973254408,
+              "mode": "uniform",
+              "negD_cos": 0.6122938511290512,
+              "net_norm": 0.5656963606012793,
+              "predicted_good": false,
+              "projection": [
+                -0.005186866575778466,
+                0.10661405973712645,
+                0.05137304006870581
+              ]
+            },
+            {
+              "C_cos": -0.029874404912459858,
+              "P_bill": {
+                "emitted": 13829,
+                "handles": 37003,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 184170,
+                "rejected": 23174,
+                "retried": 14475,
+                "screen": 73538,
+                "shifted": 110632,
+                "zero_stop": 8699
+              },
+              "P_norm": 0.37802289469383615,
+              "Q_bill": {
+                "emitted": 20148,
+                "handles": 25140,
+                "over_limit": 0,
+                "peak": 20,
+                "reads": 211473,
+                "rejected": 4992,
+                "retried": 2612,
+                "screen": 50289,
+                "shifted": 161184,
+                "zero_stop": 2380
+              },
+              "Q_norm": 0.7012205780302122,
+              "SNR_D_100k": 9.02833836905059,
+              "alpha": 0.5,
+              "common_cos": 0.9822702192439426,
+              "conditional_var_D": 0.0013770865358075884,
+              "expected_cost": 12356.928857393485,
+              "finite_C": 19,
+              "finite_good": 19,
+              "finite_mean": [
+                0.0026375342651585986,
+                0.10791752941091018,
+                0.07069829303412775
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.001232291453793219,
+              "mode": "uniform",
+              "negD_cos": 0.6001244241110276,
+              "net_norm": 0.6375749069320006,
+              "predicted_good": false,
+              "projection": [
+                -0.001060737740139889,
+                0.11777245188128291,
+                0.06781713762184437
+              ]
+            },
+            {
+              "C_cos": 0.1552400137921437,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 60896,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 302207,
+                "rejected": 38368,
+                "retried": 38368,
+                "screen": 121983,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.6198521662014705,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 27996,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 235899,
+                "rejected": 5468,
+                "retried": 5468,
+                "screen": 55675,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7865118371153469,
+              "SNR_D_100k": 7.28354510219931,
+              "alpha": 1,
+              "common_cos": 0.9020042757106839,
+              "conditional_var_D": 0.0018737951399906369,
+              "expected_cost": 16807.305609973686,
+              "finite_C": 24,
+              "finite_good": 24,
+              "finite_mean": [
+                0.005962598231897782,
+                0.1455407823757109,
+                0.10104787563529197
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.002420589350640981,
+              "mode": "uniform",
+              "negD_cos": 0.5496902943948477,
+              "net_norm": 0.7639477379848215,
+              "predicted_good": true,
+              "projection": [
+                0.006604574808348654,
+                0.1292566561096079,
+                0.09284503336428851
+              ]
+            },
+            {
+              "C_cos": -0.1646433333278572,
+              "P_bill": {
+                "emitted": 8316,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 111727,
+                "rejected": 14212,
+                "retried": 0,
+                "screen": 45199,
+                "shifted": 66528,
+                "zero_stop": 14212
+              },
+              "P_norm": 0.2305524504437892,
+              "Q_bill": {
+                "emitted": 17991,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 189142,
+                "rejected": 4537,
+                "retried": 0,
+                "screen": 45214,
+                "shifted": 143928,
+                "zero_stop": 4537
+              },
+              "Q_norm": 0.6253037699593847,
+              "SNR_D_100k": 18.89070564925136,
+              "alpha": 0,
+              "common_cos": 0.9999999999999998,
+              "conditional_var_D": 0.0003380763922049398,
+              "expected_cost": 9421.450160277747,
+              "finite_C": 2,
+              "finite_good": 2,
+              "finite_mean": [
+                -0.005585902912422181,
+                0.10709752035947305,
+                0.05071588376711043
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0003067980212495845,
+              "mode": "cone",
+              "negD_cos": 0.612293851129051,
+              "net_norm": 0.5656963606012794,
+              "predicted_good": false,
+              "projection": [
+                -0.005186866575778465,
+                0.10661405973712648,
+                0.05137304006870581
+              ]
+            },
+            {
+              "C_cos": -0.02987440491245976,
+              "P_bill": {
+                "emitted": 13808,
+                "handles": 37296,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 185098,
+                "rejected": 23488,
+                "retried": 14768,
+                "screen": 74634,
+                "shifted": 110464,
+                "zero_stop": 8720
+              },
+              "P_norm": 0.37802289469383615,
+              "Q_bill": {
+                "emitted": 20175,
+                "handles": 25142,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 211857,
+                "rejected": 4967,
+                "retried": 2614,
+                "screen": 50457,
+                "shifted": 161400,
+                "zero_stop": 2353
+              },
+              "Q_norm": 0.7012205780302121,
+              "SNR_D_100k": 16.133798267012974,
+              "alpha": 0.5,
+              "common_cos": 0.9822702192439429,
+              "conditional_var_D": 0.0004312247134776762,
+              "expected_cost": 12356.928857393485,
+              "finite_C": 10,
+              "finite_good": 10,
+              "finite_mean": [
+                -0.001390010255499072,
+                0.12040075457227264,
+                0.06860620783574597
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00045901390690407384,
+              "mode": "cone",
+              "negD_cos": 0.6001244241110276,
+              "net_norm": 0.6375749069320006,
+              "predicted_good": false,
+              "projection": [
+                -0.0010607377401398873,
+                0.11777245188128292,
+                0.06781713762184437
+              ]
+            },
+            {
+              "C_cos": 0.15524001379214372,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 60765,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 301542,
+                "rejected": 38237,
+                "retried": 38237,
+                "screen": 121318,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.6198521662014705,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 28125,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 236450,
+                "rejected": 5597,
+                "retried": 5597,
+                "screen": 56226,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7865118371153469,
+              "SNR_D_100k": 13.242909835583902,
+              "alpha": 1,
+              "common_cos": 0.9020042757106838,
+              "conditional_var_D": 0.0005668144216393337,
+              "expected_cost": 16807.305609973686,
+              "finite_C": 27,
+              "finite_good": 27,
+              "finite_mean": [
+                0.00580290623419381,
+                0.12673290739050935,
+                0.08943763459132112
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00041788374504750765,
+              "mode": "cone",
+              "negD_cos": 0.5496902943948476,
+              "net_norm": 0.7639477379848216,
+              "predicted_good": true,
+              "projection": [
+                0.0066045748083486564,
+                0.1292566561096079,
+                0.09284503336428851
+              ]
+            }
+          ],
+          "cone_error": 4.440892098500626e-16,
+          "derivative_error": 1.4062948722193269e-11,
+          "starting_C_D_R": [
+            0.09398932040240748,
+            0.3730708683623257,
+            0.66495177745746
+          ],
+          "teacher": 2
+        },
+        {
+          "arms": [
+            {
+              "C_cos": 0.03392233645680456,
+              "P_bill": {
+                "emitted": 5240,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 86938,
+                "rejected": 17288,
+                "retried": 0,
+                "screen": 45018,
+                "shifted": 41920,
+                "zero_stop": 17288
+              },
+              "P_norm": 0.0605613475862408,
+              "Q_bill": {
+                "emitted": 14025,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 157708,
+                "rejected": 8503,
+                "retried": 0,
+                "screen": 45508,
+                "shifted": 112200,
+                "zero_stop": 8503
+              },
+              "Q_norm": 0.15766748035809436,
+              "SNR_D_100k": 12.922850468847239,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 6.300546574902334e-05,
+              "expected_cost": 7650.053522668923,
+              "finite_C": 18,
+              "finite_good": 18,
+              "finite_mean": [
+                0.0001473435789867888,
+                0.02704048565875261,
+                0.013197247546106624
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 4.434343919186293e-05,
+              "mode": "global",
+              "negD_cos": 0.5474929878060889,
+              "net_norm": 0.15133010340404293,
+              "predicted_good": true,
+              "projection": [
+                0.0004407867751179613,
+                0.02837132828966225,
+                0.01440004618266767
+              ]
+            },
+            {
+              "C_cos": 0.15335657803953442,
+              "P_bill": {
+                "emitted": 10954,
+                "handles": 47288,
+                "over_limit": 0,
+                "peak": 14,
+                "reads": 182453,
+                "rejected": 36334,
+                "retried": 24760,
+                "screen": 94821,
+                "shifted": 87632,
+                "zero_stop": 11574
+              },
+              "P_norm": 0.12556926311240152,
+              "Q_bill": {
+                "emitted": 17756,
+                "handles": 28588,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 199522,
+                "rejected": 10832,
+                "retried": 6060,
+                "screen": 57474,
+                "shifted": 142048,
+                "zero_stop": 4772
+              },
+              "Q_norm": 0.20260810823636505,
+              "SNR_D_100k": 11.307706675879226,
+              "alpha": 0.5,
+              "common_cos": 0.9711403185691676,
+              "conditional_var_D": 8.699352104626507e-05,
+              "expected_cost": 11875.190090737393,
+              "finite_C": 28,
+              "finite_good": 28,
+              "finite_mean": [
+                0.0027328290997299096,
+                0.036171029312696355,
+                0.02255561343995242
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 4.747659202518948e-05,
+              "mode": "global",
+              "negD_cos": 0.5234778952406685,
+              "net_norm": 0.2027515333644355,
+              "predicted_good": true,
+              "projection": [
+                0.0026698325671083226,
+                0.036344464472473505,
+                0.022516645530802862
+              ]
+            },
+            {
+              "C_cos": 0.3010189730725164,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 97918,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 376716,
+                "rejected": 75390,
+                "retried": 75390,
+                "screen": 196492,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.2609728690034997,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 36072,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 252028,
+                "rejected": 13544,
+                "retried": 13544,
+                "screen": 71804,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.2609625386635148,
+              "SNR_D_100k": 9.424786970700177,
+              "alpha": 1,
+              "common_cos": 0.8448504423068766,
+              "conditional_var_D": 0.00012351670515451405,
+              "expected_cost": 19613.84264969511,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.007068716692895593,
+                0.04733092786856606,
+                0.03626696985709919
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0001180276052768914,
+              "mode": "global",
+              "negD_cos": 0.44623749770403914,
+              "net_norm": 0.3035805157584884,
+              "predicted_good": true,
+              "projection": [
+                0.007846667213126362,
+                0.046389077391087705,
+                0.03732117435856797
+              ]
+            },
+            {
+              "C_cos": 0.10306820582944286,
+              "P_bill": {
+                "emitted": 11783,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 139642,
+                "rejected": 10745,
+                "retried": 0,
+                "screen": 45378,
+                "shifted": 94264,
+                "zero_stop": 10745
+              },
+              "P_norm": 0.25446280416028283,
+              "Q_bill": {
+                "emitted": 18622,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 21,
+                "reads": 193864,
+                "rejected": 3906,
+                "retried": 0,
+                "screen": 44888,
+                "shifted": 148976,
+                "zero_stop": 3906
+              },
+              "Q_norm": 0.3857316326066855,
+              "SNR_D_100k": 4.947263813492537,
+              "alpha": 0,
+              "common_cos": 1.0000000000000004,
+              "conditional_var_D": 0.0012118598672196136,
+              "expected_cost": 10421.16663628153,
+              "finite_C": 18,
+              "finite_good": 17,
+              "finite_mean": [
+                0.0010697299879314243,
+                0.05126654419800429,
+                0.026548883779532625
+              ],
+              "finite_negD": 28,
+              "finite_var_D": 0.0019402188337816425,
+              "mode": "uniform",
+              "negD_cos": 0.49112410161571096,
+              "net_norm": 0.3305844452583485,
+              "predicted_good": true,
+              "projection": [
+                0.00292566503227471,
+                0.05559675470182218,
+                0.03220460063911082
+              ]
+            },
+            {
+              "C_cos": 0.1716060615822734,
+              "P_bill": {
+                "emitted": 16511,
+                "handles": 31289,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 194478,
+                "rejected": 14778,
+                "retried": 8761,
+                "screen": 62390,
+                "shifted": 132088,
+                "zero_stop": 6017
+              },
+              "P_norm": 0.3533233119938245,
+              "Q_bill": {
+                "emitted": 20514,
+                "handles": 24768,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 213224,
+                "rejected": 4254,
+                "retried": 2240,
+                "screen": 49112,
+                "shifted": 164112,
+                "zero_stop": 2014
+              },
+              "Q_norm": 0.4306012162882003,
+              "SNR_D_100k": 4.195880104326472,
+              "alpha": 0.5,
+              "common_cos": 0.9828452911873112,
+              "conditional_var_D": 0.0014942680484046427,
+              "expected_cost": 12690.684435431138,
+              "finite_C": 26,
+              "finite_good": 26,
+              "finite_mean": [
+                0.007974723424860612,
+                0.06152389602990122,
+                0.044795929542060665
+              ],
+              "finite_negD": 31,
+              "finite_var_D": 0.0011500362243495284,
+              "mode": "uniform",
+              "negD_cos": 0.4417803199223109,
+              "net_norm": 0.38194225081688443,
+              "predicted_good": true,
+              "projection": [
+                0.005627918466922659,
+                0.0577803073349362,
+                0.03847137209456992
+              ]
+            },
+            {
+              "C_cos": 0.24134023637460533,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 42769,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 265224,
+                "rejected": 20241,
+                "retried": 20241,
+                "screen": 85000,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.49104213113125517,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 27406,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 235532,
+                "rejected": 4878,
+                "retried": 4878,
+                "screen": 55308,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.48109729001101725,
+              "SNR_D_100k": 3.4247856903299096,
+              "alpha": 1,
+              "common_cos": 0.9239924946283055,
+              "conditional_var_D": 0.0018640733210290334,
+              "expected_cost": 15659.070142366585,
+              "finite_C": 25,
+              "finite_good": 25,
+              "finite_mean": [
+                0.011301363774140588,
+                0.06969846432900997,
+                0.05513062045132848
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0013774975624037185,
+              "mode": "uniform",
+              "negD_cos": 0.3702342859918032,
+              "net_norm": 0.46152525045306353,
+              "predicted_good": true,
+              "projection": [
+                0.009564068327920274,
+                0.058512395749692116,
+                0.04643044544145135
+              ]
+            },
+            {
+              "C_cos": 0.10306820582944293,
+              "P_bill": {
+                "emitted": 11791,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 139572,
+                "rejected": 10737,
+                "retried": 0,
+                "screen": 45244,
+                "shifted": 94328,
+                "zero_stop": 10737
+              },
+              "P_norm": 0.25446280416028283,
+              "Q_bill": {
+                "emitted": 18602,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 194202,
+                "rejected": 3926,
+                "retried": 0,
+                "screen": 45386,
+                "shifted": 148816,
+                "zero_stop": 3926
+              },
+              "Q_norm": 0.38573163260668547,
+              "SNR_D_100k": 7.920964707955036,
+              "alpha": 0,
+              "common_cos": 1.0,
+              "conditional_var_D": 0.0004727443927268737,
+              "expected_cost": 10421.16663628153,
+              "finite_C": 17,
+              "finite_good": 17,
+              "finite_mean": [
+                0.0015866878180071558,
+                0.05481118451176672,
+                0.029240922544385237
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0005471446626686858,
+              "mode": "cone",
+              "negD_cos": 0.49112410161571096,
+              "net_norm": 0.3305844452583485,
+              "predicted_good": true,
+              "projection": [
+                0.002925665032274712,
+                0.055596754701822196,
+                0.03220460063911082
+              ]
+            },
+            {
+              "C_cos": 0.17160606158227348,
+              "P_bill": {
+                "emitted": 16402,
+                "handles": 31202,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 193527,
+                "rejected": 14800,
+                "retried": 8674,
+                "screen": 62311,
+                "shifted": 131216,
+                "zero_stop": 6126
+              },
+              "P_norm": 0.3533233119938245,
+              "Q_bill": {
+                "emitted": 20430,
+                "handles": 24807,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 213324,
+                "rejected": 4377,
+                "retried": 2279,
+                "screen": 49884,
+                "shifted": 163440,
+                "zero_stop": 2098
+              },
+              "Q_norm": 0.4306012162882003,
+              "SNR_D_100k": 6.759135086902966,
+              "alpha": 0.5,
+              "common_cos": 0.9828452911873113,
+              "conditional_var_D": 0.000575827494174949,
+              "expected_cost": 12690.684435431138,
+              "finite_C": 28,
+              "finite_good": 28,
+              "finite_mean": [
+                0.006914714656352805,
+                0.05936972755503092,
+                0.04171802746000944
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00042435632048630137,
+              "mode": "cone",
+              "negD_cos": 0.44178031992231104,
+              "net_norm": 0.38194225081688443,
+              "predicted_good": true,
+              "projection": [
+                0.00562791846692266,
+                0.05778030733493621,
+                0.03847137209456992
+              ]
+            },
+            {
+              "C_cos": 0.2413402363746054,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 42876,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 266090,
+                "rejected": 20348,
+                "retried": 20348,
+                "screen": 85866,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.49104213113125517,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 27451,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 235042,
+                "rejected": 4923,
+                "retried": 4923,
+                "screen": 54818,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.48109729001101725,
+              "SNR_D_100k": 5.559394870629816,
+              "alpha": 1,
+              "common_cos": 0.9239924946283052,
+              "conditional_var_D": 0.0007074157864813703,
+              "expected_cost": 15659.070142366585,
+              "finite_C": 29,
+              "finite_good": 29,
+              "finite_mean": [
+                0.007698815202724787,
+                0.04898748439606828,
+                0.03827613609434909
+              ],
+              "finite_negD": 31,
+              "finite_var_D": 0.000695164563694672,
+              "mode": "cone",
+              "negD_cos": 0.37023428599180325,
+              "net_norm": 0.46152525045306353,
+              "predicted_good": true,
+              "projection": [
+                0.009564068327920278,
+                0.05851239574969212,
+                0.046430445441451355
+              ]
+            }
+          ],
+          "cone_error": 5.551115123125783e-16,
+          "derivative_error": 8.51111195410148e-12,
+          "starting_C_D_R": [
+            0.11448433402119827,
+            0.46348674361890496,
+            0.6693380336315556
+          ],
+          "teacher": 3
+        },
+        {
+          "arms": [
+            {
+              "C_cos": -0.20282507942960598,
+              "P_bill": {
+                "emitted": 4288,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 79517,
+                "rejected": 18240,
+                "retried": 0,
+                "screen": 45213,
+                "shifted": 34304,
+                "zero_stop": 18240
+              },
+              "P_norm": 0.053837573002610904,
+              "Q_bill": {
+                "emitted": 14875,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 163921,
+                "rejected": 7653,
+                "retried": 0,
+                "screen": 44921,
+                "shifted": 119000,
+                "zero_stop": 7653
+              },
+              "Q_norm": 0.31358049091958784,
+              "SNR_D_100k": 24.361210007747754,
+              "alpha": 0,
+              "common_cos": 0.9999999999999999,
+              "conditional_var_D": 0.00010911987161762628,
+              "expected_cost": 7600.740871244343,
+              "finite_C": 1,
+              "finite_good": 1,
+              "finite_mean": [
+                -0.002072735458477151,
+                0.07086120483114265,
+                0.025363869449528197
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00012634390691611865,
+              "mode": "global",
+              "negD_cos": 0.6656461545875461,
+              "net_norm": 0.2969685371809746,
+              "predicted_good": false,
+              "projection": [
+                -0.002333128771464165,
+                0.0701582491120885,
+                0.024361408459985676
+              ]
+            },
+            {
+              "C_cos": -0.15124025368493355,
+              "P_bill": {
+                "emitted": 9829,
+                "handles": 51581,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 181820,
+                "rejected": 41752,
+                "retried": 29053,
+                "screen": 103188,
+                "shifted": 78632,
+                "zero_stop": 12699
+              },
+              "P_norm": 0.12191078433851106,
+              "Q_bill": {
+                "emitted": 18104,
+                "handles": 28204,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 201137,
+                "rejected": 10100,
+                "retried": 5676,
+                "screen": 56305,
+                "shifted": 144832,
+                "zero_stop": 4424
+              },
+              "Q_norm": 0.41452323676906294,
+              "SNR_D_100k": 21.946475244022498,
+              "alpha": 0.5,
+              "common_cos": 0.9902315300764674,
+              "conditional_var_D": 0.00013977407829604205,
+              "expected_cost": 12000.019022854029,
+              "finite_C": 1,
+              "finite_good": 1,
+              "finite_mean": [
+                -0.0020181549328840893,
+                0.08918333469652696,
+                0.03350018105567098
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.000124640674857097,
+              "mode": "global",
+              "negD_cos": 0.6639689860159772,
+              "net_norm": 0.3814137948031538,
+              "predicted_good": false,
+              "projection": [
+                -0.0022344488034302216,
+                0.08988124206358829,
+                0.033226503941413826
+              ]
+            },
+            {
+              "C_cos": -0.04542995704915515,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 120457,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 422371,
+                "rejected": 97929,
+                "retried": 97929,
+                "screen": 242147,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.27696427524354567,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 35984,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 252178,
+                "rejected": 13456,
+                "retried": 13456,
+                "screen": 71954,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.5536704928329039,
+              "SNR_D_100k": 18.51323266559002,
+              "alpha": 1,
+              "common_cos": 0.9299774993578975,
+              "conditional_var_D": 0.0001811424545760738,
+              "expected_cost": 20936.6960551573,
+              "finite_C": 9,
+              "finite_good": 9,
+              "finite_mean": [
+                -0.0009455559323780407,
+                0.11494145088545182,
+                0.047600026413482516
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00016722474191110487,
+              "mode": "global",
+              "negD_cos": 0.6398143360544085,
+              "net_norm": 0.5020738655469821,
+              "predicted_good": false,
+              "projection": [
+                -0.0008835203494090443,
+                0.11401092192284011,
+                0.04736000312008031
+              ]
+            },
+            {
+              "C_cos": -0.16473297605188078,
+              "P_bill": {
+                "emitted": 9954,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 124612,
+                "rejected": 12574,
+                "retried": 0,
+                "screen": 44980,
+                "shifted": 79632,
+                "zero_stop": 12574
+              },
+              "P_norm": 0.23980058786880637,
+              "Q_bill": {
+                "emitted": 19176,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 198358,
+                "rejected": 3352,
+                "retried": 0,
+                "screen": 44950,
+                "shifted": 153408,
+                "zero_stop": 3352
+              },
+              "Q_norm": 0.7381258291726599,
+              "SNR_D_100k": 9.559199046626926,
+              "alpha": 0,
+              "common_cos": 0.9999999999999996,
+              "conditional_var_D": 0.0020870801544254527,
+              "expected_cost": 10105.88444546703,
+              "finite_C": 6,
+              "finite_good": 6,
+              "finite_mean": [
+                -0.003917573494319585,
+                0.1431234920252883,
+                0.051947814639246206
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0023362677650611606,
+              "mode": "uniform",
+              "negD_cos": 0.6365303470187805,
+              "net_norm": 0.6145174848084448,
+              "predicted_good": false,
+              "projection": [
+                -0.003921221756638442,
+                0.13882837271235118,
+                0.05006492441379978
+              ]
+            },
+            {
+              "C_cos": -0.09574849123538916,
+              "P_bill": {
+                "emitted": 14978,
+                "handles": 34018,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 188040,
+                "rejected": 19040,
+                "retried": 11490,
+                "screen": 68216,
+                "shifted": 119824,
+                "zero_stop": 7550
+              },
+              "P_norm": 0.3622314767469997,
+              "Q_bill": {
+                "emitted": 20773,
+                "handles": 24483,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 214804,
+                "rejected": 3710,
+                "retried": 1955,
+                "screen": 48620,
+                "shifted": 166184,
+                "zero_stop": 1755
+              },
+              "Q_norm": 0.8244342951968802,
+              "SNR_D_100k": 8.027255813211521,
+              "alpha": 0.5,
+              "common_cos": 0.9902914782522301,
+              "conditional_var_D": 0.0026276215483345636,
+              "expected_cost": 12586.961697813735,
+              "finite_C": 15,
+              "finite_good": 15,
+              "finite_mean": [
+                -0.0010457527730283187,
+                0.1421711808995471,
+                0.0592073836321805
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0028504812436972067,
+              "mode": "uniform",
+              "negD_cos": 0.6291774920157182,
+              "net_norm": 0.6537488126791801,
+              "predicted_good": false,
+              "projection": [
+                -0.0024246522918683145,
+                0.14598524599469132,
+                0.05718565190266535
+              ]
+            },
+            {
+              "C_cos": 0.010320373637264785,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 51254,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 282677,
+                "rejected": 28726,
+                "retried": 28726,
+                "screen": 102453,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.5475927793380113,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 26722,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 233555,
+                "rejected": 4194,
+                "retried": 4194,
+                "screen": 53331,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.9224168247861214,
+              "SNR_D_100k": 6.4001297987867805,
+              "alpha": 1,
+              "common_cos": 0.9423819738831656,
+              "conditional_var_D": 0.0033916757297827687,
+              "expected_cost": 16121.328155400553,
+              "finite_C": 14,
+              "finite_good": 14,
+              "finite_mean": [
+                -0.0013973384741137584,
+                0.138214277915381,
+                0.056542137115117116
+              ],
+              "finite_negD": 31,
+              "finite_var_D": 0.004322822512080357,
+              "mode": "uniform",
+              "negD_cos": 0.5994715247010399,
+              "net_norm": 0.7034008992919643,
+              "predicted_good": true,
+              "projection": [
+                0.0002811932911084931,
+                0.14965676486601992,
+                0.06601814984841743
+              ]
+            },
+            {
+              "C_cos": -0.16473297605188078,
+              "P_bill": {
+                "emitted": 10085,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 125473,
+                "rejected": 12443,
+                "retried": 0,
+                "screen": 44793,
+                "shifted": 80680,
+                "zero_stop": 12443
+              },
+              "P_norm": 0.23980058786880637,
+              "Q_bill": {
+                "emitted": 19134,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 197645,
+                "rejected": 3394,
+                "retried": 0,
+                "screen": 44573,
+                "shifted": 153072,
+                "zero_stop": 3394
+              },
+              "Q_norm": 0.7381258291726599,
+              "SNR_D_100k": 15.24209390619053,
+              "alpha": 0,
+              "common_cos": 0.9999999999999999,
+              "conditional_var_D": 0.0008209049456697792,
+              "expected_cost": 10105.88444546703,
+              "finite_C": 2,
+              "finite_good": 2,
+              "finite_mean": [
+                -0.0037017486863205958,
+                0.14031756154236658,
+                0.05130091027555497
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0011348210106286686,
+              "mode": "cone",
+              "negD_cos": 0.6365303470187805,
+              "net_norm": 0.6145174848084448,
+              "predicted_good": false,
+              "projection": [
+                -0.003921221756638442,
+                0.13882837271235118,
+                0.050064924413799776
+              ]
+            },
+            {
+              "C_cos": -0.09574849123538916,
+              "P_bill": {
+                "emitted": 14991,
+                "handles": 33810,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 187409,
+                "rejected": 18819,
+                "retried": 11282,
+                "screen": 67481,
+                "shifted": 119928,
+                "zero_stop": 7537
+              },
+              "P_norm": 0.36223147674699974,
+              "Q_bill": {
+                "emitted": 20721,
+                "handles": 24403,
+                "over_limit": 0,
+                "peak": 19,
+                "reads": 214475,
+                "rejected": 3682,
+                "retried": 1875,
+                "screen": 48707,
+                "shifted": 165768,
+                "zero_stop": 1807
+              },
+              "Q_norm": 0.8244342951968802,
+              "SNR_D_100k": 12.966698595527216,
+              "alpha": 0.5,
+              "common_cos": 0.9902914782522301,
+              "conditional_var_D": 0.00100702021656987,
+              "expected_cost": 12586.961697813735,
+              "finite_C": 9,
+              "finite_good": 9,
+              "finite_mean": [
+                -0.002277266036476488,
+                0.14624241901196613,
+                0.05769169404558308
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0009962304394277469,
+              "mode": "cone",
+              "negD_cos": 0.6291774920157183,
+              "net_norm": 0.6537488126791801,
+              "predicted_good": false,
+              "projection": [
+                -0.002424652291868314,
+                0.14598524599469134,
+                0.057185651902665335
+              ]
+            },
+            {
+              "C_cos": 0.010320373637264745,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 51349,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 282828,
+                "rejected": 28821,
+                "retried": 28821,
+                "screen": 102604,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.5475927793380113,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 26690,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 233820,
+                "rejected": 4162,
+                "retried": 4162,
+                "screen": 53596,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.9224168247861213,
+              "SNR_D_100k": 10.494201141933727,
+              "alpha": 1,
+              "common_cos": 0.9423819738831657,
+              "conditional_var_D": 0.0012615170345963052,
+              "expected_cost": 16121.328155400553,
+              "finite_C": 17,
+              "finite_good": 17,
+              "finite_mean": [
+                0.00018231281313290748,
+                0.1424323710033276,
+                0.0626032704445211
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0011781768292956794,
+              "mode": "cone",
+              "negD_cos": 0.5994715247010398,
+              "net_norm": 0.7034008992919643,
+              "predicted_good": true,
+              "projection": [
+                0.000281193291108492,
+                0.14965676486601995,
+                0.06601814984841742
+              ]
+            }
+          ],
+          "cone_error": 5.551115123125783e-16,
+          "derivative_error": 2.0820956070366492e-11,
+          "starting_C_D_R": [
+            0.06941715863295926,
+            0.42538879790349204,
+            0.7539372040363271
+          ],
+          "teacher": 4
+        },
+        {
+          "arms": [
+            {
+              "C_cos": 0.1265697571287096,
+              "P_bill": {
+                "emitted": 4014,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 76960,
+                "rejected": 18514,
+                "retried": 0,
+                "screen": 44848,
+                "shifted": 32112,
+                "zero_stop": 18514
+              },
+              "P_norm": 0.03934618446113316,
+              "Q_bill": {
+                "emitted": 14431,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 160341,
+                "rejected": 8097,
+                "retried": 0,
+                "screen": 44893,
+                "shifted": 115448,
+                "zero_stop": 8097
+              },
+              "Q_norm": 0.27877340343244517,
+              "SNR_D_100k": 26.178264881252588,
+              "alpha": 0,
+              "common_cos": 0.9999999999999999,
+              "conditional_var_D": 0.00012602960159611393,
+              "expected_cost": 7444.217731688519,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.0020986137137581485,
+                0.07901076423801041,
+                0.049742024264744
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 8.753906452680584e-05,
+              "mode": "global",
+              "negD_cos": 0.756215845645019,
+              "net_norm": 0.2924676532785375,
+              "predicted_good": true,
+              "projection": [
+                0.002202100394302528,
+                0.08018380717532961,
+                0.050616588832685466
+              ]
+            },
+            {
+              "C_cos": 0.1688137436620079,
+              "P_bill": {
+                "emitted": 9522,
+                "handles": 53640,
+                "over_limit": 0,
+                "peak": 14,
+                "reads": 183875,
+                "rejected": 44118,
+                "retried": 31112,
+                "screen": 107699,
+                "shifted": 76176,
+                "zero_stop": 13006
+              },
+              "P_norm": 0.09259297264516371,
+              "Q_bill": {
+                "emitted": 18133,
+                "handles": 28138,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 201363,
+                "rejected": 10005,
+                "retried": 5610,
+                "screen": 56299,
+                "shifted": 145064,
+                "zero_stop": 4395
+              },
+              "Q_norm": 0.35685390103980413,
+              "SNR_D_100k": 23.62364244075121,
+              "alpha": 0.5,
+              "common_cos": 0.9948114488813804,
+              "conditional_var_D": 0.00016491102045205992,
+              "expected_cost": 11997.270843177059,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.003941528083820471,
+                0.10508113000308009,
+                0.0683190861294473
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00031536953004920274,
+              "mode": "global",
+              "negD_cos": 0.7367561074109318,
+              "net_norm": 0.39339254714716126,
+              "predicted_good": true,
+              "projection": [
+                0.00395060179266162,
+                0.10507827432869911,
+                0.06833450015194581
+              ]
+            },
+            {
+              "C_cos": 0.2306166549548256,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 128595,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 437404,
+                "rejected": 106067,
+                "retried": 106067,
+                "screen": 257180,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.21794591369336166,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 35161,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 250765,
+                "rejected": 12633,
+                "retried": 12633,
+                "screen": 70541,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.45781656094471895,
+              "SNR_D_100k": 20.412784873472216,
+              "alpha": 1,
+              "common_cos": 0.9664542650880572,
+              "conditional_var_D": 0.00022353284795535846,
+              "expected_cost": 21462.445500977672,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.0077660587034829864,
+                0.14256135694788796,
+                0.09723698730596851
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0002197259075175615,
+              "mode": "global",
+              "negD_cos": 0.6962401907314946,
+              "net_norm": 0.5601320049916545,
+              "predicted_good": true,
+              "projection": [
+                0.00768440744787774,
+                0.14138799537244,
+                0.09640331412178789
+              ]
+            },
+            {
+              "C_cos": 0.2590397003581467,
+              "P_bill": {
+                "emitted": 8769,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 115256,
+                "rejected": 13759,
+                "retried": 0,
+                "screen": 45104,
+                "shifted": 70152,
+                "zero_stop": 13759
+              },
+              "P_norm": 0.3048876381427932,
+              "Q_bill": {
+                "emitted": 19194,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 198913,
+                "rejected": 3334,
+                "retried": 0,
+                "screen": 45361,
+                "shifted": 153552,
+                "zero_stop": 3334
+              },
+              "Q_norm": 0.6832320306944311,
+              "SNR_D_100k": 13.511578239441118,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 0.002457498699218935,
+              "expected_cost": 9857.286401717465,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.013513339927889483,
+                0.21382162768447185,
+                0.14935062046773476
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.002336415008887331,
+              "mode": "uniform",
+              "negD_cos": 0.637234346071868,
+              "net_norm": 0.9102678023389059,
+              "predicted_good": true,
+              "projection": [
+                0.014027001320390186,
+                0.2102961956775627,
+                0.14827358290124834
+              ]
+            },
+            {
+              "C_cos": 0.2959216720394665,
+              "P_bill": {
+                "emitted": 14116,
+                "handles": 35942,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 185125,
+                "rejected": 21826,
+                "retried": 13414,
+                "screen": 72197,
+                "shifted": 112928,
+                "zero_stop": 8412
+              },
+              "P_norm": 0.47887498621291114,
+              "Q_bill": {
+                "emitted": 20904,
+                "handles": 24492,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 216233,
+                "rejected": 3588,
+                "retried": 1964,
+                "screen": 49001,
+                "shifted": 167232,
+                "zero_stop": 1624
+              },
+              "Q_norm": 0.7484423929885012,
+              "SNR_D_100k": 12.38158394532016,
+              "alpha": 0.5,
+              "common_cos": 0.9967539647147399,
+              "conditional_var_D": 0.003143244929336903,
+              "expected_cost": 12512.951522392577,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.01739295596241833,
+                0.23215412185815756,
+                0.1672742310599843
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0036158169100704886,
+              "mode": "uniform",
+              "negD_cos": 0.6059534039716546,
+              "net_norm": 1.1177454495781527,
+              "predicted_good": true,
+              "projection": [
+                0.019676552571118812,
+                0.24555297448017077,
+                0.1793359535943111
+              ]
+            },
+            {
+              "C_cos": 0.33575639248381506,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 57198,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 294792,
+                "rejected": 34670,
+                "retried": 34670,
+                "screen": 114568,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.7528157624035083,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 26331,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 232573,
+                "rejected": 3803,
+                "retried": 3803,
+                "screen": 52349,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.8201933664687161,
+              "SNR_D_100k": 11.206166497181508,
+              "alpha": 1,
+              "common_cos": 0.9855999613983731,
+              "conditional_var_D": 0.0041422431392747735,
+              "expected_cost": 16499.247220451864,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.028578745621992623,
+                0.2842089396551319,
+                0.21848723308860837
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0028391648793664433,
+              "mode": "uniform",
+              "negD_cos": 0.5676523151709076,
+              "net_norm": 1.4235130623094991,
+              "predicted_good": true,
+              "projection": [
+                0.02843250172326432,
+                0.2929590572527793,
+                0.22328364166171058
+              ]
+            },
+            {
+              "C_cos": 0.25903970035814683,
+              "P_bill": {
+                "emitted": 9052,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 117441,
+                "rejected": 13476,
+                "retried": 0,
+                "screen": 45025,
+                "shifted": 72416,
+                "zero_stop": 13476
+              },
+              "P_norm": 0.3048876381427932,
+              "Q_bill": {
+                "emitted": 19287,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 199221,
+                "rejected": 3241,
+                "retried": 0,
+                "screen": 44925,
+                "shifted": 154296,
+                "zero_stop": 3241
+              },
+              "Q_norm": 0.6832320306944311,
+              "SNR_D_100k": 21.607547094746106,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 0.0009609361262082088,
+              "expected_cost": 9857.286401717465,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.01413377932334718,
+                0.20795613745296007,
+                0.14711816583536194
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0010380146471001966,
+              "mode": "cone",
+              "negD_cos": 0.637234346071868,
+              "net_norm": 0.9102678023389059,
+              "predicted_good": true,
+              "projection": [
+                0.014027001320390189,
+                0.21029619567756272,
+                0.14827358290124834
+              ]
+            },
+            {
+              "C_cos": 0.2959216720394665,
+              "P_bill": {
+                "emitted": 14131,
+                "handles": 36225,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 185968,
+                "rejected": 22094,
+                "retried": 13697,
+                "screen": 72920,
+                "shifted": 113048,
+                "zero_stop": 8397
+              },
+              "P_norm": 0.47887498621291114,
+              "Q_bill": {
+                "emitted": 20888,
+                "handles": 24326,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 215864,
+                "rejected": 3438,
+                "retried": 1798,
+                "screen": 48760,
+                "shifted": 167104,
+                "zero_stop": 1640
+              },
+              "Q_norm": 0.7484423929885013,
+              "SNR_D_100k": 20.02912487294005,
+              "alpha": 0.5,
+              "common_cos": 0.9967539647147402,
+              "conditional_var_D": 0.0012011761159096334,
+              "expected_cost": 12512.951522392577,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.020082445138325355,
+                0.2425146454016938,
+                0.1783385069963603
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0011712864644610923,
+              "mode": "cone",
+              "negD_cos": 0.6059534039716546,
+              "net_norm": 1.1177454495781527,
+              "predicted_good": true,
+              "projection": [
+                0.01967655257111882,
+                0.24555297448017077,
+                0.1793359535943111
+              ]
+            },
+            {
+              "C_cos": 0.3357563924838151,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 57325,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 294715,
+                "rejected": 34797,
+                "retried": 34797,
+                "screen": 114491,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.7528157624035083,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 26412,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 233153,
+                "rejected": 3884,
+                "retried": 3884,
+                "screen": 52929,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.8201933664687161,
+              "SNR_D_100k": 18.418789697728496,
+              "alpha": 1,
+              "common_cos": 0.9855999613983731,
+              "conditional_var_D": 0.0015333014641959128,
+              "expected_cost": 16499.247220451864,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.02859630788045482,
+                0.2996722462941839,
+                0.22748271390209596
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0017460252628365058,
+              "mode": "cone",
+              "negD_cos": 0.5676523151709076,
+              "net_norm": 1.4235130623094991,
+              "predicted_good": true,
+              "projection": [
+                0.028432501723264322,
+                0.2929590572527793,
+                0.22328364166171058
+              ]
+            }
+          ],
+          "cone_error": 5.551115123125783e-16,
+          "derivative_error": 8.479515700710039e-12,
+          "starting_C_D_R": [
+            0.12540231040125815,
+            0.407013360467276,
+            0.6187324944836781
+          ],
+          "teacher": 5
+        },
+        {
+          "arms": [
+            {
+              "C_cos": -0.06705599370206428,
+              "P_bill": {
+                "emitted": 3867,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 75929,
+                "rejected": 18661,
+                "retried": 0,
+                "screen": 44993,
+                "shifted": 30936,
+                "zero_stop": 18661
+              },
+              "P_norm": 0.0331020695523487,
+              "Q_bill": {
+                "emitted": 13232,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 150683,
+                "rejected": 9296,
+                "retried": 0,
+                "screen": 44827,
+                "shifted": 105856,
+                "zero_stop": 9296
+              },
+              "Q_norm": 0.21156243946267794,
+              "SNR_D_100k": 22.121801100449733,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 8.524142234562815e-05,
+              "expected_cost": 7098.178043451171,
+              "finite_C": 8,
+              "finite_good": 8,
+              "finite_mean": [
+                -0.001147040749678254,
+                0.05436887076843257,
+                0.025763500937861294
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.000101046523495643,
+              "mode": "global",
+              "negD_cos": 0.8051744490730743,
+              "net_norm": 0.2057424286169291,
+              "predicted_good": false,
+              "projection": [
+                -0.0008619954072751221,
+                0.05441507992234071,
+                0.026426541253317677
+              ]
+            },
+            {
+              "C_cos": 0.02111350374018445,
+              "P_bill": {
+                "emitted": 9368,
+                "handles": 54820,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 184603,
+                "rejected": 45452,
+                "retried": 32292,
+                "screen": 109659,
+                "shifted": 74944,
+                "zero_stop": 13160
+              },
+              "P_norm": 0.0793060960657707,
+              "Q_bill": {
+                "emitted": 17243,
+                "handles": 29708,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 197099,
+                "rejected": 12465,
+                "retried": 7180,
+                "screen": 59155,
+                "shifted": 137944,
+                "zero_stop": 5285
+              },
+              "Q_norm": 0.29084679217171755,
+              "SNR_D_100k": 20.20207838440043,
+              "alpha": 0.5,
+              "common_cos": 0.991563058952334,
+              "conditional_var_D": 0.00011436121549731654,
+              "expected_cost": 11895.818774765285,
+              "finite_C": 17,
+              "finite_good": 17,
+              "finite_mean": [
+                0.0002785821901844599,
+                0.07449755575367575,
+                0.03944938164010068
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00016978224482139555,
+              "mode": "global",
+              "negD_cos": 0.8069199616870303,
+              "net_norm": 0.28112322027859965,
+              "predicted_good": true,
+              "projection": [
+                0.00037085190628308884,
+                0.07451309501383838,
+                0.039664311976109284
+              ]
+            },
+            {
+              "C_cos": 0.16661799365882762,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 131603,
+                "over_limit": 0,
+                "peak": 14,
+                "reads": 443228,
+                "rejected": 109075,
+                "retried": 109075,
+                "screen": 263004,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.19017078804210058,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 39436,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 259636,
+                "rejected": 16908,
+                "retried": 16908,
+                "screen": 79412,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.4037700721273525,
+              "SNR_D_100k": 17.70608726726199,
+              "alpha": 1,
+              "common_cos": 0.942393702522348,
+              "conditional_var_D": 0.00015687804186140174,
+              "expected_cost": 21952.902711442992,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.004355552112532765,
+                0.10721590868673629,
+                0.06563971767427695
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00013780473272197172,
+              "mode": "global",
+              "negD_cos": 0.793377413279154,
+              "net_norm": 0.3987166757238039,
+              "predicted_good": true,
+              "projection": [
+                0.004150780688632753,
+                0.1039081605395881,
+                0.06345684612182718
+              ]
+            },
+            {
+              "C_cos": 0.1521997768035476,
+              "P_bill": {
+                "emitted": 9115,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 117859,
+                "rejected": 13413,
+                "retried": 0,
+                "screen": 44939,
+                "shifted": 72920,
+                "zero_stop": 13413
+              },
+              "P_norm": 0.2797477472029791,
+              "Q_bill": {
+                "emitted": 18332,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 191595,
+                "rejected": 4196,
+                "retried": 0,
+                "screen": 44939,
+                "shifted": 146656,
+                "zero_stop": 4196
+              },
+              "Q_norm": 0.553625132701848,
+              "SNR_D_100k": 10.658913832079598,
+              "alpha": 0,
+              "common_cos": 1.0,
+              "conditional_var_D": 0.0017599779983293983,
+              "expected_cost": 9667.62662889691,
+              "finite_C": 21,
+              "finite_good": 21,
+              "finite_mean": [
+                0.0033227822125040957,
+                0.12123937370378243,
+                0.07063308383254949
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0013475388192319897,
+              "mode": "uniform",
+              "negD_cos": 0.7845388954598317,
+              "net_norm": 0.5395188228683467,
+              "predicted_good": true,
+              "projection": [
+                0.00513055211937323,
+                0.13903575684555558,
+                0.08396009071352074
+              ]
+            },
+            {
+              "C_cos": 0.26304341924098085,
+              "P_bill": {
+                "emitted": 14299,
+                "handles": 35241,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 184727,
+                "rejected": 20942,
+                "retried": 12713,
+                "screen": 70335,
+                "shifted": 114392,
+                "zero_stop": 8229
+              },
+              "P_norm": 0.44173371423455204,
+              "Q_bill": {
+                "emitted": 20300,
+                "handles": 25080,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 212769,
+                "rejected": 4780,
+                "retried": 2552,
+                "screen": 50369,
+                "shifted": 162400,
+                "zero_stop": 2228
+              },
+              "Q_norm": 0.6301380077803006,
+              "SNR_D_100k": 9.396233258658741,
+              "alpha": 0.5,
+              "common_cos": 0.9805787061237322,
+              "conditional_var_D": 0.0022705042689873415,
+              "expected_cost": 12435.087173242155,
+              "finite_C": 25,
+              "finite_good": 25,
+              "finite_mean": [
+                0.0093890154304603,
+                0.15419803647166935,
+                0.10140779478894163
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0033522467831690293,
+              "mode": "uniform",
+              "negD_cos": 0.7397855482231394,
+              "net_norm": 0.6497227895741707,
+              "predicted_good": true,
+              "projection": [
+                0.010678224042511831,
+                0.15788445340816437,
+                0.1062188883210367
+              ]
+            },
+            {
+              "C_cos": 0.3788797398098235,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 56022,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 292307,
+                "rejected": 33494,
+                "retried": 33494,
+                "screen": 112083,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.6980129435254641,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 27876,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 236101,
+                "rejected": 5348,
+                "retried": 5348,
+                "screen": 55877,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7186209183846739,
+              "SNR_D_100k": 8.064395277600823,
+              "alpha": 1,
+              "common_cos": 0.9108236416241441,
+              "conditional_var_D": 0.003011635301472646,
+              "expected_cost": 16510.022403642433,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.02116406766928864,
+                0.1901420270222478,
+                0.14653522767163507
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0026970357913163475,
+              "mode": "uniform",
+              "negD_cos": 0.6570260450236155,
+              "net_norm": 0.8332183334985378,
+              "predicted_good": true,
+              "projection": [
+                0.019724394809509306,
+                0.17982365783844131,
+                0.13793056590906672
+              ]
+            },
+            {
+              "C_cos": 0.1521997768035478,
+              "P_bill": {
+                "emitted": 9093,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 117422,
+                "rejected": 13435,
+                "retried": 0,
+                "screen": 44678,
+                "shifted": 72744,
+                "zero_stop": 13435
+              },
+              "P_norm": 0.2797477472029792,
+              "Q_bill": {
+                "emitted": 18308,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 191534,
+                "rejected": 4220,
+                "retried": 0,
+                "screen": 45070,
+                "shifted": 146464,
+                "zero_stop": 4220
+              },
+              "Q_norm": 0.553625132701848,
+              "SNR_D_100k": 17.06918886319075,
+              "alpha": 0,
+              "common_cos": 1.0000000000000002,
+              "conditional_var_D": 0.0006862895309243109,
+              "expected_cost": 9667.62662889691,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.0049510979049359576,
+                0.14456644534594187,
+                0.08644018204467464
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0006473638482748726,
+              "mode": "cone",
+              "negD_cos": 0.7845388954598318,
+              "net_norm": 0.5395188228683467,
+              "predicted_good": true,
+              "projection": [
+                0.005130552119373233,
+                0.13903575684555558,
+                0.08396009071352076
+              ]
+            },
+            {
+              "C_cos": 0.26304341924098096,
+              "P_bill": {
+                "emitted": 14179,
+                "handles": 35763,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 185091,
+                "rejected": 21584,
+                "retried": 13235,
+                "screen": 71659,
+                "shifted": 113432,
+                "zero_stop": 8349
+              },
+              "P_norm": 0.44173371423455204,
+              "Q_bill": {
+                "emitted": 20290,
+                "handles": 25027,
+                "over_limit": 0,
+                "peak": 19,
+                "reads": 212311,
+                "rejected": 4737,
+                "retried": 2499,
+                "screen": 49991,
+                "shifted": 162320,
+                "zero_stop": 2238
+              },
+              "Q_norm": 0.6301380077803007,
+              "SNR_D_100k": 15.245993831494362,
+              "alpha": 0.5,
+              "common_cos": 0.9805787061237321,
+              "conditional_var_D": 0.0008624192112519396,
+              "expected_cost": 12435.087173242155,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.009292138482059552,
+                0.14531625117062702,
+                0.09656183203168951
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0008709898732196635,
+              "mode": "cone",
+              "negD_cos": 0.7397855482231394,
+              "net_norm": 0.6497227895741707,
+              "predicted_good": true,
+              "projection": [
+                0.010678224042511836,
+                0.1578844534081644,
+                0.1062188883210367
+              ]
+            },
+            {
+              "C_cos": 0.3788797398098235,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 56048,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 291874,
+                "rejected": 33520,
+                "retried": 33520,
+                "screen": 111650,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.6980129435254641,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 27808,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 235773,
+                "rejected": 5280,
+                "retried": 5280,
+                "screen": 55549,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7186209183846739,
+              "SNR_D_100k": 13.292277225839253,
+              "alpha": 1,
+              "common_cos": 0.910823641624144,
+              "conditional_var_D": 0.0011085293892987374,
+              "expected_cost": 16510.022403642433,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.020253484600047965,
+                0.17683742652361073,
+                0.13756027953537403
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0010115737469133055,
+              "mode": "cone",
+              "negD_cos": 0.6570260450236154,
+              "net_norm": 0.8332183334985379,
+              "predicted_good": true,
+              "projection": [
+                0.01972439480950931,
+                0.17982365783844131,
+                0.13793056590906672
+              ]
+            }
+          ],
+          "cone_error": 4.440892098500626e-16,
+          "derivative_error": 1.549335659767337e-11,
+          "starting_C_D_R": [
+            0.09665282421054838,
+            0.4157234566025104,
+            0.6826003111729712
+          ],
+          "teacher": 6
+        },
+        {
+          "arms": [
+            {
+              "C_cos": 0.0016210391056085132,
+              "P_bill": {
+                "emitted": 4243,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 12,
+                "reads": 79028,
+                "rejected": 18285,
+                "retried": 0,
+                "screen": 45084,
+                "shifted": 33944,
+                "zero_stop": 18285
+              },
+              "P_norm": 0.04901975127834057,
+              "Q_bill": {
+                "emitted": 12242,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 142566,
+                "rejected": 10286,
+                "retried": 0,
+                "screen": 44630,
+                "shifted": 97936,
+                "zero_stop": 10286
+              },
+              "Q_norm": 0.23536747427305568,
+              "SNR_D_100k": 24.747241943666655,
+              "alpha": 0,
+              "common_cos": 1.0,
+              "conditional_var_D": 0.00010063921538037082,
+              "expected_cost": 6925.163407424232,
+              "finite_C": 15,
+              "finite_good": 15,
+              "finite_mean": [
+                -0.00020805551354559194,
+                0.06607344018086092,
+                0.022865359409248883
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00015437861625710838,
+              "mode": "global",
+              "negD_cos": 0.8667811389170536,
+              "net_norm": 0.22988700149578803,
+              "predicted_good": true,
+              "projection": [
+                1.382113958886388e-05,
+                0.06533192248879419,
+                0.023199946675694832
+              ]
+            },
+            {
+              "C_cos": 0.0966407152359949,
+              "P_bill": {
+                "emitted": 9722,
+                "handles": 51407,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 180759,
+                "rejected": 41685,
+                "retried": 28879,
+                "screen": 102983,
+                "shifted": 77776,
+                "zero_stop": 12806
+              },
+              "P_norm": 0.11278292856099516,
+              "Q_bill": {
+                "emitted": 16569,
+                "handles": 30737,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 194307,
+                "rejected": 14168,
+                "retried": 8209,
+                "screen": 61755,
+                "shifted": 132552,
+                "zero_stop": 5959
+              },
+              "Q_norm": 0.3252123119336672,
+              "SNR_D_100k": 21.539690516265942,
+              "alpha": 0.5,
+              "common_cos": 0.989676003646912,
+              "conditional_var_D": 0.00014263438031346065,
+              "expected_cost": 11748.943342256207,
+              "finite_C": 27,
+              "finite_good": 27,
+              "finite_mean": [
+                0.0010896910717762692,
+                0.08899020783972424,
+                0.03448491133118503
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00010300926791047904,
+              "mode": "global",
+              "negD_cos": 0.838614517206232,
+              "net_norm": 0.32069118871822827,
+              "predicted_good": true,
+              "projection": [
+                0.001149431537022756,
+                0.08817611774033225,
+                0.03435715761030758
+              ]
+            },
+            {
+              "C_cos": 0.23724150984633344,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 119863,
+                "over_limit": 0,
+                "peak": 13,
+                "reads": 419628,
+                "rejected": 97335,
+                "retried": 97335,
+                "screen": 239404,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.25962674470231445,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 42129,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 265058,
+                "rejected": 19601,
+                "retried": 19601,
+                "screen": 84834,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.4503804750639321,
+              "SNR_D_100k": 17.69387981625745,
+              "alpha": 1,
+              "common_cos": 0.9336676367636374,
+              "conditional_var_D": 0.00020636574124609217,
+              "expected_cost": 21373.788604734254,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.004008070388881902,
+                0.11961306241921352,
+                0.05320072195895783
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.00016684342483454413,
+              "mode": "global",
+              "negD_cos": 0.7628430830525731,
+              "net_norm": 0.4698355193472486,
+              "predicted_good": true,
+              "projection": [
+                0.00413401902756758,
+                0.11751211120113755,
+                0.052795015332841165
+              ]
+            },
+            {
+              "C_cos": 0.22813772256020312,
+              "P_bill": {
+                "emitted": 10383,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 127718,
+                "rejected": 12145,
+                "retried": 0,
+                "screen": 44654,
+                "shifted": 83064,
+                "zero_stop": 12145
+              },
+              "P_norm": 0.359288893954124,
+              "Q_bill": {
+                "emitted": 18072,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 189546,
+                "rejected": 4456,
+                "retried": 0,
+                "screen": 44970,
+                "shifted": 144576,
+                "zero_stop": 4456
+              },
+              "Q_norm": 0.5986218608163982,
+              "SNR_D_100k": 9.700075391083699,
+              "alpha": 0,
+              "common_cos": 0.9999999999999999,
+              "conditional_var_D": 0.002246476864659942,
+              "expected_cost": 9895.632417247227,
+              "finite_C": 29,
+              "finite_good": 29,
+              "finite_mean": [
+                0.005590719145212178,
+                0.14500909765115966,
+                0.0664664751608503
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0026671427671726344,
+              "mode": "uniform",
+              "negD_cos": 0.7588449693642997,
+              "net_norm": 0.5812905100464931,
+              "predicted_good": true,
+              "projection": [
+                0.004918427572085447,
+                0.1446264953131815,
+                0.06452043569967607
+              ]
+            },
+            {
+              "C_cos": 0.333705519339336,
+              "P_bill": {
+                "emitted": 15166,
+                "handles": 33415,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 187828,
+                "rejected": 18249,
+                "retried": 10887,
+                "screen": 66500,
+                "shifted": 121328,
+                "zero_stop": 7362
+              },
+              "P_norm": 0.5325730566976299,
+              "Q_bill": {
+                "emitted": 20188,
+                "handles": 25157,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 211720,
+                "rejected": 4969,
+                "retried": 2629,
+                "screen": 50216,
+                "shifted": 161504,
+                "zero_stop": 2340
+              },
+              "Q_norm": 0.6738810338056603,
+              "SNR_D_100k": 8.141572077084897,
+              "alpha": 0.5,
+              "common_cos": 0.9834252097820185,
+              "conditional_var_D": 0.0028584634783248514,
+              "expected_cost": 12502.569953704675,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.008569498857735827,
+                0.1514553043511426,
+                0.07677336639484582
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0032474291747887846,
+              "mode": "uniform",
+              "negD_cos": 0.6738051494500412,
+              "net_norm": 0.6966880267643031,
+              "predicted_good": true,
+              "projection": [
+                0.008622588933186726,
+                0.1539126240390618,
+                0.07778754709871487
+              ]
+            },
+            {
+              "C_cos": 0.43845133752577925,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 49717,
+                "over_limit": 0,
+                "peak": 16,
+                "reads": 279956,
+                "rejected": 27189,
+                "retried": 27189,
+                "screen": 99732,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.790274665809882,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 28201,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 236626,
+                "rejected": 5673,
+                "retried": 5673,
+                "screen": 56402,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7589472224136847,
+              "SNR_D_100k": 6.551628973670597,
+              "alpha": 1,
+              "common_cos": 0.9270344792718861,
+              "conditional_var_D": 0.0036989450063180333,
+              "expected_cost": 16116.992986739064,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.013856829422620006,
+                0.1625380779237392,
+                0.09494072326973521
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0029969882687683243,
+              "mode": "uniform",
+              "negD_cos": 0.5545373383105603,
+              "net_norm": 0.8798281986609696,
+              "predicted_good": true,
+              "projection": [
+                0.014307218907346464,
+                0.15996694121403657,
+                0.09524199356568563
+              ]
+            },
+            {
+              "C_cos": 0.22813772256020304,
+              "P_bill": {
+                "emitted": 10245,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 127109,
+                "rejected": 12283,
+                "retried": 0,
+                "screen": 45149,
+                "shifted": 81960,
+                "zero_stop": 12283
+              },
+              "P_norm": 0.35928889395412394,
+              "Q_bill": {
+                "emitted": 18042,
+                "handles": 22528,
+                "over_limit": 0,
+                "peak": 17,
+                "reads": 189106,
+                "rejected": 4486,
+                "retried": 0,
+                "screen": 44770,
+                "shifted": 144336,
+                "zero_stop": 4486
+              },
+              "Q_norm": 0.5986218608163983,
+              "SNR_D_100k": 16.357755224472236,
+              "alpha": 0,
+              "common_cos": 1.0,
+              "conditional_var_D": 0.0007899593784782971,
+              "expected_cost": 9895.632417247227,
+              "finite_C": 31,
+              "finite_good": 31,
+              "finite_mean": [
+                0.005180469508348521,
+                0.13558804358700613,
+                0.06202159430264035
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0008519582760491091,
+              "mode": "cone",
+              "negD_cos": 0.7588449693642998,
+              "net_norm": 0.5812905100464931,
+              "predicted_good": true,
+              "projection": [
+                0.004918427572085447,
+                0.14462649531318153,
+                0.06452043569967608
+              ]
+            },
+            {
+              "C_cos": 0.3337055193393359,
+              "P_bill": {
+                "emitted": 15328,
+                "handles": 33372,
+                "over_limit": 0,
+                "peak": 15,
+                "reads": 189324,
+                "rejected": 18044,
+                "retried": 10844,
+                "screen": 66700,
+                "shifted": 122624,
+                "zero_stop": 7200
+              },
+              "P_norm": 0.5325730566976299,
+              "Q_bill": {
+                "emitted": 20158,
+                "handles": 25131,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 211316,
+                "rejected": 4973,
+                "retried": 2603,
+                "screen": 50052,
+                "shifted": 161264,
+                "zero_stop": 2370
+              },
+              "Q_norm": 0.6738810338056604,
+              "SNR_D_100k": 13.884001977685115,
+              "alpha": 0.5,
+              "common_cos": 0.9834252097820183,
+              "conditional_var_D": 0.0009829238160606471,
+              "expected_cost": 12502.569953704675,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.008301916440359616,
+                0.14635336343814326,
+                0.0742439643776436
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0008490618163135181,
+              "mode": "cone",
+              "negD_cos": 0.6738051494500413,
+              "net_norm": 0.6966880267643031,
+              "predicted_good": true,
+              "projection": [
+                0.008622588933186725,
+                0.15391262403906183,
+                0.07778754709871487
+              ]
+            },
+            {
+              "C_cos": 0.4384513375257793,
+              "P_bill": {
+                "emitted": 22528,
+                "handles": 48851,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 277467,
+                "rejected": 26323,
+                "retried": 26323,
+                "screen": 97243,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "P_norm": 0.790274665809882,
+              "Q_bill": {
+                "emitted": 22528,
+                "handles": 28034,
+                "over_limit": 0,
+                "peak": 18,
+                "reads": 235918,
+                "rejected": 5506,
+                "retried": 5506,
+                "screen": 55694,
+                "shifted": 180224,
+                "zero_stop": 0
+              },
+              "Q_norm": 0.7589472224136848,
+              "SNR_D_100k": 11.321275944193657,
+              "alpha": 1,
+              "common_cos": 0.927034479271886,
+              "conditional_var_D": 0.0012387558323140634,
+              "expected_cost": 16116.992986739064,
+              "finite_C": 32,
+              "finite_good": 32,
+              "finite_mean": [
+                0.014861916192282566,
+                0.1674009017931042,
+                0.09937135020420958
+              ],
+              "finite_negD": 32,
+              "finite_var_D": 0.0016644335113221152,
+              "mode": "cone",
+              "negD_cos": 0.5545373383105604,
+              "net_norm": 0.8798281986609697,
+              "predicted_good": true,
+              "projection": [
+                0.014307218907346464,
+                0.1599669412140366,
+                0.09524199356568566
+              ]
+            }
+          ],
+          "cone_error": 5.551115123125783e-16,
+          "derivative_error": 6.055217091627263e-12,
+          "starting_C_D_R": [
+            0.061268822273141135,
+            0.4653612285116129,
+            0.7915667980295398
+          ],
+          "teacher": 7
+        }
+      ]
+    },
+    "passed": true,
+    "signature": "172bc22f47de8f25c346440a762d115b928eda9caaad752cf43aab02d7188b6e"
+  },
+  "sha256": "b2a31e912b5721aa416f0c9ec9c73224ff64d32643bdb47145c3e5c6eb6ad63f"
+}

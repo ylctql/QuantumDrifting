@@ -1,0 +1,16 @@
+{
+  "card":"NATIVE-032", "split":"development", "seed":321213, "check_seed":325213,
+  "timing_seed":329213, "bootstrap_seed":326213, "bootstrap":10000,
+  "widths":[6,10], "teachers":16, "replicas":2, "modes":["local","site","global"], "alphas":[0,1],
+  "rate":0.03, "panel":64, "probe":1024, "total":[0,262144,1048576,2097152,4194304],
+  "steps":[], "teacher":[], "floor":0.00001, "threshold":0.25,
+  "packages":["numpy","numba","llvmlite","scipy","psutil"],
+  "files":[
+    "research/protocols/NATIVE-032.json","research/cards/NATIVE-032.md",
+    "research/paired_regions.py","research/regions_analysis.py","experiments/region_pair.py",
+    "research/normalization_curves.py","research/normalization_checks.py","research/normalization_analysis.py",
+    "research/protocols/NATIVE-031.json","research/curve_progress.py","research/run.py",
+    "experiments/local_drift.py","experiments/scale_chain.py","experiments/shared_circuits.py",
+    "experiments/shared_training.py","experiments/distill_circuits.py"
+  ]
+}

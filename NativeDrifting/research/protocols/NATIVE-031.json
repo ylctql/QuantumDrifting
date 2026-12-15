@@ -1,0 +1,77 @@
+{
+  "card": "NATIVE-031",
+  "split": "development",
+  "seed": 311213,
+  "check_seed": 315213,
+  "timing_seed": 319213,
+  "bootstrap_seed": 316213,
+  "teachers": 12,
+  "widths": [
+    4,
+    6
+  ],
+  "replicas": 2,
+  "modes": [
+    "local",
+    "global"
+  ],
+  "alphas": [
+    0,
+    0.5,
+    1
+  ],
+  "rate": 0.03,
+  "panel": 64,
+  "total": [
+    0,
+    32768,
+    46341,
+    65536,
+    92682,
+    131072,
+    185364,
+    262144,
+    370728,
+    524288,
+    741455,
+    1048576,
+    1482910,
+    2097152,
+    2965821,
+    4194304
+  ],
+  "steps": [
+    32,
+    128,
+    512,
+    1024
+  ],
+  "teacher": [
+    32768,
+    131072,
+    524288
+  ],
+  "bootstrap": 10000,
+  "packages": [
+    "numba",
+    "llvmlite",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "psutil"
+  ],
+  "files": [
+    "research/cards/NATIVE-031.md",
+    "research/protocols/NATIVE-031.json",
+    "research/normalization_curves.py",
+    "research/normalization_analysis.py",
+    "research/normalization_checks.py",
+    "research/curve_progress.py",
+    "research/run.py",
+    "experiments/local_drift.py",
+    "experiments/scale_chain.py",
+    "experiments/shared_circuits.py",
+    "experiments/shared_training.py",
+    "experiments/distill_circuits.py"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "card": "NATIVE-030",
+  "split": "dev",
+  "entry": "research/generalized_qdm.py",
+  "inputs": [
+    "experiments/scale_chain.py",
+    "experiments/shared_circuits.py",
+    "experiments/shared_training.py",
+    "experiments/distill_circuits.py",
+    "experiments/fair_training.py",
+    "experiments/budget_path.py",
+    "experiments/shared_scoring.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy",
+    "numba",
+    "llvmlite",
+    "threadpoolctl"
+  ],
+  "timeout_seconds": 120,
+  "settings": {
+    "seed": 301213,
+    "timing_seed": 309913,
+    "teachers": 8,
+    "queries": 8,
+    "events": 8,
+    "panel": 16,
+    "repeats": 32,
+    "control_slots": 32768,
+    "alphas": [
+      0,
+      0.5,
+      1
+    ],
+    "max_reads": 128000000,
+    "max_attempts": 512,
+    "threads": 2,
+    "eps": 1e-12
+  },
+  "cells": [
+    {
+      "id": "controls",
+      "n": 0
+    },
+    {
+      "id": "ising4",
+      "n": 4
+    },
+    {
+      "id": "ising6",
+      "n": 6
+    }
+  ],
+  "bounds": {
+    "tech_ok": [
+      1,
+      1
+    ],
+    "recommend": [
+      1,
+      1
+    ],
+    "training_reads": [
+      0,
+      0
+    ],
+    "reads": [
+      1,
+      128000000
+    ],
+    "peak": [
+      1,
+      128
+    ]
+  }
+}
