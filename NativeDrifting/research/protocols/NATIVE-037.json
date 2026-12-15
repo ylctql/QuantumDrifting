@@ -1,0 +1,70 @@
+{
+  "card": "NATIVE-037",
+  "split": "development",
+  "history": "e0fb1eb7a2b00a48e913c5e01d145e5291cb2bde5bf53c6f084c73364d05a430",
+  "reuse": [
+    "qdm",
+    "ot",
+    "dot"
+  ],
+  "methods": [
+    "cov",
+    "sink",
+    "sinkcov"
+  ],
+  "coverage": 0.5,
+  "floor": 0.05,
+  "epsilon": 0.1,
+  "iterations": 30,
+  "match": 256,
+  "match_caps": [
+    262144,
+    524288
+  ],
+  "check": 370535,
+  "bench": 370434,
+  "source": "e18d24155899cd92",
+  "tune": 240231,
+  "eval": 200333,
+  "tune_teachers": 4,
+  "teachers": 8,
+  "replicas": 2,
+  "capacities": [
+    4,
+    8
+  ],
+  "grid": [
+    [
+      0.03,
+      false
+    ],
+    [
+      0.03,
+      true
+    ],
+    [
+      0.15,
+      false
+    ],
+    [
+      0.15,
+      true
+    ]
+  ],
+  "batch": 8,
+  "shots": 4,
+  "factor": 0.25,
+  "decay_after": 65536,
+  "caps": [
+    65536,
+    131072,
+    196608,
+    262144,
+    524288
+  ],
+  "teacher_cap": 65536,
+  "primary": 262144,
+  "margin": 0.02,
+  "families": 4,
+  "panel_id": 2000000
+}
