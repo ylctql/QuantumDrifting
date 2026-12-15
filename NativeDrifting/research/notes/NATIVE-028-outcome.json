@@ -1,0 +1,50 @@
+{
+  "build": "python -B -X utf8 results/NATIVE-028/build_report.py",
+  "card": "NATIVE-028",
+  "checks": {
+    "primary_task_intervals": "Bonferroni 95%",
+    "rendered_pages": 5,
+    "verified_receipts": 26880,
+    "verified_tables": true
+  },
+  "date": "2026-12-13",
+  "decision": "suite_equivalent",
+  "double_panels": 188160,
+  "execution": "completed",
+  "files": {
+    "results/NATIVE-028/budgets.png": "e5f9cdc77cada6cfab5de287f4c459ea4efa103b7e472df1f35c910f8f1bd5c0",
+    "results/NATIVE-028/build_report.py": "35a1b05485ba6769470aa9936f130033ae767436f6527e0890b7a33595e5f549",
+    "results/NATIVE-028/circuit.pdf": "5fb514f86d6b13db77204c43c4c31ed5a5881a5db4b9853f64108f7599fc8b5e",
+    "results/NATIVE-028/circuit.png": "06115c3b0a3b770ba1782c0e052b41c16653006354352202b73b0e66424813bd",
+    "results/NATIVE-028/results.pdf": "68af1eb2cb86e4cff04c80b50f541563c5471924ee265bc877db27025b878320",
+    "results/NATIVE-028/tasks.png": "7f9bd9c2e22ccfc6a6b413b846ad5b7a0d1014070570f75c6961654bb8825efc",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/comparison.csv": "4b31b59c148b182e577dff8441fd52ffb7a3a320407c63168ad271dccbf2f7e9",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/import.json": "d6bd8ffc4a3e6e25f09e1763fa20366df348680051557b4b5bcb76c9d016c6dc",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/manifest.json": "45f7b0e2d171e35f73b55c731ebe9434f73bd2c06345006b9d6731f6b25eeffc",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/primary-tasks-simultaneous.csv": "8a96e6a58334a2ddf36edd0ad834f94ed1de1f5d26446b977a63b35e67866f28",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/resources.csv": "f5a31daaad4635479fbedafc672001d2c15cfeaa9edf18971e0f42ddb10f4de1",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/spread.json": "12c280d14df96bf6e8da2b0324900021282f2f9b16f208f6b729de9f86f15f5f",
+    "runs/NATIVE-028/0e8fe60f5902d5b8/summary.json": "fbcedf714e98597d699c0140f54e4cd9e4e5266c1f74f179f0b325c40ff3a470"
+  },
+  "imported_once": 320,
+  "margin": 0.02,
+  "next": "保留两个端点，在新开发数据上分别对齐总测量和更新次数，检验归一化与补抽的作用。",
+  "paths": 26880,
+  "primary": {
+    "cap": 262144,
+    "delta": 0.0012366215007747507,
+    "group": "suite",
+    "lower": 0.0005107280520635758,
+    "method": "exp",
+    "reference": "qdm",
+    "score": 0.25009529059183755,
+    "section": "total",
+    "upper": 0.0019625149494859255
+  },
+  "reported_sources": 3360,
+  "signature": "0e8fe60f5902d5b891cb2c876e159d8490d808442e0d5d3ac58a5838d17a7688",
+  "split": "confirm",
+  "status": "supported",
+  "training_reads": 28185722880,
+  "verify": "python -B -X utf8 research/paired_qdm.py verify"
+}
