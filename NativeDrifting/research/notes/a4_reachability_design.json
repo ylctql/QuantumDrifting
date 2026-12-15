@@ -1,0 +1,76 @@
+{
+  "status": "design_only",
+  "parent": "NATIVE-036",
+  "teacher_access": {
+    "tune_seed": 360214,
+    "instances": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cell": 1,
+    "teacher_truth": "isolated_static_fit_and_scoring_only"
+  },
+  "student": {
+    "architecture": "shared",
+    "features": 4,
+    "layers": 2
+  },
+  "arms": [
+    "grid4",
+    "cube8",
+    "continuous"
+  ],
+  "transfer_from_selected_grid4": [
+    "opposite4",
+    "continuous"
+  ],
+  "replicas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "root_seeds": {
+    "init": 710101,
+    "fit": 710102,
+    "select": 710103,
+    "test": 710104,
+    "transfer": 710105,
+    "timing": 710106
+  },
+  "fit": {
+    "steps": 400,
+    "batch_size": 64,
+    "start_std": 0.2,
+    "adam": [
+      0.03,
+      0.9,
+      0.999,
+      1e-8
+    ],
+    "rate_after_300": 0.01,
+    "sinkhorn_epsilon": 0.02,
+    "iterations": 80,
+    "energy_weight_after_200": 1,
+    "distance_smoothing": 0.000001
+  },
+  "score": {
+    "panels": 2,
+    "student_draws": 512,
+    "teacher_exact": true,
+    "max_S": 0.3,
+    "min_fidelity": 0.5,
+    "min_mode_mass": 0.0625
+  },
+  "audit_totals": {
+    "fits": 48,
+    "steps": 19200,
+    "optimization_latents": 1228800,
+    "selection": 48,
+    "locked": 12,
+    "transfer": 8,
+    "scoring_latents": 69632
+  }
+}

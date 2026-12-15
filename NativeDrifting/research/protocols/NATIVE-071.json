@@ -1,0 +1,61 @@
+{
+  "card": "NATIVE-071",
+  "split": "development",
+  "entry": "research/a4_static.py",
+  "design": "research/notes/a4_reachability_design.json",
+  "inputs": [
+    "research/notes/a4_reachability_design.json",
+    "research/protocols/NATIVE-036.json",
+    "research/curve_progress.py",
+    "research/run.py",
+    "experiments/shared_circuits.py",
+    "experiments/shared_scoring.py",
+    "experiments/distill_circuits.py",
+    "research/ensemble_metrics.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy",
+    "psutil",
+    "torch"
+  ],
+  "timeout_seconds": 120,
+  "benchmark": {
+    "configurations": [
+      [
+        4,
+        1,
+        false
+      ],
+      [
+        8,
+        1,
+        false
+      ],
+      [
+        12,
+        1,
+        false
+      ],
+      [
+        8,
+        2,
+        false
+      ],
+      [
+        8,
+        1,
+        true
+      ]
+    ],
+    "jobs": 12,
+    "steps": 80,
+    "repetitions": 3,
+    "equal_tol": 1e-7,
+    "tie": 0.05
+  },
+  "units": 48,
+  "selected": 12,
+  "transfer": 8,
+  "residual_flag": 0.001
+}
