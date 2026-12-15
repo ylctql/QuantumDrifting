@@ -1,0 +1,86 @@
+{
+  "card": "NATIVE-070",
+  "split": "dev",
+  "entry": "experiments/four_branch_screen.py",
+  "inputs": [
+    "experiments/branch_structure_control.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 30,
+  "settings": {
+    "r": 0.2,
+    "gamma": 8,
+    "rate": 0.25,
+    "teacher_mean_deg": -20,
+    "teacher_axis_deg": 25,
+    "teacher_width_deg": [
+      10,
+      25,
+      35,
+      45
+    ],
+    "student_width_deg": [
+      0,
+      2,
+      10,
+      25,
+      35,
+      45
+    ],
+    "axis_error_deg": [
+      0,
+      15,
+      -15,
+      45,
+      -45,
+      90
+    ],
+    "mean_offset_deg": [
+      0,
+      30,
+      -30
+    ],
+    "frame_rad": [
+      0,
+      0.73
+    ],
+    "coverage_radius_fraction": 0.3333333333333333
+  },
+  "bounds": {
+    "cells": [
+      864,
+      864
+    ],
+    "identifiable": [
+      648,
+      648
+    ],
+    "matched": [
+      8,
+      8
+    ],
+    "max_residual": [
+      0,
+      1e-10
+    ],
+    "max_direct_loss": [
+      0,
+      1e-10
+    ],
+    "max_match_drift": [
+      0,
+      1e-10
+    ],
+    "active_effect": [
+      0.0001,
+      10
+    ]
+  },
+  "cells": [
+    {
+      "id": "shape"
+    }
+  ]
+}
