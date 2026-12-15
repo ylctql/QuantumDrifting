@@ -1,0 +1,38 @@
+{
+  "card": "NATIVE-043",
+  "split": "dev",
+  "entry": "experiments/collision_writeback.py",
+  "inputs": [
+    "experiments/collision_output.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 20,
+  "settings": {
+    "weights": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "over_separable": [
+      0.0014,
+      1
+    ],
+    "below_joint": [
+      0.0018,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "decision"
+    }
+  ]
+}

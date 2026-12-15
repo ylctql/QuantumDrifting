@@ -1,0 +1,36 @@
+{
+  "card": "NATIVE-044",
+  "split": "dev",
+  "entry": "experiments/collision_axes.py",
+  "inputs": [
+    "experiments/collision_output.py",
+    "experiments/collision_writeback.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "nodes": 3600,
+    "coverage": 0.95
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "over_full_bell": [
+      1e-9,
+      1
+    ],
+    "bell_over_three": [
+      1e-9,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "axes"
+    }
+  ]
+}

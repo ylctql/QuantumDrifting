@@ -1,0 +1,26 @@
+{
+  "card": "NATIVE-041",
+  "split": "dev",
+  "entry": "experiments/two_axis_flow.py",
+  "inputs": [],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 15,
+  "settings": {
+    "step": 0.1,
+    "delta": 0.0001,
+    "tilt": 0.25
+  },
+  "bounds": {
+    "max_identity_error": [
+      0,
+      1e-9
+    ]
+  },
+  "cells": [
+    {
+      "id": "coupled"
+    }
+  ]
+}

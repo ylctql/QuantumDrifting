@@ -1,0 +1,26 @@
+{
+  "card": "NATIVE-038",
+  "split": "dev",
+  "entry": "experiments/noncommuting_drift.py",
+  "inputs": [],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 15,
+  "settings": {
+    "segments": 128,
+    "weight": 0.3333333333333333,
+    "exponent": 2
+  },
+  "bounds": {
+    "max_identity_error": [
+      0,
+      1e-10
+    ]
+  },
+  "cells": [
+    {
+      "id": "geometry"
+    }
+  ]
+}

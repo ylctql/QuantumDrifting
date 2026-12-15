@@ -1,0 +1,49 @@
+{
+  "card": "NATIVE-040",
+  "split": "dev",
+  "entry": "experiments/pair_prior_limits.py",
+  "inputs": [],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 15,
+  "settings": {
+    "radius": 0.25,
+    "axis_mass": [
+      0.5,
+      0.6666666666666666,
+      0.9,
+      1
+    ],
+    "spectra": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0.5833333333333334,
+        0.3333333333333333,
+        0.08333333333333333
+      ],
+      [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    ],
+    "azimuths": 8,
+    "cosines": 5
+  },
+  "bounds": {
+    "max_identity_error": [
+      0,
+      1e-10
+    ]
+  },
+  "cells": [
+    {
+      "id": "priors"
+    }
+  ]
+}
