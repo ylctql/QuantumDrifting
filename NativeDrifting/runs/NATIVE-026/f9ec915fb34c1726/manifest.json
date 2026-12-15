@@ -1,0 +1,130 @@
+{
+  "card": "NATIVE-026",
+  "cpu": "AMD64",
+  "files": {
+    "experiments/distill_circuits.py": "61f0b98fcdfd194a7627743b2377ddb21cf202f54dd5992da6b5fd25bac31f07",
+    "experiments/ensemble_score.py": "8c1ba0ea7398c2a86347880169238f63e7456f2b74ebd097da16b086835ad02e",
+    "experiments/scale_chain.py": "8dd675b246bd47cdd536d96dcde85ebb7ce2cd3447b80185467d58740723033c",
+    "experiments/shared_circuits.py": "21f988e50d18bd3e307f3ab7e0c0abc20eda29382b47d1fd1f22582f28c334c7",
+    "experiments/shared_training.py": "f918ca1349cc43da0c1b05321429262aebf92fd3b4315065cab0d725ccfb79df",
+    "research/cards/NATIVE-026.md": "78929830418810f282269cb8b9df9672f9629a8e0684e78d82e20d1eacd6f6ac",
+    "research/curve_progress.py": "8bf9d67c6a36b9ca03bebbb832110a8ac2b3c222e7a66a57409a4ff96e74bfc7",
+    "research/protocols/NATIVE-026.json": "6831e47671affbe5cf0587499dece127540f44803f52bfd8cee4d1d574187ff9",
+    "research/qdm_scaling.py": "c2cbac257367b9f0179a1cf048d054cf332ef1bfb90c25fba42caf09299f1c6b",
+    "research/run.py": "2ba36f4af17660be640ad9516f8273a462fea8191c4a487002cd540980d32080",
+    "research/scaling_analysis.py": "cf091b9655a9d8e435d48592cc4d49fb74abd8ac460cc06159293dd7f0101545",
+    "research/t_scaling.py": "2c018ddd6aa8eed52f8ec49f144cb8b9c9eee8c4d380a7e23e979d00d95886f8",
+    "research/t_scaling_checks.py": "f9b1171c4c1bc2f36c468bf9b5491b2d69a3bdfd603b80e5d66a781422c4189f",
+    "research/t_scaling_pilot.py": "301715a46101d4b63633423e6cb4d932cbb2080555cb27608b7d588f014ac88a",
+    "research/t_scaling_report.py": "a7e8da58a536b6339e66c2181c1ccee195214ff1a1bef4fd68549a1934d2dd6e"
+  },
+  "packages": {
+    "llvmlite": "0.44.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.61.2",
+    "numpy": "2.2.6",
+    "scipy": "1.16.2"
+  },
+  "python": "3.13.6",
+  "spec": {
+    "batch": {
+      "ot": 4,
+      "qdm": 8
+    },
+    "bench_seed": 260734,
+    "bootstrap": 400,
+    "bootstrap_seed": 260636,
+    "budgets": [
+      32768,
+      46341,
+      65536,
+      92682,
+      131072,
+      185364,
+      262144,
+      370728,
+      524288,
+      741455,
+      1048576,
+      1482910,
+      2097152,
+      2965821,
+      4194304,
+      5931642,
+      8388608,
+      11863283,
+      16777216,
+      23726566,
+      33554432
+    ],
+    "calibration": "runs/NATIVE-025/9c7091262fd5b130/calibration.json",
+    "calibration_sha256": "1e00260d9ff5eb72adc918f42edd1b2b109cf9351f7dbf4aa99695b758e4c56a",
+    "card": "NATIVE-026",
+    "check_seed": 260535,
+    "diagnostic_limit": 262144,
+    "epsilon": 0.1,
+    "evidence": "runs/NATIVE-025/9c7091262fd5b130/summary.json",
+    "evidence_sha256": "de0376fe2f875af737a78fcbf907c07d3d6c520708c1b8e35f13a50a4b0c62f0",
+    "files": [
+      "research/cards/NATIVE-026.md",
+      "research/protocols/NATIVE-026.json",
+      "research/t_scaling.py",
+      "research/t_scaling_report.py",
+      "research/t_scaling_checks.py",
+      "research/t_scaling_pilot.py",
+      "experiments/scale_chain.py",
+      "experiments/ensemble_score.py",
+      "experiments/shared_circuits.py",
+      "experiments/shared_training.py",
+      "experiments/distill_circuits.py",
+      "research/qdm_scaling.py",
+      "research/scaling_analysis.py",
+      "research/curve_progress.py",
+      "research/run.py"
+    ],
+    "fit": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "packages": [
+      "numpy",
+      "numba",
+      "llvmlite",
+      "scipy",
+      "matplotlib"
+    ],
+    "panel": 128,
+    "predict": [
+      10,
+      12
+    ],
+    "rates": {
+      "ot": 0.15,
+      "qdm": 0.03
+    },
+    "secondary": [
+      0.2,
+      0.3
+    ],
+    "seed": 260333,
+    "split": "development",
+    "teachers": 24,
+    "units": {
+      "10": 0.09083850554161532,
+      "12": 0.07546987909379176,
+      "2": 0.2146007055368815,
+      "3": 0.20391697845982837,
+      "4": 0.18954352529605142,
+      "5": 0.1652988217935637,
+      "6": 0.14631815195867937,
+      "7": 0.12989502506968212,
+      "8": 0.11584442457288868
+    },
+    "workers": 12
+  }
+}

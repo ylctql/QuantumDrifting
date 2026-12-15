@@ -1,0 +1,22 @@
+{
+  "card": "NATIVE-026", "split": "development",
+  "seed": 260333, "check_seed": 260535, "bench_seed": 260734,
+  "fit": [2,3,4,5,6,7,8], "predict": [10,12], "teachers": 24,
+  "rates": {"qdm": 0.03, "ot": 0.15}, "batch": {"qdm": 8, "ot": 4},
+  "budgets": [32768,46341,65536,92682,131072,185364,262144,370728,524288,741455,1048576,1482910,2097152,2965821,4194304,5931642,8388608,11863283,16777216,23726566,33554432],
+  "epsilon": 0.10, "secondary": [0.20,0.30],
+  "diagnostic_limit": 262144, "panel": 128,
+  "bootstrap": 400, "bootstrap_seed": 260636, "workers": 12,
+  "calibration": "runs/NATIVE-025/9c7091262fd5b130/calibration.json",
+  "calibration_sha256": "1e00260d9ff5eb72adc918f42edd1b2b109cf9351f7dbf4aa99695b758e4c56a",
+  "evidence": "runs/NATIVE-025/9c7091262fd5b130/summary.json",
+  "evidence_sha256": "de0376fe2f875af737a78fcbf907c07d3d6c520708c1b8e35f13a50a4b0c62f0",
+  "packages": ["numpy","numba","llvmlite","scipy","matplotlib"],
+  "files": [
+    "research/cards/NATIVE-026.md","research/protocols/NATIVE-026.json",
+    "research/t_scaling.py","research/t_scaling_report.py","research/t_scaling_checks.py",
+    "research/t_scaling_pilot.py","experiments/scale_chain.py","experiments/ensemble_score.py",
+    "experiments/shared_circuits.py","experiments/shared_training.py","experiments/distill_circuits.py",
+    "research/qdm_scaling.py","research/scaling_analysis.py","research/curve_progress.py","research/run.py"
+  ]
+}

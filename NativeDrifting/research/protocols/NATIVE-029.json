@@ -1,0 +1,17 @@
+{
+  "card": "NATIVE-029", "split": "dev", "entry": "research/qdm_signal.py",
+  "inputs": [
+    "experiments/scale_chain.py", "experiments/shared_training.py",
+    "experiments/shared_circuits.py", "experiments/distill_circuits.py"
+  ],
+  "packages": ["numpy", "numba", "llvmlite", "scipy"],
+  "timeout_seconds": 60,
+  "settings": {"seed": 290313, "widths": [1,2,3,4], "step": 0.00001},
+  "cells": [{"id": "identities"}],
+  "bounds": {
+    "max_identity_error": [0, 1e-10],
+    "max_bound_violation": [0, 1e-10],
+    "max_derivative_error": [0, 1e-7],
+    "widths_checked": [4, 4], "training_reads": [0, 0]
+  }
+}
