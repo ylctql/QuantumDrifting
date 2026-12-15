@@ -1,0 +1,18 @@
+{
+  "focus": "在可重放量子源下，怎样获得测量成本为多项式的有效 QDM 漂移，同时保留全局分布辨识能力？原全局核在哪些条件下会失去教师信号？",
+  "card": "research/cards/NATIVE-033.md",
+  "status": "ready",
+  "summary": "032 复用十比特开发教师，登记 033。每对每臂 3 个新初值，每初值 2 个独立训练流，正负配对，共 576 条。主判据为跨点 α=1 的总训练方差减偏差平方。",
+  "next": "只用隔离种子做自检和短测，保存正式运行估时与单行命令。正式作业超过分钟量级由用户启动，本轮不代跑。",
+  "evidence": [
+    "research/cards/NATIVE-033.md",
+    "research/protocols/NATIVE-033.json",
+    "results/NATIVE-032/residual.json"
+  ],
+  "base": 85,
+  "action": "open",
+  "why": "现有单次训练的 J 和 H 不能给出跨训练内积。若总体 J 仍为 0.142，无限等权独立平均的相对误差下界约 0.737。",
+  "revision": 86,
+  "card_sha256": "8fe625dadda71714622cd5f566c49c355e86b254c94e1cda00949ec47e97d226",
+  "date": "2026-12-14"
+}

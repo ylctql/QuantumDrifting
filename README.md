@@ -2,10 +2,18 @@
 
 | 项目 | 研究问题 | 入口 |
 |---|---|---|
-| NativeDrifting · 当前主线 | 能否利用目标与模型的量子态副本，直接在寄存器上实现漂移，并得到可重复制备的生成器？ | [按主题查实验](NativeDrifting/实验文档/README.md) · [项目与接续命令](NativeDrifting/README.md) · [已有结果](NativeDrifting/EVIDENCE.md) · [模型定义](NativeDrifting/MODEL.md) |
+| NativeDrifting · 当前主线 | 非对易漂移能否让共享学生学全系综分支，在同等误差和覆盖下节省训练资源，并保留一次学生制备？ | [主线与指标](NativeDrifting/实验文档/量子漂移动力学/01-量子漂移动力学与资源判据.md) · [项目与接续命令](NativeDrifting/README.md) · [已有结果](NativeDrifting/EVIDENCE.md) · [模型定义](NativeDrifting/MODEL.md) |
 | DriftingforQuantum · 经典方法与前期探索 | 经典漂移在量子任务上何时有效，重叠估计与物理读出有哪些边界？ | [项目入口](DriftingforQuantum/README.md) · [研究历史](DriftingforQuantum/research/HISTORY.md) |
 
 两条线各自有工作卡和检查点。原始实验记录按签名保存在产生它们的项目中。另有[布洛赫球漂移投影示意](output/visualizations/bloch-drift-projection.html)。
+
+对比生成器的更新方式，可查看[共享 QDM 的 A4 线路](output/visualizations/qdm-a4-circuit.svg)、[OT 测量线路](output/ot-qdm/ot-circuit.svg)和[双峰相位算例与方向核验](output/ot-qdm/ot-and-qdm.md)。
+
+**当前优先研究系综分布的学习动力学。** [主线审查](output/research-review-20261215/研究主线审查.md)后，从[同均值异分支对照](NativeDrifting/实验文档/量子漂移动力学/31-同均值异分支的双参数漂移与主动交换对照.md)转向分支间距可变的共享学生。分别检验更新规则、相干读出和多轮生成收益。单相位测量上界转为理论支线。
+
+**深层随机量子线路系综蒸馏保留为应用验证。** 用同核 MMD 检验归一化的贡献，用 OT 检验实际竞争力。按生成误差与模式覆盖、达到固定精度的教师调用、部署双比特门深度与 CX 数联合比较。[首轮三比特方案](NativeDrifting/实验文档/量子线路蒸馏/10-三比特四分支蒸馏的达标成本设计.md) · [按主题查实验](NativeDrifting/实验文档/README.md)
+
+[生成线路结构优化](NativeDrifting/实验文档/生成线路结构优化/01-QDM生成线路结构优化研究规划.md)为蒸馏提供候选学生。[两层 A4 跨层参数共享](NativeDrifting/实验文档/生成线路结构优化/02-跨层参数共享的等预算对照.md)只改变可训练参数量，部署深度的收益需另测。035 已完成立项自检，训练暂存。
 
 ## 本机硬件选型
 

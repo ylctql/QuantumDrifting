@@ -1,0 +1,19 @@
+{
+  "focus": "在可重放量子源下，怎样获得测量成本为多项式的有效 QDM 漂移，同时保留全局分布辨识能力？原全局核在哪些条件下会失去教师信号？",
+  "card": "research/cards/NATIVE-030.md",
+  "status": "ready",
+  "summary": "030 广义 QDM 冻结诊断已预登记，保留 029 的主问题。独立计时与端点自检已完成，单进程 2 个 BLAS 线程，三单元预计约 21 秒。新开发教师，未读 028 或 026 的留出数据。",
+  "next": "运行 python -B -X utf8 research/run.py NATIVE-030，核验与重放。分开判断补抽估计器、期望投影、有限读数投影。暂缓补训和大规模 α 扫描。",
+  "evidence": [
+    "research/cards/NATIVE-030.md",
+    "research/protocols/NATIVE-030.json",
+    "实验文档/共享生成器与基线比较/广义QDM冻结诊断与局部读出.md",
+    "runs/NATIVE-030/timing/times.json"
+  ],
+  "base": 76,
+  "action": "open",
+  "why": "029 的全局位界覆盖所有归一化强度，但允许在局部位下研究分侧加权是否改善全局评分方向。先看局部中点能否兼顾 C、D，避免把可测信号直接解释为有效更新。",
+  "revision": 77,
+  "card_sha256": "5ebb1cebdcc62ff2422e6742b78b1321c9cf18128c8c1167808788fb48e2430f",
+  "date": "2026-12-13"
+}

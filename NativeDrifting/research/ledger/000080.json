@@ -1,0 +1,19 @@
+{
+  "focus": "在可重放量子源下，怎样获得测量成本为多项式的有效 QDM 漂移，同时保留全局分布辨识能力？原全局核在哪些条件下会失去教师信号？",
+  "card": "research/cards/NATIVE-031.md",
+  "status": "ready",
+  "summary": "031 完整学习曲线已准备。4、6 比特共 24 位新开发教师，α=0、0.5、1，局部与全局读出分开比较。独立自检、恢复、出图和本机五配置对照通过。选 12 个单线程进程，预计约 2 分钟。正式签名 65e5f4ba20f99caa，0/288 条，尚未启动。",
+  "next": "先用 python -B -X utf8 research/normalization_curves.py status 核对收据。按用户安排以同脚本 run 启动或续跑，勿重复启动。完成后 verify，复核配对差、全局 C、D、R 与账单，归档主要结果。",
+  "evidence": [
+    "实验文档/共享生成器与基线比较/15-广义QDM局部与全局读出的等预算学习曲线.md",
+    "research/cards/NATIVE-031.md",
+    "research/protocols/NATIVE-031.json",
+    "runs/NATIVE-031/timing/65e5f4ba20f99caa/selection.json"
+  ],
+  "base": 79,
+  "action": "open",
+  "why": "030 初始方向无法回答等总读数的多步训练收益。主量采用整条 R 曲线按对数预算的平均值。预计墙时超过分钟量级，依用户要求由用户启动。",
+  "revision": 80,
+  "card_sha256": "0dada12b1a4d89684a7469a7ba004d121b1629011a44bd0443202272d001cf8d",
+  "date": "2026-12-13"
+}

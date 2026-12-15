@@ -1,0 +1,17 @@
+{
+  "focus": "在有限副本和相同访问权限下，非对易关系能否产生两两相似度驱动难以获得的有效漂移，并在单次部署、同等生成质量下减少训练资源？",
+  "card": "research/cards/NATIVE-048.md",
+  "status": "completed",
+  "summary": "048 复现判据失败，观测方向为正向比，解析核验却用了倒数方向。",
+  "next": "保留失败签名，同样数据另卡核对两个方向，阈值不改。",
+  "evidence": [
+    "runs/NATIVE-048/0692099dafadd733/cell-centered.json",
+    "experiments/centered_collision.py"
+  ],
+  "base": 132,
+  "action": "close",
+  "why": "脚本用 D(+t)/D(−t)，解析残差公式对应 D(−t)/D(+t)。差 2.768e−7 超阈值。",
+  "revision": 133,
+  "card_sha256": "d22ebaeb9f15c5696cf9c3ba9cf4b73e0d18e5e8d57d5f91b6bccb622ce22bd4",
+  "date": "2026-12-15"
+}

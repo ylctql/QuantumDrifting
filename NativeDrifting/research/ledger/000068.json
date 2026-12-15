@@ -1,0 +1,19 @@
+{
+  "focus": "固定 025 校准分数 T 时，共享 QDM 在不同量子比特规模达到同一相对分布误差的总测量预算怎样增长？",
+  "card": "research/cards/NATIVE-026.md",
+  "status": "running",
+  "summary": "NATIVE-026 已启动，签名 f9ec915fb34c1726。12 个工作进程处于 fit 阶段，15:39 观察到 1,444 个预算档已落盘，60 条轨迹已写满。未改实验依赖。拓展基准仅完成独立设计和小矩阵自检，尚未启动。",
+  "next": "先核对 runs/NATIVE-026/f9ec915fb34c1726/status.json、进程和收据。活跃时保持运行。中断且无进程才按原命令续跑。完成后核验预测、删失与汇总，按主要结果归档。新的重计算先按项目流程做本机多配置短测，另用独立工作卡。",
+  "evidence": [
+    "research/notes/NATIVE-026-preparation.md",
+    "research/cards/NATIVE-026.md",
+    "runs/NATIVE-026/f9ec915fb34c1726/manifest.json",
+    "research/notes/QDM-benchmark-expansion.md"
+  ],
+  "base": 67,
+  "action": "checkpoint",
+  "why": "026 仍在产生新收据。CPU 负载约 90%，此时并跑会干扰本机选型。先保留原运行与判据，拓展实验在机器负载稳定时再做对比短测。",
+  "revision": 68,
+  "card_sha256": "78929830418810f282269cb8b9df9672f9629a8e0684e78d82e20d1eacd6f6ac",
+  "date": "2026-12-12"
+}

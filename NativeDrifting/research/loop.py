@@ -73,9 +73,8 @@ def validate_fields(data):
     local_file(data["card"])
     evidence = data["evidence"]
     require(isinstance(evidence, list) and 1 <= len(evidence) <= 4, "请保留 1–4 个关键证据路径")
-    for name in evidence:
-        local_file(name)
-    require(len(set(evidence)) == len(evidence), "证据路径重复")
+    resolved = [local_file(evidence_path(name)) for name in evidence]
+    require(len(set(resolved)) == len(evidence), "证据路径重复")
 
 
 def validate_transition(previous, data):
@@ -112,6 +111,17 @@ def load_record(path):
 
 def evidence_path(name):
     """旧检查点仍引用迁移前的笔记。显示和起草时直接给出正文路径。"""
+    require(isinstance(name, str), "证据路径须为文字")
+    if re.fullmatch(r"实验文档/[^/\\]+/(?![0-9]+-)[^/\\]+\.md", name):
+        # 账本原样保留。只在同一主题内按完整旧文件名匹配，不猜测重名项。
+        old = Path(name)
+        folder = (ROOT / old.parent).resolve()
+        require(folder.is_relative_to(ROOT / "实验文档") and ".." not in old.parts,
+                f"主题目录无效：{name}")
+        matches = [p for p in folder.glob("*.md")
+                   if re.fullmatch(r"[0-9]{2,}-" + re.escape(old.name), p.name)]
+        require(len(matches) == 1, f"无法唯一定位已编号的实验文档：{name}")
+        return matches[0].relative_to(ROOT).as_posix()
     if name.startswith("research/notes/NATIVE-") and name.endswith(".md"):
         note = local_file(name).read_text(encoding="utf-8-sig").strip()
         moved = re.fullmatch(r"本文已迁至 \[[^]]+\]\(\.\./\.\./(实验文档/[^)]+\.md)\)。", note)

@@ -1,0 +1,18 @@
+{
+  "focus": "在有限副本和相同访问权限下，非对易关系能否产生两两相似度驱动难以获得的有效漂移，并在单次部署、同等生成质量下减少训练资源？",
+  "card": "research/cards/NATIVE-053.md",
+  "status": "completed",
+  "summary": "对称先验存在同收益随机镜像反证。新非对称档单步收益 90.190，分立上界 64.105、双测 87.977、精确梯度单比特最坏起点上界 83.294，单位均 10⁻⁶。",
+  "next": "用旋转分块的 Fisher 信息检查不限读数的精确与近似梯度上界，并复核读数误差与连续半径范围。",
+  "evidence": [
+    "runs/NATIVE-053/f145d82fc3cbfe08/cell-asymmetry.json",
+    "experiments/phase_asymmetry.py",
+    "runs/NATIVE-052/e51193194bd11ad2/cell-relative.json"
+  ],
+  "base": 147,
+  "action": "close",
+  "why": "平均梯度在某个起点缺少径向分量。不限优化器的同记录核 / OT 后验仍有 90.543，五测可达 90.422。",
+  "revision": 148,
+  "card_sha256": "aaa0a14a8d01fa8054fa299c541baeba688741c1fe2796b7f7ca5dd904490eff",
+  "date": "2026-12-15"
+}

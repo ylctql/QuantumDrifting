@@ -1,0 +1,18 @@
+{
+  "focus": "冻结共享 QDM 的 5 至 8 比特模型，教师吸引相对学生排斥是否随宽度明显减弱，测量噪声与方向相消起什么作用？",
+  "card": "research/cards/NATIVE-027.md",
+  "status": "running",
+  "summary": "027 梯度分解、读数、导数与恢复自检通过。六种配置等价，整批选 16 进程 CPU。签名 260a5cfc2b87fda8，开始冻结模型诊断。",
+  "next": "核对运行状态和 96 对快照，按预登记检验 8 对 6 比特场强比，核查独立面板、投影和噪声。",
+  "evidence": [
+    "research/cards/NATIVE-027.md",
+    "实验文档/测量标度与评分校准/冻结QDM梯度诊断的自检与本机选型.md",
+    "runs/NATIVE-027/timing/selection-fe46441e7eaab523.json"
+  ],
+  "base": 71,
+  "action": "checkpoint",
+  "why": "单次启动时 GPU 面板评分节约不足以抵消初始化。原 026 路径保持只读。",
+  "revision": 72,
+  "card_sha256": "3db2930166a4deb1b31c439482a0e168975249c3869df2ae4583b4f9bd002864",
+  "date": "2026-12-12"
+}

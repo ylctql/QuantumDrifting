@@ -1,0 +1,18 @@
+{
+  "focus": "在有限副本和相同访问权限下，非对易关系能否产生两两相似度驱动难以获得的有效漂移，并在单次部署、同等生成质量下减少训练资源？",
+  "card": "research/cards/NATIVE-058.md",
+  "status": "completed",
+  "summary": "整圆反事实输入的终点平均主值角不满足核梯度必要条件，原逐轮条件场也保持非互易。仅凭两点先验，4、9 阶非负核组合拟合全部 344 组均值。",
+  "next": "减少全批量子存储，检验固定小块联测与跨块后验是否能继续胜过已测分立方案。",
+  "evidence": [
+    "runs/NATIVE-058/dcc35dde96fc0fa7/cell-fields.json",
+    "runs/NATIVE-057/907dfb74ea4b474f/cell-pooled.json",
+    "experiments/history_kernel_test.py"
+  ],
+  "base": 162,
+  "action": "close",
+  "why": "每个预算单独配权，最大拟合残差 4.45e−16。第 9 与 160 轮均值不共线，不能只调同一核的步长。",
+  "revision": 163,
+  "card_sha256": "c16d62cfd5b2dc5dceeed6f39a838b1952892cceeea1e8f7b812cfbad9dbbbca",
+  "date": "2026-12-15"
+}
