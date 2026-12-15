@@ -1,0 +1,67 @@
+{
+  "card": "NATIVE-065",
+  "split": "dev",
+  "entry": "experiments/streaming_axes.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/free_group_bound.py",
+    "experiments/spin_program.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 50,
+  "settings": {
+    "b": 15,
+    "blocks": 8,
+    "angles": [
+      52,
+      70,
+      90,
+      96
+    ],
+    "peak": 20,
+    "chunk": 16384,
+    "small": [
+      {
+        "n": 3,
+        "c": [
+          0.35699394377374505,
+          0.5616286735580847,
+          0.5859938879434448,
+          0.46231993298924484
+        ],
+        "risk": 0.005248400679919662
+      },
+      {
+        "n": 5,
+        "c": [
+          0.2572907027078157,
+          0.42368480551591386,
+          0.4920886011231435,
+          0.4898865159051315,
+          0.4253921328846414,
+          0.30198381303294297
+        ],
+        "risk": 0.005074574418814018
+      }
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-8
+    ],
+    "group_reversal": [
+      1e-7,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "stream"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "card": "NATIVE-063",
+  "split": "dev",
+  "entry": "experiments/spin_program.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/free_group_bound.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 35,
+  "settings": {
+    "budgets": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "direction": 52,
+    "peak": 20,
+    "maxiter": 75,
+    "group3": 0.005255342710501673
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "three_advantage": [
+      1e-7,
+      1
+    ],
+    "min_witness": [
+      1e-7,
+      7
+    ]
+  },
+  "cells": [
+    {
+      "id": "multiplicity"
+    }
+  ]
+}

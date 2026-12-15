@@ -1,0 +1,52 @@
+{
+  "card": "NATIVE-066",
+  "split": "dev",
+  "entry": "experiments/refine_counts.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/free_group_bound.py",
+    "experiments/spin_program.py",
+    "experiments/streaming_axes.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 45,
+  "settings": {
+    "b": 15,
+    "angles": [
+      52,
+      70,
+      90,
+      96
+    ],
+    "blocks": 8,
+    "chunk": 16384,
+    "peak": 20
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-8
+    ],
+    "min_gain": [
+      1e-10,
+      1
+    ],
+    "min_slope": [
+      1e-10,
+      1
+    ],
+    "min_witness": [
+      1e-7,
+      7
+    ]
+  },
+  "cells": [
+    {
+      "id": "refinement"
+    }
+  ]
+}

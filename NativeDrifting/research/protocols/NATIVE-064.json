@@ -1,0 +1,43 @@
+{
+  "card": "NATIVE-064",
+  "split": "dev",
+  "entry": "experiments/free_swap_bound.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/free_group_bound.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "budgets": [
+      2,
+      3
+    ],
+    "peak": 20,
+    "seed": 6401,
+    "margin": 1e-9,
+    "coherent": [
+      0.005328587311133105,
+      0.005248400679919662
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "min_gap": [
+      1e-7,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "tree"
+    }
+  ]
+}

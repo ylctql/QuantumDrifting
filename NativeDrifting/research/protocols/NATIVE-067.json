@@ -1,0 +1,58 @@
+{
+  "card": "NATIVE-067",
+  "split": "dev",
+  "entry": "experiments/strategy_limits.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/free_group_bound.py",
+    "experiments/spin_program.py",
+    "experiments/streaming_axes.py",
+    "experiments/refine_counts.py",
+    "experiments/free_swap_bound.py"
+  ],
+  "packages": [
+    "numpy",
+    "scipy"
+  ],
+  "timeout_seconds": 35,
+  "settings": {
+    "angles": [
+      52,
+      70,
+      90,
+      96
+    ],
+    "b": 15,
+    "peak": 20,
+    "tree": [
+      1,
+      2,
+      3
+    ],
+    "pair": [
+      2,
+      4
+    ],
+    "margin": 1e-9
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-8
+    ],
+    "group_gap": [
+      1e-9,
+      1
+    ],
+    "tree_gap": [
+      1e-9,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "limits"
+    }
+  ]
+}
