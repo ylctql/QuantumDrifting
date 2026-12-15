@@ -1,0 +1,36 @@
+{
+  "card": "NATIVE-051",
+  "split": "dev",
+  "entry": "experiments/exchange_simulation.py",
+  "inputs": [
+    "experiments/nondestructive_exchange.py",
+    "experiments/trine_exchange.py",
+    "experiments/trine_calibration.py",
+    "experiments/collision_output.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "extra": [
+      1,
+      2
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "strict_gap": [
+      1e-9,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "simulation"
+    }
+  ]
+}

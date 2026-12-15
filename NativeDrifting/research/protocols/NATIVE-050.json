@@ -1,0 +1,51 @@
+{
+  "card": "NATIVE-050",
+  "split": "dev",
+  "entry": "experiments/nondestructive_exchange.py",
+  "inputs": [
+    "experiments/trine_exchange.py",
+    "experiments/trine_calibration.py",
+    "experiments/collision_output.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "max_dp": 5,
+    "limits": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "hybrid": [
+      0,
+      1,
+      2
+    ],
+    "sqrt_bits": 40
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "under_five": [
+      1e-9,
+      1
+    ],
+    "over_six": [
+      1e-9,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "exchange"
+    }
+  ]
+}

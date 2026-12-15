@@ -1,0 +1,59 @@
+{
+  "card": "NATIVE-052",
+  "split": "dev",
+  "entry": "experiments/relative_one_bit.py",
+  "inputs": [
+    "experiments/collision_output.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "radius": 0.5,
+    "delta": 0.5235987755982988,
+    "beta": 0.125,
+    "step": 0.22,
+    "spacing": 0.25,
+    "flip": [
+      0,
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.02
+    ],
+    "max_subdivide": 10
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "sep_gap": [
+      0.000001,
+      1
+    ],
+    "st_gap": [
+      0.000001,
+      1
+    ],
+    "cycle_gap": [
+      0.001,
+      1
+    ],
+    "contraction": [
+      0,
+      0.999999
+    ],
+    "certificate": [
+      1,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "relative"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "card": "NATIVE-048",
+  "split": "dev",
+  "entry": "experiments/centered_collision.py",
+  "inputs": [
+    "experiments/mixture_collision.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "t": 0.25,
+    "retain": 0.8
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "cycle_gap": [
+      0.000001,
+      1
+    ],
+    "min_det": [
+      1,
+      2
+    ],
+    "contract": [
+      0,
+      0.999999
+    ]
+  },
+  "cells": [
+    {
+      "id": "centered"
+    }
+  ]
+}

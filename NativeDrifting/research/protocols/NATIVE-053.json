@@ -1,0 +1,64 @@
+{
+  "card": "NATIVE-053",
+  "split": "dev",
+  "entry": "experiments/phase_asymmetry.py",
+  "inputs": [
+    "experiments/relative_one_bit.py",
+    "experiments/collision_output.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "radius": 0.2,
+    "offsets_deg": [
+      24,
+      -96
+    ],
+    "beta": 0.6283185307179586,
+    "step": 0.26,
+    "t": 0.25,
+    "mirror": [
+      0.5,
+      0.5235987755982988,
+      0.125,
+      0.22
+    ],
+    "bit_errors": [
+      0,
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.02
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "sep_gap": [
+      0.000001,
+      1
+    ],
+    "st_gap": [
+      0.000001,
+      1
+    ],
+    "exact_gradient_gap": [
+      0.000001,
+      1
+    ],
+    "cycle_gap": [
+      0.001,
+      10
+    ]
+  },
+  "cells": [
+    {
+      "id": "asymmetry"
+    }
+  ]
+}
