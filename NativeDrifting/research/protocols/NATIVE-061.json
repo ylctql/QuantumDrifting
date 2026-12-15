@@ -1,0 +1,58 @@
+{
+  "card": "NATIVE-061",
+  "split": "dev",
+  "entry": "experiments/mirrored_prior.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/bounded_blocks.py",
+    "experiments/history_kernel_test.py",
+    "experiments/collective_calibration.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "budgets": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      62,
+      64,
+      96,
+      128,
+      160
+    ],
+    "beta": 0.6283185307179586,
+    "step": 0.26,
+    "delta_deg": 12,
+    "mass": 0.3
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "min_centered": [
+      1e-8,
+      7
+    ],
+    "min_label_gap": [
+      1e-10,
+      4
+    ],
+    "min_group_gain": [
+      1e-9,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "five"
+    }
+  ]
+}

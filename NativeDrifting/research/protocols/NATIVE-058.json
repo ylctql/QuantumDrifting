@@ -1,0 +1,67 @@
+{
+  "card": "NATIVE-058",
+  "split": "dev",
+  "entry": "experiments/history_kernel_test.py",
+  "inputs": [
+    "experiments/pooled_angular_momentum.py",
+    "experiments/fixed_frame_history.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "budgets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      16,
+      24,
+      32,
+      48,
+      56,
+      62,
+      64,
+      80,
+      96,
+      105,
+      112,
+      120,
+      128,
+      160
+    ],
+    "beta": 0.6283185307179586,
+    "step": 0.26,
+    "probe": 0.5
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "min_witness": [
+      0.000001,
+      5
+    ],
+    "min_centered": [
+      0.000001,
+      7
+    ],
+    "fit_error": [
+      0,
+      1e-9
+    ]
+  },
+  "cells": [
+    {
+      "id": "fields"
+    }
+  ]
+}

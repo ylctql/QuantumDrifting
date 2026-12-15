@@ -1,0 +1,37 @@
+{
+  "card": "NATIVE-056",
+  "split": "dev",
+  "entry": "experiments/history_bounds.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "n": 62,
+    "k": 6,
+    "grid": 4096,
+    "segments": 8
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "at62": [
+      1e-7,
+      1
+    ],
+    "exponent_gap": [
+      0.0001,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "rates"
+    }
+  ]
+}

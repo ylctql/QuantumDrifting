@@ -1,0 +1,63 @@
+{
+  "card": "NATIVE-060",
+  "split": "dev",
+  "entry": "experiments/collective_calibration.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py",
+    "experiments/pooled_angular_momentum.py",
+    "experiments/bounded_blocks.py",
+    "experiments/history_kernel_test.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "max_n": 160,
+    "stages": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "budgets": [
+      1,
+      2,
+      8,
+      16,
+      32,
+      62,
+      64,
+      96,
+      128,
+      160
+    ],
+    "step_grid": 0.001,
+    "extent": 40
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "reversal": [
+      1e-7,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "calibration"
+    }
+  ]
+}

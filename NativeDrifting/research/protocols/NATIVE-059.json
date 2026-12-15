@@ -1,0 +1,48 @@
+{
+  "card": "NATIVE-059",
+  "split": "dev",
+  "entry": "experiments/bounded_blocks.py",
+  "inputs": [
+    "experiments/pooled_angular_momentum.py",
+    "experiments/fixed_frame_history.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "blocks": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      12
+    ],
+    "limit": 160,
+    "spacing": 0.001,
+    "extent": 40,
+    "targets": [
+      0.005,
+      0.004,
+      0.003,
+      0.002,
+      0.001
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "best_floor": [
+      1e-7,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "blocks"
+    }
+  ]
+}

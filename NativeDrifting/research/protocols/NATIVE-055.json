@@ -1,0 +1,50 @@
+{
+  "card": "NATIVE-055",
+  "split": "dev",
+  "entry": "experiments/fixed_frame_history.py",
+  "inputs": [],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "max_n": 160,
+    "calibration": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "beta": 0.6283185307179586,
+    "step": 0.26,
+    "targets": [
+      0.007,
+      0.006,
+      0.005,
+      0.004,
+      0.003,
+      0.002,
+      0.001
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "local_over_adaptive": [
+      1e-7,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "history"
+    }
+  ]
+}

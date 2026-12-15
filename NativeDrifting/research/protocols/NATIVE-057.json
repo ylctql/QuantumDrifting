@@ -1,0 +1,74 @@
+{
+  "card": "NATIVE-057",
+  "split": "dev",
+  "entry": "experiments/pooled_angular_momentum.py",
+  "inputs": [
+    "experiments/fixed_frame_history.py"
+  ],
+  "packages": [
+    "numpy"
+  ],
+  "timeout_seconds": 25,
+  "settings": {
+    "budgets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      16,
+      24,
+      32,
+      48,
+      56,
+      62,
+      64,
+      80,
+      96,
+      105,
+      112,
+      120,
+      128,
+      160
+    ],
+    "calibration": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "bounds": {
+    "max_error": [
+      0,
+      1e-9
+    ],
+    "gap64": [
+      0.000001,
+      1
+    ],
+    "gap160": [
+      0.000001,
+      1
+    ],
+    "min_posterior_gap": [
+      1e-10,
+      1
+    ]
+  },
+  "cells": [
+    {
+      "id": "pooled"
+    }
+  ]
+}
